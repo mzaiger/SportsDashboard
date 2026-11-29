@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:59:09.695845+00:00",
+  "generated_at": "2026-11-29T22:30:55.865920+00:00",
   "season": 2026,
   "main_channels": [
     "ABC",
@@ -17788,12 +17788,12 @@
                   "start_time_tbd": false,
                   "home_team": "Dayton Flyers",
                   "home_rank": null,
-                  "home_record": "3-4",
+                  "home_record": "4-4",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
                   "home_location": "Dayton",
                   "away_team": "Memphis Tigers",
                   "away_rank": 24,
-                  "away_record": "6-1",
+                  "away_record": "6-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
                   "away_location": "Memphis",
                   "matchup_score": 5.0,
@@ -17868,7 +17868,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Memphis Tigers",
                     "confidence": 78,
@@ -17884,6 +17883,7 @@
                     "odds_hash": "2c3e8aee3c2b1f8b",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 1,
                   "is_slot_pick": true
                 },
                 {
@@ -17892,15 +17892,15 @@
                   "start_time_tbd": false,
                   "home_team": "Oregon State Beavers",
                   "home_rank": null,
-                  "home_record": "8-0",
+                  "home_record": "9-0",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
                   "home_location": "Oregon State",
                   "away_team": "Milwaukee Panthers",
                   "away_rank": null,
-                  "away_record": "2-5",
+                  "away_record": "2-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
                   "away_location": "Milwaukee",
-                  "matchup_score": 78.1,
+                  "matchup_score": 81.2,
                   "channel": "USA",
                   "venue": "Gill Coliseum",
                   "venue_location": "Corvallis, OR",
@@ -17972,7 +17972,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Oregon State Beavers",
                     "confidence": 91,
@@ -17988,6 +17987,7 @@
                     "odds_hash": "72dc72e1a372dde3",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 3,
                   "is_slot_pick": false
                 },
                 {
@@ -17996,12 +17996,12 @@
                   "start_time_tbd": false,
                   "home_team": "Tulane Green Wave",
                   "home_rank": null,
-                  "home_record": "2-5",
+                  "home_record": "3-5",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
                   "home_location": "Tulane",
                   "away_team": "UL Monroe Warhawks",
                   "away_rank": null,
-                  "away_record": "2-7",
+                  "away_record": "2-8",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
                   "away_location": "UL Monroe",
                   "matchup_score": 84.6,
@@ -18049,7 +18049,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 4,
                   "gemini_prediction": {
                     "winner": "Tulane Green Wave",
                     "confidence": 85,
@@ -18065,6 +18064,7 @@
                     "odds_hash": "80f0d702aca39166",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 4,
                   "is_slot_pick": false
                 }
               ]
@@ -18076,7 +18076,7 @@
               "games": [
                 {
                   "id": "401911255",
-                  "start_time": "2026-11-29T20:30Z",
+                  "start_time": "2026-11-29T21:00Z",
                   "start_time_tbd": false,
                   "home_team": "Saint Louis Billikens",
                   "home_rank": null,
@@ -18160,7 +18160,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Saint Louis Billikens",
                     "confidence": 68,
@@ -18176,6 +18175,7 @@
                     "odds_hash": "af4f6250e6421647",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 2,
                   "is_slot_pick": true
                 }
               ]
@@ -18220,9 +18220,27 @@
                   "is_nebraska": false,
                   "odds": {
                     "draftkings": {
-                      "spread": {},
+                      "spread": {
+                        "home": {
+                          "line": -43.5,
+                          "american": -110
+                        },
+                        "away": {
+                          "line": 43.5,
+                          "american": -110
+                        }
+                      },
                       "moneyline": {},
-                      "total": {}
+                      "total": {
+                        "over": {
+                          "line": 137.5,
+                          "american": -107
+                        },
+                        "under": {
+                          "line": 137.5,
+                          "american": -113
+                        }
+                      }
                     },
                     "fanduel": {
                       "spread": {},
@@ -18231,6 +18249,21 @@
                     }
                   },
                   "matchup_rank": 1,
+                  "gemini_prediction": {
+                    "winner": "UConn Huskies",
+                    "confidence": 99,
+                    "ats_pick": "Rider Broncs",
+                    "ats_confidence": 60,
+                    "total_pick": "Over",
+                    "total_confidence": 55,
+                    "analysis": "The UConn Huskies possess an overwhelming talent advantage on their home floor against the Rider Broncs this season. UConn's efficient offense and stifling defense make an outright victory all but certain. However, covering a staggering 43.5-point spread requires relentless execution for forty full minutes. Rider will likely manage just enough offense against UConn reserves late in the game to backdoor cover. Consequently, backing the massive underdog against the spread is the mathematically prudent choice here.",
+                    "ou_analysis": "The projected game tempo should remain moderately up-tempo as UConn dominates possessions and converts efficiently. Both teams will push transition opportunities, contributing to an elevated overall scoring environment. Even with a high total of 137.5 points, both offenses should push the combined score just over the line.",
+                    "splits_and_direction": "Given that live betting-splits data is currently unavailable, public tendencies estimate roughly 75% of bets are backing UConn on the massive moneyline and spread, while the line has held steady at 43.5 without major movement.",
+                    "display_text": "Analysis: The UConn Huskies possess an overwhelming talent advantage on their home floor against the Rider Broncs this season. UConn's efficient offense and stifling defense make an outright victory all but certain. However, covering a staggering 43.5-point spread requires relentless execution for forty full minutes. Rider will likely manage just enough offense against UConn reserves late in the game to backdoor cover. Consequently, backing the massive underdog against the spread is the mathematically prudent choice here.\n\nOver Under: The projected game tempo should remain moderately up-tempo as UConn dominates possessions and converts efficiently. Both teams will push transition opportunities, contributing to an elevated overall scoring environment. Even with a high total of 137.5 points, both offenses should push the combined score just over the line.\n\nSplits: Given that live betting-splits data is currently unavailable, public tendencies estimate roughly 75% of bets are backing UConn on the massive moneyline and spread, while the line has held steady at 43.5 without major movement.",
+                    "generated_at": "2026-11-29T22:30:55.474425+00:00",
+                    "odds_hash": "8617aab0e3efc5cc",
+                    "model": "gemini-3.5-flash-lite"
+                  },
                   "is_slot_pick": true
                 }
               ]
