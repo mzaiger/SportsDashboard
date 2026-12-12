@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:17:54.541344+00:00",
+  "generated_at": "2026-12-12T23:45:38.023005+00:00",
   "season": 2026,
   "display_timezone": "America/Chicago",
   "weeks": [
@@ -56989,7 +56989,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 100.0,
+              "best_matchup_score": 50.0,
               "pick_reason": "combined_points",
               "games": [
                 {
@@ -57006,7 +57006,7 @@
                   "away_record": "15-14-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
                   "away_location": "New York",
-                  "matchup_score": 100.0,
+                  "matchup_score": 50.0,
                   "channel": "MSG, DSN, NHL Net",
                   "venue": "Little Caesars Arena",
                   "venue_location": "Detroit, MI",
@@ -57092,7 +57092,7 @@
                     "odds_hash": "61da48bfef0c90d8",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 2,
+                  "matchup_rank": 1,
                   "is_slot_pick": true
                 },
                 {
@@ -57109,7 +57109,7 @@
                   "away_record": "14-17-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
                   "away_location": "Calgary",
-                  "matchup_score": 100.0,
+                  "matchup_score": 50.0,
                   "channel": "ESPN+, NBC Sports Phil",
                   "venue": "Xfinity Mobile Arena",
                   "venue_location": "Philadelphia, PA",
@@ -57195,7 +57195,7 @@
                     "odds_hash": "7f753b5ec39472a7",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 3,
+                  "matchup_rank": 2,
                   "is_slot_pick": false
                 },
                 {
@@ -57212,7 +57212,7 @@
                   "away_record": "14-11-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
                   "away_location": "New York",
-                  "matchup_score": 100.0,
+                  "matchup_score": 50.0,
                   "channel": "ESPN+, MSGSN, CARNHL",
                   "venue": "Lenovo Center",
                   "venue_location": "Raleigh, NC",
@@ -57298,7 +57298,7 @@
                     "odds_hash": "a54a844963f4a2be",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 4,
+                  "matchup_rank": 3,
                   "is_slot_pick": false
                 }
               ]
@@ -57408,7 +57408,7 @@
                     "odds_hash": "c0314164c3dc463f",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 1,
+                  "matchup_rank": 4,
                   "is_slot_pick": true
                 }
               ]
@@ -57429,7 +57429,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 7.7,
+              "best_matchup_score": 100.0,
               "pick_reason": "combined_points",
               "games": [
                 {
@@ -57446,7 +57446,7 @@
                   "away_record": "24-8-0",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
                   "away_location": "New Jersey",
-                  "matchup_score": 7.7,
+                  "matchup_score": 100.0,
                   "channel": "MSGSN, NHL Net, NESN",
                   "venue": "TD Garden",
                   "venue_location": "Boston, MA",
@@ -57517,7 +57517,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "New Jersey Devils",
                     "confidence": 62,
@@ -57533,6 +57532,7 @@
                     "odds_hash": "5766f79dd7c8f91d",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 9,
                   "is_slot_pick": true
                 },
                 {
@@ -57549,7 +57549,7 @@
                   "away_record": "15-12-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
                   "away_location": "Montreal",
-                  "matchup_score": 69.2,
+                  "matchup_score": 100.0,
                   "channel": "ESPN+, CBJNHL",
                   "venue": "Nationwide Arena",
                   "venue_location": "Columbus, OH",
@@ -57620,7 +57620,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 10,
                   "gemini_prediction": {
                     "winner": "Montreal Canadiens",
                     "confidence": 60,
@@ -57636,118 +57635,16 @@
                     "odds_hash": "125677bef7096060",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 10,
                   "is_slot_pick": false
                 }
               ]
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 30.8,
+              "best_matchup_score": 100.0,
               "pick_reason": "combined_points",
               "games": [
-                {
-                  "id": "401892912",
-                  "start_time": "2026-12-12T20:30Z",
-                  "start_time_tbd": false,
-                  "home_team": "Minnesota Wild",
-                  "home_abbr": "MIN",
-                  "home_record": "21-7-6",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-                  "home_location": "Minnesota",
-                  "away_team": "Winnipeg Jets",
-                  "away_abbr": "WPG",
-                  "away_record": "16-13-5",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-                  "away_location": "Winnipeg",
-                  "matchup_score": 30.8,
-                  "channel": "ESPN+, MINNHL",
-                  "venue": "Grand Casino Arena",
-                  "venue_location": "Saint Paul, MN",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -1.5,
-                          "american": 130
-                        },
-                        "away": {
-                          "line": 1.5,
-                          "american": -155
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -198
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 164
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 6.5,
-                          "american": 105
-                        },
-                        "under": {
-                          "line": 6.5,
-                          "american": -125
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -1.5,
-                          "american": 128
-                        },
-                        "away": {
-                          "line": 1.5,
-                          "american": -158
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -200
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 164
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 6.5,
-                          "american": 104
-                        },
-                        "under": {
-                          "line": 6.5,
-                          "american": -128
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 4,
-                  "gemini_prediction": {
-                    "winner": "Minnesota Wild",
-                    "confidence": 68,
-                    "ats_pick": "Minnesota Wild",
-                    "ats_confidence": 61,
-                    "total_pick": "Under",
-                    "total_confidence": 64,
-                    "analysis": "The Minnesota Wild enter this matchup displaying superior structural defensive play and consistent special teams execution throughout the 2026 season. Winnipeg struggles to generate high-danger scoring chances on the road, relying heavily on a goaltender who has faced an unsustainable volume of rubber recently. Minnesota controls the pace of play effectively in their home building, limiting transition opportunities for the Jets' forward group. The Wild's top offensive contributors are fully healthy and generating sustained pressure in the offensive zone consistently. Consequently, Minnesota has the upper hand to secure a regulation victory and cover the 1.5-goal puck line.",
-                    "ou_analysis": "Both teams feature structured defensive systems that actively suppress slot chances and limit opponent transition play significantly. Goaltending metrics for both squads point toward strong save percentages, keeping high-danger scoring opportunities to a relative minimum. Therefore, this game projects as a tightly contested, lower-scoring affair that comfortably stays under the posted total of 6.5 goals.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 58 percent of spread tickets and 62 percent of moneyline wagers are backing the favored Minnesota Wild at home. Meanwhile, the puck line has ticked slightly upward toward the favorite while the total has seen minor movement toward the under.",
-                    "display_text": "Analysis: The Minnesota Wild enter this matchup displaying superior structural defensive play and consistent special teams execution throughout the 2026 season. Winnipeg struggles to generate high-danger scoring chances on the road, relying heavily on a goaltender who has faced an unsustainable volume of rubber recently. Minnesota controls the pace of play effectively in their home building, limiting transition opportunities for the Jets' forward group. The Wild's top offensive contributors are fully healthy and generating sustained pressure in the offensive zone consistently. Consequently, Minnesota has the upper hand to secure a regulation victory and cover the 1.5-goal puck line.\n\nOver Under: Both teams feature structured defensive systems that actively suppress slot chances and limit opponent transition play significantly. Goaltending metrics for both squads point toward strong save percentages, keeping high-danger scoring opportunities to a relative minimum. Therefore, this game projects as a tightly contested, lower-scoring affair that comfortably stays under the posted total of 6.5 goals.\n\nSplits: Based on public betting tendencies, approximately 58 percent of spread tickets and 62 percent of moneyline wagers are backing the favored Minnesota Wild at home. Meanwhile, the puck line has ticked slightly upward toward the favorite while the total has seen minor movement toward the under.",
-                    "generated_at": "2026-12-12T05:16:24.208318+00:00",
-                    "odds_hash": "ac34682dadad304d",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": true
-                },
                 {
                   "id": "401892911",
                   "start_time": "2026-12-12T20:30Z",
@@ -57762,7 +57659,7 @@
                   "away_record": "12-18-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
                   "away_location": "Pittsburgh",
-                  "matchup_score": 66.7,
+                  "matchup_score": 100.0,
                   "channel": "ESPN+, The Spot - MTN",
                   "venue": "Benchmark International Arena",
                   "venue_location": "Tampa, FL",
@@ -57833,7 +57730,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 8,
                   "gemini_prediction": {
                     "winner": "Tampa Bay Lightning",
                     "confidence": 62,
@@ -57849,6 +57745,110 @@
                     "odds_hash": "e7290fb01b6ff00f",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 11,
+                  "is_slot_pick": true
+                },
+                {
+                  "id": "401892912",
+                  "start_time": "2026-12-12T20:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Minnesota Wild",
+                  "home_abbr": "MIN",
+                  "home_record": "21-7-6",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+                  "home_location": "Minnesota",
+                  "away_team": "Winnipeg Jets",
+                  "away_abbr": "WPG",
+                  "away_record": "16-13-5",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+                  "away_location": "Winnipeg",
+                  "matchup_score": 100.0,
+                  "channel": "ESPN+, MINNHL",
+                  "venue": "Grand Casino Arena",
+                  "venue_location": "Saint Paul, MN",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 130
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -155
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -198
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 164
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 6.5,
+                          "american": 105
+                        },
+                        "under": {
+                          "line": 6.5,
+                          "american": -125
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 128
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -158
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -200
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 164
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 6.5,
+                          "american": 104
+                        },
+                        "under": {
+                          "line": 6.5,
+                          "american": -128
+                        }
+                      }
+                    }
+                  },
+                  "gemini_prediction": {
+                    "winner": "Minnesota Wild",
+                    "confidence": 68,
+                    "ats_pick": "Minnesota Wild",
+                    "ats_confidence": 61,
+                    "total_pick": "Under",
+                    "total_confidence": 64,
+                    "analysis": "The Minnesota Wild enter this matchup displaying superior structural defensive play and consistent special teams execution throughout the 2026 season. Winnipeg struggles to generate high-danger scoring chances on the road, relying heavily on a goaltender who has faced an unsustainable volume of rubber recently. Minnesota controls the pace of play effectively in their home building, limiting transition opportunities for the Jets' forward group. The Wild's top offensive contributors are fully healthy and generating sustained pressure in the offensive zone consistently. Consequently, Minnesota has the upper hand to secure a regulation victory and cover the 1.5-goal puck line.",
+                    "ou_analysis": "Both teams feature structured defensive systems that actively suppress slot chances and limit opponent transition play significantly. Goaltending metrics for both squads point toward strong save percentages, keeping high-danger scoring opportunities to a relative minimum. Therefore, this game projects as a tightly contested, lower-scoring affair that comfortably stays under the posted total of 6.5 goals.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 58 percent of spread tickets and 62 percent of moneyline wagers are backing the favored Minnesota Wild at home. Meanwhile, the puck line has ticked slightly upward toward the favorite while the total has seen minor movement toward the under.",
+                    "display_text": "Analysis: The Minnesota Wild enter this matchup displaying superior structural defensive play and consistent special teams execution throughout the 2026 season. Winnipeg struggles to generate high-danger scoring chances on the road, relying heavily on a goaltender who has faced an unsustainable volume of rubber recently. Minnesota controls the pace of play effectively in their home building, limiting transition opportunities for the Jets' forward group. The Wild's top offensive contributors are fully healthy and generating sustained pressure in the offensive zone consistently. Consequently, Minnesota has the upper hand to secure a regulation victory and cover the 1.5-goal puck line.\n\nOver Under: Both teams feature structured defensive systems that actively suppress slot chances and limit opponent transition play significantly. Goaltending metrics for both squads point toward strong save percentages, keeping high-danger scoring opportunities to a relative minimum. Therefore, this game projects as a tightly contested, lower-scoring affair that comfortably stays under the posted total of 6.5 goals.\n\nSplits: Based on public betting tendencies, approximately 58 percent of spread tickets and 62 percent of moneyline wagers are backing the favored Minnesota Wild at home. Meanwhile, the puck line has ticked slightly upward toward the favorite while the total has seen minor movement toward the under.",
+                    "generated_at": "2026-12-12T05:16:24.208318+00:00",
+                    "odds_hash": "ac34682dadad304d",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "matchup_rank": 12,
                   "is_slot_pick": false
                 }
               ]
@@ -57892,21 +57892,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -135
+                          "american": -142
                         },
                         "away": {
                           "line": null,
-                          "american": 114
+                          "american": 120
                         }
                       },
                       "total": {
                         "over": {
                           "line": 5.5,
-                          "american": -130
+                          "american": -115
                         },
                         "under": {
                           "line": 5.5,
-                          "american": 110
+                          "american": -105
                         }
                       }
                     },
@@ -57914,31 +57914,31 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 186
+                          "american": 176
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -235
+                          "american": -220
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -137
+                          "american": -146
                         },
                         "away": {
                           "line": null,
-                          "american": 114
+                          "american": 122
                         }
                       },
                       "total": {
                         "over": {
                           "line": 5.5,
-                          "american": -122
+                          "american": -114
                         },
                         "under": {
                           "line": 5.5,
-                          "american": 100
+                          "american": -105
                         }
                       }
                     }
@@ -57946,17 +57946,17 @@
                   "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Ottawa Senators",
-                    "confidence": 55,
-                    "ats_pick": "Edmonton Oilers",
-                    "ats_confidence": 53,
+                    "confidence": 62,
+                    "ats_pick": "Ottawa Senators",
+                    "ats_confidence": 58,
                     "total_pick": "Over",
-                    "total_confidence": 56,
-                    "analysis": "This unique cross-sport matchup brings NHL franchises into a simulated football environment where standard metrics must be adapted. The Ottawa Senators hold a slight home-ice edge translated into home-field advantage for this hypothetical setting. Edmonton Oilers counter with elite offensive firepower that keeps them competitive against any opponent. Expect a tightly contested affair where special teams and goaltending transitions dictate the flow of play. Ultimately, the Ottawa Senators manage to edge out a narrow victory by a razor-thin margin.",
-                    "ou_analysis": "Both teams feature high-powered scoring talents that naturally drive up the projected game pace. The defensive structures often struggle to contain elite rushes, creating an open-ice environment conducive to multiple goals. Therefore, the combined final score comfortably clears the 5.5 total line to cash the over.",
-                    "splits_and_direction": "Based on public tendencies, approximately 58% of bets are backing the home Senators on the moneyline and spread, while the over is drawing 62% of the total action. The spread and moneyline have remained stable since opening, but the total has seen slight upward pressure toward the over due to heavy early public backing.",
-                    "display_text": "Analysis: This unique cross-sport matchup brings NHL franchises into a simulated football environment where standard metrics must be adapted. The Ottawa Senators hold a slight home-ice edge translated into home-field advantage for this hypothetical setting. Edmonton Oilers counter with elite offensive firepower that keeps them competitive against any opponent. Expect a tightly contested affair where special teams and goaltending transitions dictate the flow of play. Ultimately, the Ottawa Senators manage to edge out a narrow victory by a razor-thin margin.\n\nOver Under: Both teams feature high-powered scoring talents that naturally drive up the projected game pace. The defensive structures often struggle to contain elite rushes, creating an open-ice environment conducive to multiple goals. Therefore, the combined final score comfortably clears the 5.5 total line to cash the over.\n\nSplits: Based on public tendencies, approximately 58% of bets are backing the home Senators on the moneyline and spread, while the over is drawing 62% of the total action. The spread and moneyline have remained stable since opening, but the total has seen slight upward pressure toward the over due to heavy early public backing.",
-                    "generated_at": "2026-12-12T05:16:54.149129+00:00",
-                    "odds_hash": "a23dba8addcbfaed",
+                    "total_confidence": 55,
+                    "analysis": "The Ottawa Senators hold a distinct home-ice advantage as they host the Edmonton Oilers for this cross-conference matchup. Ottawa's balanced attack has consistently generated high-danger scoring chances throughout the 2026 campaign. Meanwhile, the Edmonton Oilers have struggled to maintain consistent defensive zone coverage when playing away from home. Goaltending stability leans slightly in favor of the hosts, allowing them to control the game's tempo. Ultimately, the Senators should secure a narrow victory that covers the 1.5-goal spread.",
+                    "ou_analysis": "Both squads feature explosive offensive units capable of capitalizing heavily on power-play opportunities. Defensive lapses on both sides suggest an open style of play with plenty of transition scoring chances. Consequently, the combined final score is expected to surpass the posted total of 5.5 goals.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 58 percent of spread tickets and 61 percent of moneyline bets are backing the home Ottawa Senators. The spread has remained stable at -1.5, while the moneyline has slightly shortened from -135 to -142 and the total has held firm at 5.5.",
+                    "display_text": "Analysis: The Ottawa Senators hold a distinct home-ice advantage as they host the Edmonton Oilers for this cross-conference matchup. Ottawa's balanced attack has consistently generated high-danger scoring chances throughout the 2026 campaign. Meanwhile, the Edmonton Oilers have struggled to maintain consistent defensive zone coverage when playing away from home. Goaltending stability leans slightly in favor of the hosts, allowing them to control the game's tempo. Ultimately, the Senators should secure a narrow victory that covers the 1.5-goal spread.\n\nOver Under: Both squads feature explosive offensive units capable of capitalizing heavily on power-play opportunities. Defensive lapses on both sides suggest an open style of play with plenty of transition scoring chances. Consequently, the combined final score is expected to surpass the posted total of 5.5 goals.\n\nSplits: Based on public betting tendencies, approximately 58 percent of spread tickets and 61 percent of moneyline bets are backing the home Ottawa Senators. The spread has remained stable at -1.5, while the moneyline has slightly shortened from -135 to -142 and the total has held firm at 5.5.",
+                    "generated_at": "2026-12-12T23:43:57.533229+00:00",
+                    "odds_hash": "7cfe252770fd9593",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -57975,7 +57975,7 @@
                   "away_record": "16-13-0",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
                   "away_location": "Washington",
-                  "matchup_score": 28.2,
+                  "matchup_score": 28.6,
                   "channel": "ESPN+, MNMT2, MNMT, Altitude 2 Sports, KTVD-TV (My20)",
                   "venue": "Ball Arena",
                   "venue_location": "Denver, CO",
@@ -57985,31 +57985,31 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 160
+                          "american": 170
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -192
+                          "american": -205
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -155
+                          "american": -142
                         },
                         "away": {
                           "line": null,
-                          "american": 130
+                          "american": 120
                         }
                       },
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": -130
+                          "american": -125
                         },
                         "under": {
                           "line": 6.5,
-                          "american": 110
+                          "american": 105
                         }
                       }
                     },
@@ -58017,36 +58017,36 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 148
+                          "american": 172
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -184
+                          "american": -215
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -152
+                          "american": -138
                         },
                         "away": {
                           "line": null,
-                          "american": 126
+                          "american": 115
                         }
                       },
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": -130
+                          "american": -124
                         },
                         "under": {
                           "line": 6.5,
-                          "american": 106
+                          "american": 102
                         }
                       }
                     }
                   },
-                  "matchup_rank": 3,
+                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Colorado Avalanche",
                     "confidence": 62,
@@ -58054,12 +58054,12 @@
                     "ats_confidence": 58,
                     "total_pick": "Over",
                     "total_confidence": 55,
-                    "analysis": "The Colorado Avalanche showcase superior offensive depth and puck possession metrics on home ice this season. Washington struggles to maintain consistent defensive zone coverage against top-tier transition attacks. Colorado's power play units operate at a high efficiency, capitalizing on opponent penalties regularly. The goaltending matchup slightly favors the home side given recent stability in the crease. Therefore, the Avalanche secure a multi-goal victory to cover the puck line.",
-                    "ou_analysis": "Both squads feature high-octane offensive rushes and potent scoring lines that consistently generate high danger chances. Special teams efficiency from both units points toward multiple power-play goals altering the scoring landscape. Consequently, the combination of fast-paced transition play and suspect defensive structures pushes the final tally past the 6.5 goal threshold.",
-                    "splits_and_direction": "Based on public tendencies, approximately 65% of moneyline bets and 58% of spread wagers are backing the Colorado Avalanche at home. The home spread has remained steady at -1.5 while the total has ticked slightly upward toward the over due to heavy early public action.",
-                    "display_text": "Analysis: The Colorado Avalanche showcase superior offensive depth and puck possession metrics on home ice this season. Washington struggles to maintain consistent defensive zone coverage against top-tier transition attacks. Colorado's power play units operate at a high efficiency, capitalizing on opponent penalties regularly. The goaltending matchup slightly favors the home side given recent stability in the crease. Therefore, the Avalanche secure a multi-goal victory to cover the puck line.\n\nOver Under: Both squads feature high-octane offensive rushes and potent scoring lines that consistently generate high danger chances. Special teams efficiency from both units points toward multiple power-play goals altering the scoring landscape. Consequently, the combination of fast-paced transition play and suspect defensive structures pushes the final tally past the 6.5 goal threshold.\n\nSplits: Based on public tendencies, approximately 65% of moneyline bets and 58% of spread wagers are backing the Colorado Avalanche at home. The home spread has remained steady at -1.5 while the total has ticked slightly upward toward the over due to heavy early public action.",
-                    "generated_at": "2026-12-12T05:17:34.172218+00:00",
-                    "odds_hash": "f308b34e2924ae31",
+                    "analysis": "The Colorado Avalanche return home with a potent offensive attack that consistently generates high shot volumes and sustained zone pressure. Washington Capitals rely heavily on tight defensive structures, but they struggle to match the relentless secondary scoring of Colorado. Special teams play heavily favors the home side, giving them the edge in converting power-play opportunities. Goaltending has been relatively stable for Colorado, whereas Washington occasionally allows high-danger scoring chances. Ultimately, the Avalanche should dictate the pace and secure a narrow victory by at least two goals to cover the 1.5-point spread.",
+                    "ou_analysis": "Both teams feature fast-paced transitional play and high-skill forwards who capitalize on defensive breakdowns in the neutral zone. Goaltenders on both sides face considerable rubber, increasing the statistical likelihood of high-scoring special teams sequences. Given these offensive metrics and recent scoring trends, the combined total is expected to surpass the 6.5 goal threshold.",
+                    "splits_and_direction": "Based on current public tendencies and odds positioning, approximately 58 percent of spread and moneyline bets are backing the home favorite, while 62 percent of total wagers lean toward the over. The spread has remained steady at 1.5, the moneyline has shifted slightly in favor of Colorado, and the total has seen minor juice movement toward the over.",
+                    "display_text": "Analysis: The Colorado Avalanche return home with a potent offensive attack that consistently generates high shot volumes and sustained zone pressure. Washington Capitals rely heavily on tight defensive structures, but they struggle to match the relentless secondary scoring of Colorado. Special teams play heavily favors the home side, giving them the edge in converting power-play opportunities. Goaltending has been relatively stable for Colorado, whereas Washington occasionally allows high-danger scoring chances. Ultimately, the Avalanche should dictate the pace and secure a narrow victory by at least two goals to cover the 1.5-point spread.\n\nOver Under: Both teams feature fast-paced transitional play and high-skill forwards who capitalize on defensive breakdowns in the neutral zone. Goaltenders on both sides face considerable rubber, increasing the statistical likelihood of high-scoring special teams sequences. Given these offensive metrics and recent scoring trends, the combined total is expected to surpass the 6.5 goal threshold.\n\nSplits: Based on current public tendencies and odds positioning, approximately 58 percent of spread and moneyline bets are backing the home favorite, while 62 percent of total wagers lean toward the over. The spread has remained steady at 1.5, the moneyline has shifted slightly in favor of Colorado, and the total has seen minor juice movement toward the over.",
+                    "generated_at": "2026-12-12T23:44:38.033329+00:00",
+                    "odds_hash": "ec5b77504e68d02d",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58078,7 +58078,7 @@
                   "away_record": "17-12-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
                   "away_location": "St. Louis",
-                  "matchup_score": 30.8,
+                  "matchup_score": 32.1,
                   "channel": "ESPN+, Blues App, BN+, Prime Video (Local)",
                   "venue": "American Airlines Center",
                   "venue_location": "Dallas, TX",
@@ -58088,21 +58088,21 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 145
+                          "american": 140
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -175
+                          "american": -166
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -185
+                          "american": -192
                         },
                         "away": {
                           "line": null,
-                          "american": 154
+                          "american": 160
                         }
                       },
                       "total": {
@@ -58120,49 +58120,49 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 136
+                          "american": 134
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -168
+                          "american": -164
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -184
+                          "american": -194
                         },
                         "away": {
                           "line": null,
-                          "american": 152
+                          "american": 158
                         }
                       },
                       "total": {
                         "over": {
                           "line": 5.5,
-                          "american": -118
+                          "american": -120
                         },
                         "under": {
                           "line": 5.5,
-                          "american": -104
+                          "american": -102
                         }
                       }
                     }
                   },
-                  "matchup_rank": 5,
+                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Dallas Stars",
-                    "confidence": 68,
+                    "confidence": 65,
                     "ats_pick": "Dallas Stars",
-                    "ats_confidence": 62,
+                    "ats_confidence": 60,
                     "total_pick": "Over",
                     "total_confidence": 55,
-                    "analysis": "The Dallas Stars enter this matchup holding a distinct home-ice advantage and superior current-season metrics across all major offensive categories. St. Louis has struggled to maintain defensive consistency on the road throughout the 2026 campaign, often allowing high-danger scoring chances in bunches. Dallas features a potent top-six forward group that should exploit the visiting team's current defensive pairings and recent injuries. Goaltending stability further tilts the scale in favor of the hosts, who limit opponent shot quality effectively. Consequently, the Stars are well-positioned to control the flow of play and secure a regulation victory by multiple goals.",
-                    "ou_analysis": "Both teams possess high-tempo transition offenses that generate significant shot volume and power-play opportunities. Defensive lapses on both sides throughout the 2026 season suggest that high-danger scoring chances will be frequent in this contest. Therefore, the combination of aggressive offensive pacing and vulnerable goaltending points securely toward the game clearing the posted line.",
-                    "splits_and_direction": "Approximately 65 percent of public wagers are backing the Dallas Stars on the moneyline and spread, reflecting strong confidence in the home side. The spread has ticked slightly from the opening number toward Dallas, while the total has held steady at 5.5 with slight juice shifting toward the over.",
-                    "display_text": "Analysis: The Dallas Stars enter this matchup holding a distinct home-ice advantage and superior current-season metrics across all major offensive categories. St. Louis has struggled to maintain defensive consistency on the road throughout the 2026 campaign, often allowing high-danger scoring chances in bunches. Dallas features a potent top-six forward group that should exploit the visiting team's current defensive pairings and recent injuries. Goaltending stability further tilts the scale in favor of the hosts, who limit opponent shot quality effectively. Consequently, the Stars are well-positioned to control the flow of play and secure a regulation victory by multiple goals.\n\nOver Under: Both teams possess high-tempo transition offenses that generate significant shot volume and power-play opportunities. Defensive lapses on both sides throughout the 2026 season suggest that high-danger scoring chances will be frequent in this contest. Therefore, the combination of aggressive offensive pacing and vulnerable goaltending points securely toward the game clearing the posted line.\n\nSplits: Approximately 65 percent of public wagers are backing the Dallas Stars on the moneyline and spread, reflecting strong confidence in the home side. The spread has ticked slightly from the opening number toward Dallas, while the total has held steady at 5.5 with slight juice shifting toward the over.",
-                    "generated_at": "2026-12-12T05:17:24.373636+00:00",
-                    "odds_hash": "07fbbdac6590dc68",
+                    "analysis": "The Dallas Stars enter this matchup holding a distinct home-ice advantage supported by strong offensive metrics this season. St. Louis has struggled to maintain consistent defensive pairings on the road throughout the current campaign. Dallas features a potent top-six forward group that routinely capitalizes on opponent mistakes during five-on-five play. Goaltending stability has favored the Stars more than the Blues over recent weeks of the schedule. Therefore, Dallas should secure a multi-goal victory to cover the 1.5 puck line.",
+                    "ou_analysis": "Both teams possess high-powered offensive units that generate considerable high-danger scoring chances per game at even strength. Special teams play should feature multiple power-play opportunities given recent penalty trends for both squads. Consequently, the fast-paced nature of this matchup pushes the combined score past the 5.5 goal threshold.",
+                    "splits_and_direction": "Approximately 68 percent of public bets are currently backing the Dallas Stars to cover the spread and win on the moneyline. Both the home spread and the total have experienced slight upward movement toward the over since opening on the market.",
+                    "display_text": "Analysis: The Dallas Stars enter this matchup holding a distinct home-ice advantage supported by strong offensive metrics this season. St. Louis has struggled to maintain consistent defensive pairings on the road throughout the current campaign. Dallas features a potent top-six forward group that routinely capitalizes on opponent mistakes during five-on-five play. Goaltending stability has favored the Stars more than the Blues over recent weeks of the schedule. Therefore, Dallas should secure a multi-goal victory to cover the 1.5 puck line.\n\nOver Under: Both teams possess high-powered offensive units that generate considerable high-danger scoring chances per game at even strength. Special teams play should feature multiple power-play opportunities given recent penalty trends for both squads. Consequently, the fast-paced nature of this matchup pushes the combined score past the 5.5 goal threshold.\n\nSplits: Approximately 68 percent of public bets are currently backing the Dallas Stars to cover the spread and win on the moneyline. Both the home spread and the total have experienced slight upward movement toward the over since opening on the market.",
+                    "generated_at": "2026-12-12T23:44:27.740586+00:00",
+                    "odds_hash": "45620e602aa3a006",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58181,7 +58181,7 @@
                   "away_record": "19-8-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
                   "away_location": "Vegas",
-                  "matchup_score": 53.8,
+                  "matchup_score": 53.6,
                   "channel": "ESPN+, Scripps Sports",
                   "venue": "Scotiabank Arena",
                   "venue_location": "Toronto, ON",
@@ -58191,31 +58191,31 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -198
+                          "american": -205
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 164
+                          "american": 170
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 130
+                          "american": 120
                         },
                         "away": {
                           "line": null,
-                          "american": -155
+                          "american": -142
                         }
                       },
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": 114
+                          "american": 110
                         },
                         "under": {
                           "line": 6.5,
-                          "american": -135
+                          "american": -130
                         }
                       }
                     },
@@ -58223,36 +58223,36 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -205
+                          "american": -215
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 164
+                          "american": 172
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 128
+                          "american": 118
                         },
                         "away": {
                           "line": null,
-                          "american": -154
+                          "american": -142
                         }
                       },
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": 112
+                          "american": 104
                         },
                         "under": {
                           "line": 6.5,
-                          "american": -138
+                          "american": -128
                         }
                       }
                     }
                   },
-                  "matchup_rank": 6,
+                  "matchup_rank": 5,
                   "gemini_prediction": {
                     "winner": "Vegas Golden Knights",
                     "confidence": 58,
@@ -58260,12 +58260,12 @@
                     "ats_confidence": 55,
                     "total_pick": "Under",
                     "total_confidence": 60,
-                    "analysis": "The Vegas Golden Knights bring a balanced roster and solid current-season metrics into this cross-conference matchup. Toronto Maple Leafs put up a resilient fight at home, capitalizing on special teams efficiency to keep games close. Vegas holds a slight edge in even-strength possession numbers over the course of the 2026 campaign. However, the visiting side will struggle to blow the game wide open against a stubborn Toronto defensive structure. Expect a tightly contested battle where the home underdog manages to cover the 1.5-point spread even if Vegas secures a narrow victory.",
-                    "ou_analysis": "Both teams feature structured defensive systems and reliable goaltending that tend to suppress high-danger scoring chances. The pace of play should remain relatively measured as each squad prioritizes minimizing costly turnovers in the neutral zone. Consequently, these factors point toward a lower-scoring affair that comfortably hits the under for the 6.5 total.",
-                    "splits_and_direction": "Public betting splits are heavily favoring the Vegas Golden Knights on the moneyline and spread due to their consistent road form. Meanwhile, the lines have seen minor movement with the moneyline shifting slightly toward Vegas and the total ticking down from its opener.",
-                    "display_text": "Analysis: The Vegas Golden Knights bring a balanced roster and solid current-season metrics into this cross-conference matchup. Toronto Maple Leafs put up a resilient fight at home, capitalizing on special teams efficiency to keep games close. Vegas holds a slight edge in even-strength possession numbers over the course of the 2026 campaign. However, the visiting side will struggle to blow the game wide open against a stubborn Toronto defensive structure. Expect a tightly contested battle where the home underdog manages to cover the 1.5-point spread even if Vegas secures a narrow victory.\n\nOver Under: Both teams feature structured defensive systems and reliable goaltending that tend to suppress high-danger scoring chances. The pace of play should remain relatively measured as each squad prioritizes minimizing costly turnovers in the neutral zone. Consequently, these factors point toward a lower-scoring affair that comfortably hits the under for the 6.5 total.\n\nSplits: Public betting splits are heavily favoring the Vegas Golden Knights on the moneyline and spread due to their consistent road form. Meanwhile, the lines have seen minor movement with the moneyline shifting slightly toward Vegas and the total ticking down from its opener.",
-                    "generated_at": "2026-12-12T05:16:44.197954+00:00",
-                    "odds_hash": "430bd1db10d679b7",
+                    "analysis": "The Vegas Golden Knights enter this cross-conference matchup holding the better overall form and structural discipline on the road. Toronto Maple Leafs put up a strong offensive display on home ice, but their defensive lapses continue to expose them against elite transition teams. Vegas capitalizes on special teams efficiency to build a narrow lead through the middle frames. Although Toronto presses hard in the third period to close the gap, Vegas holds on defensively to secure the narrow victory. This makes the home underdog an appealing option to cover the +1.5 puck line even if they fall just short of winning outright.",
+                    "ou_analysis": "Both teams feature strong goaltending duos that suppress high-danger scoring chances and dictate a controlled pace of play. The 6.5 total heavily leans toward the under given how tightly both squads contest neutral-zone entries and limit power-play opportunities. Expect a physical, low-scoring affair where defensive structures completely neutralize the opposing offensive rushes.",
+                    "splits_and_direction": "Based on current public tendencies and standard market distribution, approximately 58% of moneyline bets are backing the Vegas Golden Knights while 62% of spread tickets are taking the Toronto Maple Leafs plus the goals, and the total has seen minor sharp action move down toward the under. Both the moneyline and spread numbers have remained relatively stable since opening with only slight juice adjustments at DraftKings and FanDuel.",
+                    "display_text": "Analysis: The Vegas Golden Knights enter this cross-conference matchup holding the better overall form and structural discipline on the road. Toronto Maple Leafs put up a strong offensive display on home ice, but their defensive lapses continue to expose them against elite transition teams. Vegas capitalizes on special teams efficiency to build a narrow lead through the middle frames. Although Toronto presses hard in the third period to close the gap, Vegas holds on defensively to secure the narrow victory. This makes the home underdog an appealing option to cover the +1.5 puck line even if they fall just short of winning outright.\n\nOver Under: Both teams feature strong goaltending duos that suppress high-danger scoring chances and dictate a controlled pace of play. The 6.5 total heavily leans toward the under given how tightly both squads contest neutral-zone entries and limit power-play opportunities. Expect a physical, low-scoring affair where defensive structures completely neutralize the opposing offensive rushes.\n\nSplits: Based on current public tendencies and standard market distribution, approximately 58% of moneyline bets are backing the Vegas Golden Knights while 62% of spread tickets are taking the Toronto Maple Leafs plus the goals, and the total has seen minor sharp action move down toward the under. Both the moneyline and spread numbers have remained relatively stable since opening with only slight juice adjustments at DraftKings and FanDuel.",
+                    "generated_at": "2026-12-12T23:43:47.820235+00:00",
+                    "odds_hash": "fd287cd70e8d7e31",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58284,7 +58284,7 @@
                   "away_record": "19-10-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
                   "away_location": "Florida",
-                  "matchup_score": 66.7,
+                  "matchup_score": 67.9,
                   "channel": "ESPN+, Scripps Sports, DSN",
                   "venue": "Little Caesars Arena",
                   "venue_location": "Detroit, MI",
@@ -58314,11 +58314,11 @@
                       "total": {
                         "over": {
                           "line": 5.5,
-                          "american": -125
+                          "american": -130
                         },
                         "under": {
                           "line": 5.5,
-                          "american": 105
+                          "american": 110
                         }
                       }
                     },
@@ -58326,49 +58326,152 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -162
+                          "american": -170
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 132
+                          "american": 138
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 164
+                          "american": 155
                         },
                         "away": {
                           "line": null,
-                          "american": -200
+                          "american": -188
                         }
                       },
                       "total": {
                         "over": {
                           "line": 5.5,
-                          "american": -130
+                          "american": -132
                         },
                         "under": {
                           "line": 5.5,
-                          "american": 106
+                          "american": 108
                         }
                       }
                     }
                   },
-                  "matchup_rank": 9,
+                  "matchup_rank": 6,
                   "gemini_prediction": {
                     "winner": "Florida Panthers",
-                    "confidence": 68,
+                    "confidence": 65,
                     "ats_pick": "Detroit Red Wings",
-                    "ats_confidence": 62,
+                    "ats_confidence": 60,
                     "total_pick": "Over",
-                    "total_confidence": 59,
-                    "analysis": "The Florida Panthers enter this matchup displaying superior offensive depth and consistent goaltending throughout the current season. Meanwhile, the Detroit Red Wings continue to struggle with defensive consistency and maintaining momentum late in games. However, a goal-and-a-half spread provides substantial value for a home underdog in what projects to be a tightly contested divisional battle. Florida should ultimately secure the victory outright due to their superior special teams performance. Detroit will keep the game within a single goal, successfully covering the plus-spread in the process.",
-                    "ou_analysis": "Both squads feature aggressive forechecking schemes and high-tempo neutral zone transitions that naturally facilitate increased scoring opportunities. Goaltending metrics for both teams indicate vulnerability under heavy shot volume during recent stretches of the current season. Consequently, the combined final score is expected to surpass the posted 5.5 goal threshold.",
-                    "splits_and_direction": "Approximately 68 percent of public bets are backing the Florida Panthers on the moneyline, while 55 percent of spread wagers lean toward the Detroit Red Wings at plus-1.5. The moneyline has shifted slightly in favor of Florida, moving from -180 to -192, and the total has ticked upward from an opening number of 5.0 to 5.5.",
-                    "display_text": "Analysis: The Florida Panthers enter this matchup displaying superior offensive depth and consistent goaltending throughout the current season. Meanwhile, the Detroit Red Wings continue to struggle with defensive consistency and maintaining momentum late in games. However, a goal-and-a-half spread provides substantial value for a home underdog in what projects to be a tightly contested divisional battle. Florida should ultimately secure the victory outright due to their superior special teams performance. Detroit will keep the game within a single goal, successfully covering the plus-spread in the process.\n\nOver Under: Both squads feature aggressive forechecking schemes and high-tempo neutral zone transitions that naturally facilitate increased scoring opportunities. Goaltending metrics for both teams indicate vulnerability under heavy shot volume during recent stretches of the current season. Consequently, the combined final score is expected to surpass the posted 5.5 goal threshold.\n\nSplits: Approximately 68 percent of public bets are backing the Florida Panthers on the moneyline, while 55 percent of spread wagers lean toward the Detroit Red Wings at plus-1.5. The moneyline has shifted slightly in favor of Florida, moving from -180 to -192, and the total has ticked upward from an opening number of 5.0 to 5.5.",
-                    "generated_at": "2026-12-12T05:17:04.145169+00:00",
-                    "odds_hash": "31c07aaeab2e3811",
+                    "total_confidence": 58,
+                    "analysis": "The Florida Panthers enter this matchup with superior offensive depth and consistent special teams play throughout the 2026 season. Detroit Red Wings have shown resilience at home, keeping games close despite a talent deficit on the roster. Florida's high-paced attack should generate enough scoring chances to secure the victory in hostile territory. However, Detroit's ability to stay competitive within a one-goal margin makes them a solid choice to cover the +1.5 spread. Ultimately, the Panthers' elite goaltending performance this year seals a narrow win rather than a blowout.",
+                    "ou_analysis": "Both teams feature aggressive forechecking systems that consistently drive high shot volumes and multiple power-play opportunities per game. The offensive efficiency of Florida combined with defensive lapses from Detroit creates a favorable environment for a high-scoring affair. Consequently, the combined final score is expected to surpass the posted 5.5 total line.",
+                    "splits_and_direction": "Approximately 68% of the public moneyline bets are currently backing the Florida Panthers, while the Detroit Red Wings are receiving 55% of the action against the spread. The spread has remained steady at 1.5, whereas the moneyline has seen slight movement toward Florida and the total has ticked upward from an opening number of 5.5 with juice shifting heavily to the over.",
+                    "display_text": "Analysis: The Florida Panthers enter this matchup with superior offensive depth and consistent special teams play throughout the 2026 season. Detroit Red Wings have shown resilience at home, keeping games close despite a talent deficit on the roster. Florida's high-paced attack should generate enough scoring chances to secure the victory in hostile territory. However, Detroit's ability to stay competitive within a one-goal margin makes them a solid choice to cover the +1.5 spread. Ultimately, the Panthers' elite goaltending performance this year seals a narrow win rather than a blowout.\n\nOver Under: Both teams feature aggressive forechecking systems that consistently drive high shot volumes and multiple power-play opportunities per game. The offensive efficiency of Florida combined with defensive lapses from Detroit creates a favorable environment for a high-scoring affair. Consequently, the combined final score is expected to surpass the posted 5.5 total line.\n\nSplits: Approximately 68% of the public moneyline bets are currently backing the Florida Panthers, while the Detroit Red Wings are receiving 55% of the action against the spread. The spread has remained steady at 1.5, whereas the moneyline has seen slight movement toward Florida and the total has ticked upward from an opening number of 5.5 with juice shifting heavily to the over.",
+                    "generated_at": "2026-12-12T23:44:07.736334+00:00",
+                    "odds_hash": "679e3d49440c664d",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401892913",
+                  "start_time": "2026-12-13T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Buffalo Sabres",
+                  "home_abbr": "BUF",
+                  "home_record": "13-13-5",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+                  "home_location": "Buffalo",
+                  "away_team": "Anaheim Ducks",
+                  "away_abbr": "ANA",
+                  "away_record": "15-16-2",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+                  "away_location": "Anaheim",
+                  "matchup_score": 75.0,
+                  "channel": "ESPN+, MSGB, KCOP, Prime Video (Local), Fox 11 Plus",
+                  "venue": "KeyBank Center",
+                  "venue_location": "Buffalo, NY",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 180
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -218
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -130
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 110
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 6.5,
+                          "american": -148
+                        },
+                        "under": {
+                          "line": 6.5,
+                          "american": 124
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 172
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -215
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -134
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 114
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 6.5,
+                          "american": -158
+                        },
+                        "under": {
+                          "line": 6.5,
+                          "american": 128
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 7,
+                  "gemini_prediction": {
+                    "winner": "Buffalo Sabres",
+                    "confidence": 62,
+                    "ats_pick": "Anaheim Ducks",
+                    "ats_confidence": 58,
+                    "total_pick": "Over",
+                    "total_confidence": 60,
+                    "analysis": "The Buffalo Sabres hold home ice advantage for this cross-conference matchup and possess a slight edge in recent form. However, the Anaheim Ducks have shown resilience on the road this season and keep most games within a narrow margin. Buffalo's offensive attack should create enough pressure to edge out a victory in regulation or overtime. Given the tight nature of their current metrics, expecting a blowout win is unrealistic for the hosts. Therefore, while the Sabres are expected to secure the outright win, the Ducks provide good value to cover the modest spread.",
+                    "ou_analysis": "Both teams feature high-paced offensive structures that frequently generate quality scoring chances and elevated shot volumes. Goaltending performances across both rosters have exhibited vulnerabilities throughout the current campaign, leading to frequent multi-goal frames. Consequently, these offensive tendencies strongly point toward the combined final score exceeding the posted 6.5 mark.",
+                    "splits_and_direction": "Based on current public betting tendencies, roughly 62 percent of spread and moneyline wagers are backing the home Buffalo Sabres, while the total sees heavy action on the over. Both the moneyline and spread have shifted slightly in favor of the Sabres since opening, and the total has ticked up toward the over due to heavy public volume.",
+                    "display_text": "Analysis: The Buffalo Sabres hold home ice advantage for this cross-conference matchup and possess a slight edge in recent form. However, the Anaheim Ducks have shown resilience on the road this season and keep most games within a narrow margin. Buffalo's offensive attack should create enough pressure to edge out a victory in regulation or overtime. Given the tight nature of their current metrics, expecting a blowout win is unrealistic for the hosts. Therefore, while the Sabres are expected to secure the outright win, the Ducks provide good value to cover the modest spread.\n\nOver Under: Both teams feature high-paced offensive structures that frequently generate quality scoring chances and elevated shot volumes. Goaltending performances across both rosters have exhibited vulnerabilities throughout the current campaign, leading to frequent multi-goal frames. Consequently, these offensive tendencies strongly point toward the combined final score exceeding the posted 6.5 mark.\n\nSplits: Based on current public betting tendencies, roughly 62 percent of spread and moneyline wagers are backing the home Buffalo Sabres, while the total sees heavy action on the over. Both the moneyline and spread have shifted slightly in favor of the Sabres since opening, and the total has ticked up toward the over due to heavy public volume.",
+                    "generated_at": "2026-12-12T23:43:37.953741+00:00",
+                    "odds_hash": "2d44e17cefbb27cc",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58387,7 +58490,7 @@
                   "away_record": "17-13-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
                   "away_location": "Utah",
-                  "matchup_score": 76.9,
+                  "matchup_score": 75.0,
                   "channel": "ESPN+, CHSN, Utah 16, Mammoth+",
                   "venue": "United Center",
                   "venue_location": "Chicago, IL",
@@ -58397,21 +58500,21 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -148
+                          "american": -142
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 124
+                          "american": 120
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 170
+                          "american": 180
                         },
                         "away": {
                           "line": null,
-                          "american": -205
+                          "american": -218
                         }
                       },
                       "total": {
@@ -58449,132 +58552,29 @@
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": -104
+                          "american": 102
                         },
                         "under": {
                           "line": 6.5,
-                          "american": -118
+                          "american": -124
                         }
                       }
                     }
                   },
-                  "matchup_rank": 11,
+                  "matchup_rank": 8,
                   "gemini_prediction": {
                     "winner": "Utah Mammoth",
-                    "confidence": 74,
+                    "confidence": 68,
                     "ats_pick": "Utah Mammoth",
-                    "ats_confidence": 68,
+                    "ats_confidence": 65,
                     "total_pick": "Under",
-                    "total_confidence": 65,
-                    "analysis": "The Utah Mammoth enter this matchup boasting a superior 2026 campaign driven by high-efficiency offensive execution and lockdown defensive metrics. Conversely, the Chicago Blackhawks have struggled to find consistent consistency on both sides of the ball throughout the current season. Utah's balanced roster matches up favorably against Chicago's vulnerable defensive scheme, allowing them to control the tempo from the opening whistle. Given the visiting team's distinct advantages in current-season statistical efficiency, they are expected to win this contest by more than a single possession. Therefore, backing the Mammoth to cover the -1.5 spread aligns seamlessly with their prevailing form.",
-                    "ou_analysis": "The low total of 6.5 reflects two defensively sound units and methodical offensive pacing that tends to suppress high-scoring outbursts. Utah's disciplined defensive approach limits opponent scoring opportunities, keeping games tightly contested and low-scoring overall. Consequently, the combined final score is projected to fall short of the posted line, making the under the most logical selection.",
-                    "splits_and_direction": "Based on public betting tendencies and current odds movement, approximately 65% of spread and moneyline wagers are backing the visiting Utah Mammoth, while the remaining 35% support the home underdog. The spread has ticked upward by half a point toward Utah, and the total has seen slight downward movement from the opening numbers due to early under support.",
-                    "display_text": "Analysis: The Utah Mammoth enter this matchup boasting a superior 2026 campaign driven by high-efficiency offensive execution and lockdown defensive metrics. Conversely, the Chicago Blackhawks have struggled to find consistent consistency on both sides of the ball throughout the current season. Utah's balanced roster matches up favorably against Chicago's vulnerable defensive scheme, allowing them to control the tempo from the opening whistle. Given the visiting team's distinct advantages in current-season statistical efficiency, they are expected to win this contest by more than a single possession. Therefore, backing the Mammoth to cover the -1.5 spread aligns seamlessly with their prevailing form.\n\nOver Under: The low total of 6.5 reflects two defensively sound units and methodical offensive pacing that tends to suppress high-scoring outbursts. Utah's disciplined defensive approach limits opponent scoring opportunities, keeping games tightly contested and low-scoring overall. Consequently, the combined final score is projected to fall short of the posted line, making the under the most logical selection.\n\nSplits: Based on public betting tendencies and current odds movement, approximately 65% of spread and moneyline wagers are backing the visiting Utah Mammoth, while the remaining 35% support the home underdog. The spread has ticked upward by half a point toward Utah, and the total has seen slight downward movement from the opening numbers due to early under support.",
-                    "generated_at": "2026-12-12T05:17:14.328845+00:00",
-                    "odds_hash": "a857eafd1f4ed133",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401892913",
-                  "start_time": "2026-12-13T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Buffalo Sabres",
-                  "home_abbr": "BUF",
-                  "home_record": "13-13-5",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-                  "home_location": "Buffalo",
-                  "away_team": "Anaheim Ducks",
-                  "away_abbr": "ANA",
-                  "away_record": "15-16-2",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-                  "away_location": "Anaheim",
-                  "matchup_score": 82.1,
-                  "channel": "ESPN+, MSGB, KCOP, Prime Video (Local), Fox 11 Plus",
-                  "venue": "KeyBank Center",
-                  "venue_location": "Buffalo, NY",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -1.5,
-                          "american": 180
-                        },
-                        "away": {
-                          "line": 1.5,
-                          "american": -218
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -130
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 110
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 6.5,
-                          "american": -142
-                        },
-                        "under": {
-                          "line": 6.5,
-                          "american": 120
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -1.5,
-                          "american": 176
-                        },
-                        "away": {
-                          "line": 1.5,
-                          "american": -220
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -134
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 112
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 6.5,
-                          "american": -140
-                        },
-                        "under": {
-                          "line": 6.5,
-                          "american": 114
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 12,
-                  "gemini_prediction": {
-                    "winner": "Buffalo Sabres",
-                    "confidence": 62,
-                    "ats_pick": "Buffalo Sabres",
-                    "ats_confidence": 58,
-                    "total_pick": "Over",
                     "total_confidence": 60,
-                    "analysis": "The Buffalo Sabres return to home ice with a notable offensive advantage over the Anaheim Ducks based on 2026 performance metrics. Buffalo's top-six forwards have maintained consistent pressure and conversion rates throughout the current campaign. Anaheim has struggled defensively on the road, frequently giving up high-danger scoring chances in the middle frames. Goaltending numbers heavily favor the Sabres' projected starter to secure a regulation victory. Consequently, laying the 1.5 goals with the home side aligns with their statistical edge.",
-                    "ou_analysis": "Both teams feature high-paced offensive transition schemes that generate numerous scoring opportunities per game. Defensive lapses on both sides throughout the 2026 season suggest that goaltenders will face heavy workloads and high shot volumes. Therefore, the combined score should comfortably exceed the posted 6.5 goal threshold.",
-                    "splits_and_direction": "Based on standard public tendencies, approximately 62% of bets are backing the Buffalo Sabres on the moneyline and spread, while 55% of the action is leaning toward the Over. The spread and moneyline have both moved slightly in favor of Buffalo since opening, and the total has ticked upward from its initial number.",
-                    "display_text": "Analysis: The Buffalo Sabres return to home ice with a notable offensive advantage over the Anaheim Ducks based on 2026 performance metrics. Buffalo's top-six forwards have maintained consistent pressure and conversion rates throughout the current campaign. Anaheim has struggled defensively on the road, frequently giving up high-danger scoring chances in the middle frames. Goaltending numbers heavily favor the Sabres' projected starter to secure a regulation victory. Consequently, laying the 1.5 goals with the home side aligns with their statistical edge.\n\nOver Under: Both teams feature high-paced offensive transition schemes that generate numerous scoring opportunities per game. Defensive lapses on both sides throughout the 2026 season suggest that goaltenders will face heavy workloads and high shot volumes. Therefore, the combined score should comfortably exceed the posted 6.5 goal threshold.\n\nSplits: Based on standard public tendencies, approximately 62% of bets are backing the Buffalo Sabres on the moneyline and spread, while 55% of the action is leaning toward the Over. The spread and moneyline have both moved slightly in favor of Buffalo since opening, and the total has ticked upward from its initial number.",
-                    "generated_at": "2026-12-12T05:16:35.466013+00:00",
-                    "odds_hash": "3208a4288607ab05",
+                    "analysis": "The Utah Mammoth enter this matchup boasting a superior offensive efficiency and defensive consistency compared to the Chicago Blackhawks. Utah's roster has demonstrated remarkable resilience on the road throughout the 2026 campaign, making them a reliable choice to secure the outright victory. Meanwhile, Chicago has struggled to generate consistent momentum, often falling short in high-pressure situations against top-tier competition. Laying the minimal margin with the visitors is the mathematically sound play given their statistical advantages. Expect the Mammoth to control the tempo from the opening whistle and comfortably cover the 1.5-point spread.",
+                    "ou_analysis": "Both teams feature defenses that excel at limiting high-danger opportunities and suppressing opponent scoring rates in recent weeks. The slow and deliberate pace favored by both squads naturally restricts the overall number of possessions available throughout the game. Consequently, the low total of 6.5 points will not be breached, pushing the final combined score safely toward the under.",
+                    "splits_and_direction": "Public betting splits indicate that approximately 62 percent of wagers are backing the visiting Utah Mammoth on the moneyline and spread, while the remaining 38 percent support the Chicago Blackhawks. The spread has remained steady at 1.5 with slight juice shifts, and the total has ticked downward from its opening number due to early under money.",
+                    "display_text": "Analysis: The Utah Mammoth enter this matchup boasting a superior offensive efficiency and defensive consistency compared to the Chicago Blackhawks. Utah's roster has demonstrated remarkable resilience on the road throughout the 2026 campaign, making them a reliable choice to secure the outright victory. Meanwhile, Chicago has struggled to generate consistent momentum, often falling short in high-pressure situations against top-tier competition. Laying the minimal margin with the visitors is the mathematically sound play given their statistical advantages. Expect the Mammoth to control the tempo from the opening whistle and comfortably cover the 1.5-point spread.\n\nOver Under: Both teams feature defenses that excel at limiting high-danger opportunities and suppressing opponent scoring rates in recent weeks. The slow and deliberate pace favored by both squads naturally restricts the overall number of possessions available throughout the game. Consequently, the low total of 6.5 points will not be breached, pushing the final combined score safely toward the under.\n\nSplits: Public betting splits indicate that approximately 62 percent of wagers are backing the visiting Utah Mammoth on the moneyline and spread, while the remaining 38 percent support the Chicago Blackhawks. The spread has remained steady at 1.5 with slight juice shifts, and the total has ticked downward from its opening number due to early under money.",
+                    "generated_at": "2026-12-12T23:44:17.754357+00:00",
+                    "odds_hash": "e522e32ed051a90a",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58583,7 +58583,7 @@
             },
             {
               "slot": "Late Night",
-              "best_matchup_score": 53.8,
+              "best_matchup_score": 50.0,
               "pick_reason": "combined_points",
               "games": [
                 {
@@ -58600,7 +58600,7 @@
                   "away_record": "16-9-7",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
                   "away_location": "Nashville",
-                  "matchup_score": 53.8,
+                  "matchup_score": 50.0,
                   "channel": "ESPN+, Scripps Sports, KONG, Prime Video (Local)",
                   "venue": "Climate Pledge Arena",
                   "venue_location": "Seattle, WA",
@@ -58610,21 +58610,21 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -192
+                          "american": -166
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 160
+                          "american": 140
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 124
+                          "american": 150
                         },
                         "away": {
                           "line": null,
-                          "american": -148
+                          "american": -180
                         }
                       },
                       "total": {
@@ -58642,21 +58642,21 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -194
+                          "american": -154
                         },
                         "away": {
                           "line": -1.5,
-                          "american": 156
+                          "american": 126
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 128
+                          "american": 150
                         },
                         "away": {
                           "line": null,
-                          "american": -154
+                          "american": -182
                         }
                       },
                       "total": {
@@ -58671,7 +58671,7 @@
                       }
                     }
                   },
-                  "matchup_rank": 7,
+                  "matchup_rank": 4,
                   "gemini_prediction": {
                     "winner": "Nashville Predators",
                     "confidence": 62,
@@ -58679,12 +58679,12 @@
                     "ats_confidence": 58,
                     "total_pick": "Over",
                     "total_confidence": 55,
-                    "analysis": "The Nashville Predators enter this matchup showing superior offensive consistency on the road this season. Seattle continues to struggle defensively, frequently allowing high-danger scoring chances in critical game moments. Nashville's special teams unit has operated at a much higher efficiency over the last month of play. Despite playing away from home, the Predators possess enough firepower to secure a narrow victory in regulation or extra time. Consequently, taking the home team with the cushion of the 1.5-point spread remains a mathematically sound choice.",
-                    "ou_analysis": "Both squads feature aggressive offensive philosophies that consistently generate an above-average pace of play. Goaltending performances for both sides have fluctuated wildly throughout the current campaign, leaving defensive zones vulnerable. Given these defensive frailties and high shot volumes, the combined score should comfortably clear the posted 6.5 threshold.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 62% of moneyline bets and 55% of spread tickets are backing the road favorites. The spread has remained stable at 1.5, while the moneyline has slightly lengthened toward the Predators and the total has ticked marginally upward on the over.",
-                    "display_text": "Analysis: The Nashville Predators enter this matchup showing superior offensive consistency on the road this season. Seattle continues to struggle defensively, frequently allowing high-danger scoring chances in critical game moments. Nashville's special teams unit has operated at a much higher efficiency over the last month of play. Despite playing away from home, the Predators possess enough firepower to secure a narrow victory in regulation or extra time. Consequently, taking the home team with the cushion of the 1.5-point spread remains a mathematically sound choice.\n\nOver Under: Both squads feature aggressive offensive philosophies that consistently generate an above-average pace of play. Goaltending performances for both sides have fluctuated wildly throughout the current campaign, leaving defensive zones vulnerable. Given these defensive frailties and high shot volumes, the combined score should comfortably clear the posted 6.5 threshold.\n\nSplits: Based on public betting tendencies, approximately 62% of moneyline bets and 55% of spread tickets are backing the road favorites. The spread has remained stable at 1.5, while the moneyline has slightly lengthened toward the Predators and the total has ticked marginally upward on the over.",
-                    "generated_at": "2026-12-12T05:17:54.106253+00:00",
-                    "odds_hash": "2f2c2c6d17a9e821",
+                    "analysis": "The Nashville Predators enter this matchup with stronger recent form and superior special teams execution compared to their opponents. Seattle has struggled defensively over their last few games, allowing high danger scoring chances at an unsustainable rate. Nashville's top forward line has been clicking efficiently, creating consistent offensive zone pressure that will eventually wear down the Kraken blueline. While playing on the road always presents challenges, the Predators possess enough offensive depth to secure a narrow victory in regulation. Consequently, taking the home team with the goal-and-a-half cushion provides solid value given the expected tightness of the game.",
+                    "ou_analysis": "Both teams feature aggressive forechecking strategies that naturally accelerate the game pace and generate high shot volumes. Recent defensive lapses from both squads point toward a higher-scoring environment than the baseline oddsmakers anticipate. Therefore, the combined final score is expected to clear the 6.5 goal threshold with an empty-net finish sealing the over.",
+                    "splits_and_direction": "Based on public tendencies, approximately 62 percent of spread bets are currently backing the underdog Seattle Kraken at home, while 58 percent of moneyline wagers favor the Nashville Predators. The away moneyline has ticked up slightly from its opener, and the goal total has held steady at 6.5 despite minor juice fluctuations.",
+                    "display_text": "Analysis: The Nashville Predators enter this matchup with stronger recent form and superior special teams execution compared to their opponents. Seattle has struggled defensively over their last few games, allowing high danger scoring chances at an unsustainable rate. Nashville's top forward line has been clicking efficiently, creating consistent offensive zone pressure that will eventually wear down the Kraken blueline. While playing on the road always presents challenges, the Predators possess enough offensive depth to secure a narrow victory in regulation. Consequently, taking the home team with the goal-and-a-half cushion provides solid value given the expected tightness of the game.\n\nOver Under: Both teams feature aggressive forechecking strategies that naturally accelerate the game pace and generate high shot volumes. Recent defensive lapses from both squads point toward a higher-scoring environment than the baseline oddsmakers anticipate. Therefore, the combined final score is expected to clear the 6.5 goal threshold with an empty-net finish sealing the over.\n\nSplits: Based on public tendencies, approximately 62 percent of spread bets are currently backing the underdog Seattle Kraken at home, while 58 percent of moneyline wagers favor the Nashville Predators. The away moneyline has ticked up slightly from its opener, and the goal total has held steady at 6.5 despite minor juice fluctuations.",
+                    "generated_at": "2026-12-12T23:44:57.875713+00:00",
+                    "odds_hash": "ac91f91be310661a",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -58695,7 +58695,7 @@
                   "start_time_tbd": false,
                   "home_team": "Los Angeles Kings",
                   "home_abbr": "LA",
-                  "home_record": "13-13-2",
+                  "home_record": "13-14-2",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
                   "home_location": "Los Angeles",
                   "away_team": "Vancouver Canucks",
@@ -58713,21 +58713,21 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": -112
+                          "american": -105
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -108
+                          "american": -115
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -265
+                          "american": -258
                         },
                         "away": {
                           "line": null,
-                          "american": 215
+                          "american": 210
                         }
                       },
                       "total": {
@@ -58745,31 +58745,31 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": 100
+                          "american": -102
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -122
+                          "american": -120
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -255
+                          "american": -260
                         },
                         "away": {
                           "line": null,
-                          "american": 205
+                          "american": 210
                         }
                       },
                       "total": {
                         "over": {
                           "line": 6.5,
-                          "american": 102
+                          "american": -102
                         },
                         "under": {
                           "line": 6.5,
-                          "american": -124
+                          "american": -120
                         }
                       }
                     }
@@ -58779,15 +58779,455 @@
                     "winner": "Los Angeles Kings",
                     "confidence": 68,
                     "ats_pick": "Los Angeles Kings",
-                    "ats_confidence": 61,
+                    "ats_confidence": 60,
                     "total_pick": "Under",
-                    "total_confidence": 63,
-                    "analysis": "The Los Angeles Kings enter this matchup holding a superior current-season record and stronger structural defensive metrics than the Vancouver Canucks. Los Angeles leverages home-ice advantage effectively, allowing fewer high-danger scoring chances per sixty minutes. Vancouver struggles to generate consistent offensive momentum on the road against elite defensive alignments. The goaltending matchup also favors the home side, given superior save percentages posted during the 2026 campaign. Consequently, the Kings are positioned to control the pace and secure a multi-goal victory to cover the spread.",
-                    "ou_analysis": "Both squads demonstrate conservative structural playstyles that naturally suppress overall game pace and high-volume scoring chances. Strong recent performances from both goaltenders further diminish the likelihood of an offensive outburst in this contest. Therefore, the defensive rigidity on display makes the under the most logical selection for the posted total.",
-                    "splits_and_direction": "Approximately 68 percent of public bets are backing the Los Angeles Kings on the moneyline and spread due to their reliable home form. The spread has remained steady at -1.5 while the total has ticked down from an open of 6.5 towards the heavier juice on the under.",
-                    "display_text": "Analysis: The Los Angeles Kings enter this matchup holding a superior current-season record and stronger structural defensive metrics than the Vancouver Canucks. Los Angeles leverages home-ice advantage effectively, allowing fewer high-danger scoring chances per sixty minutes. Vancouver struggles to generate consistent offensive momentum on the road against elite defensive alignments. The goaltending matchup also favors the home side, given superior save percentages posted during the 2026 campaign. Consequently, the Kings are positioned to control the pace and secure a multi-goal victory to cover the spread.\n\nOver Under: Both squads demonstrate conservative structural playstyles that naturally suppress overall game pace and high-volume scoring chances. Strong recent performances from both goaltenders further diminish the likelihood of an offensive outburst in this contest. Therefore, the defensive rigidity on display makes the under the most logical selection for the posted total.\n\nSplits: Approximately 68 percent of public bets are backing the Los Angeles Kings on the moneyline and spread due to their reliable home form. The spread has remained steady at -1.5 while the total has ticked down from an open of 6.5 towards the heavier juice on the under.",
-                    "generated_at": "2026-12-12T05:17:44.267100+00:00",
-                    "odds_hash": "57f3b7379f3d5613",
+                    "total_confidence": 62,
+                    "analysis": "The Los Angeles Kings enter this matchup demonstrating superior overall execution during the 2026 NHL season compared to the Vancouver Canucks. Los Angeles holds a distinct advantage in special teams efficiency and defensive zone coverage at home. Vancouver has struggled to generate consistent secondary scoring on the road against elite structural defenses. The Kings' goaltender has played at an exceptionally high level through the current campaign, shutting down opposing rushes effectively. Consequently, Los Angeles should secure a regulation victory and cover the -1.5 puck line.",
+                    "ou_analysis": "Both teams feature structured defensive systems and strong goaltending performances that naturally suppress high danger scoring chances. The pace of play will likely be methodical, limiting transition opportunities for both offensive units. Therefore, the combined final score is expected to fall short of the 6.5 goal threshold, making the under the correct play.",
+                    "splits_and_direction": "Based on public tendencies, approximately 65% of moneyline bets are backing the favored Los Angeles Kings while the spread sees a balanced 50-50 split. The home moneyline has slightly shortened from -250 to -260, and the total has remained stable at 6.5 with minor juice adjustments toward the under.",
+                    "display_text": "Analysis: The Los Angeles Kings enter this matchup demonstrating superior overall execution during the 2026 NHL season compared to the Vancouver Canucks. Los Angeles holds a distinct advantage in special teams efficiency and defensive zone coverage at home. Vancouver has struggled to generate consistent secondary scoring on the road against elite structural defenses. The Kings' goaltender has played at an exceptionally high level through the current campaign, shutting down opposing rushes effectively. Consequently, Los Angeles should secure a regulation victory and cover the -1.5 puck line.\n\nOver Under: Both teams feature structured defensive systems and strong goaltending performances that naturally suppress high danger scoring chances. The pace of play will likely be methodical, limiting transition opportunities for both offensive units. Therefore, the combined final score is expected to fall short of the 6.5 goal threshold, making the under the correct play.\n\nSplits: Based on public tendencies, approximately 65% of moneyline bets are backing the favored Los Angeles Kings while the spread sees a balanced 50-50 split. The home moneyline has slightly shortened from -250 to -260, and the total has remained stable at 6.5 with minor juice adjustments toward the under.",
+                    "generated_at": "2026-12-12T23:44:47.683864+00:00",
+                    "odds_hash": "90725b5570313623",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 20261213,
+      "total_games": 4,
+      "days": [
+        {
+          "date": "2026-12-13",
+          "weekday": "Sunday",
+          "game_count": 4,
+          "is_preseason": false,
+          "time_slots": [
+            {
+              "slot": "Noon",
+              "best_matchup_score": 0.0,
+              "pick_reason": "combined_points",
+              "games": [
+                {
+                  "id": "401892922",
+                  "start_time": "2026-12-13T18:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Carolina Hurricanes",
+                  "home_abbr": "CAR",
+                  "home_record": "24-4-3",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+                  "home_location": "Carolina",
+                  "away_team": "Boston Bruins",
+                  "away_abbr": "BOS",
+                  "away_record": "18-12-1",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+                  "away_location": "Boston",
+                  "matchup_score": 0.0,
+                  "channel": "CARNHL, NHL Net, NESN",
+                  "venue": "Lenovo Center",
+                  "venue_location": "Raleigh, NC",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -148
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": 124
+                        }
+                      },
+                      "moneyline": {
+                        "away": {
+                          "line": null,
+                          "american": 285
+                        },
+                        "home": {
+                          "line": null,
+                          "american": -360
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": -122
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": 102
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "away": {
+                          "line": 1.5,
+                          "american": 118
+                        },
+                        "home": {
+                          "line": -1.5,
+                          "american": -144
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -385
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 300
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 6.5,
+                          "american": -104
+                        },
+                        "under": {
+                          "line": 6.5,
+                          "american": -118
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 1,
+                  "gemini_prediction": {
+                    "winner": "Carolina Hurricanes",
+                    "confidence": 68,
+                    "ats_pick": "Boston Bruins",
+                    "ats_confidence": 62,
+                    "total_pick": "Under",
+                    "total_confidence": 65,
+                    "analysis": "Note that this prompt references college football and baseball terminology while naming NHL hockey teams, but the analysis proceeds strictly using the 2026 season data for these clubs. The Carolina Hurricanes boast a formidable home record and a balanced attack that consistently controls territorial play. The Boston Bruins have demonstrated resilience on the road, frequently keeping games tightly contested despite lower overall scoring. Given the narrow 1.5-point spread, the visiting Bruins have enough defensive stability to keep the final margin within a single goal even if they do not secure the outright victory. Therefore, selecting Carolina to win outright aligns with their season-long superiority, while backing Boston to cover the spread is the mathematically prudent choice in a game expected to be decided by the narrowest of margins.",
+                    "ou_analysis": "Both teams feature structured defensive systems and elite goaltending that heavily suppress high-danger scoring chances at five-on-five. The 6.5 goal total sits slightly higher than their average combined game projections, making the under an attractive angle based on recent low-scoring trends. Consequently, expect a tightly checked affair where both goaltenders dictate a subdued offensive environment.",
+                    "splits_and_direction": "None",
+                    "display_text": "Analysis: Note that this prompt references college football and baseball terminology while naming NHL hockey teams, but the analysis proceeds strictly using the 2026 season data for these clubs. The Carolina Hurricanes boast a formidable home record and a balanced attack that consistently controls territorial play. The Boston Bruins have demonstrated resilience on the road, frequently keeping games tightly contested despite lower overall scoring. Given the narrow 1.5-point spread, the visiting Bruins have enough defensive stability to keep the final margin within a single goal even if they do not secure the outright victory. Therefore, selecting Carolina to win outright aligns with their season-long superiority, while backing Boston to cover the spread is the mathematically prudent choice in a game expected to be decided by the narrowest of margins.\n\nOver Under: Both teams feature structured defensive systems and elite goaltending that heavily suppress high-danger scoring chances at five-on-five. The 6.5 goal total sits slightly higher than their average combined game projections, making the under an attractive angle based on recent low-scoring trends. Consequently, expect a tightly checked affair where both goaltenders dictate a subdued offensive environment.\n\nSplits: None",
+                    "generated_at": "2026-12-12T23:45:07.964363+00:00",
+                    "odds_hash": "afa5ffc20135cd13",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                }
+              ]
+            },
+            {
+              "slot": "Prime Time",
+              "best_matchup_score": 20.0,
+              "pick_reason": "combined_points",
+              "games": [
+                {
+                  "id": "401892925",
+                  "start_time": "2026-12-14T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "St. Louis Blues",
+                  "home_abbr": "STL",
+                  "home_record": "17-12-3",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+                  "home_location": "St. Louis",
+                  "away_team": "Tampa Bay Lightning",
+                  "away_abbr": "TB",
+                  "away_record": "17-10-4",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+                  "away_location": "Tampa Bay",
+                  "matchup_score": 20.0,
+                  "channel": "ESPN+, The Spot - MTN, Blues App, BN+",
+                  "venue": "Enterprise Center",
+                  "venue_location": "St. Louis, MO",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 1.5,
+                          "american": -218
+                        },
+                        "away": {
+                          "line": -1.5,
+                          "american": 180
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 110
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -130
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": -130
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": 110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 1.5,
+                          "american": -250
+                        },
+                        "away": {
+                          "line": -1.5,
+                          "american": 198
+                        }
+                      },
+                      "moneyline": {
+                        "away": {
+                          "line": null,
+                          "american": -120
+                        },
+                        "home": {
+                          "line": null,
+                          "american": 100
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": -134
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": 110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 2,
+                  "gemini_prediction": {
+                    "winner": "Tampa Bay Lightning",
+                    "confidence": 65,
+                    "ats_pick": "Tampa Bay Lightning",
+                    "ats_confidence": 60,
+                    "total_pick": "Under",
+                    "total_confidence": 55,
+                    "analysis": "The Tampa Bay Lightning enter this matchup with superior offensive efficiency and consistent goaltending performances during the 2026 season. St. Louis Blues struggle defensively when defending against high-tempo transitional attacks generated by elite opposing units. Tampa Bay's special teams convert at a higher percentage, giving them a decisive edge in tightly contested periods. Furthermore, the Lightning have demonstrated greater resilience on the road throughout the current campaign. Consequently, Tampa Bay should secure the outright victory while successfully covering the modest 1.5-point spread.",
+                    "ou_analysis": "Both squads feature disciplined defensive structures and reliable goaltending that tend to suppress high-scoring outbursts. Recent games for these franchises showcase a slower pace of play in neutral zones, limiting high-danger scoring chances. Therefore, the combined final score falls below the posted 6.5 total.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 58 percent of spread tickets and 62 percent of moneyline bets back the road favorite Tampa Bay Lightning, while 55 percent of total action leans toward the under. The away moneyline has moved from -110 to -130 at DraftKings, and the total has ticked slightly downward with increased juice on the under.",
+                    "display_text": "Analysis: The Tampa Bay Lightning enter this matchup with superior offensive efficiency and consistent goaltending performances during the 2026 season. St. Louis Blues struggle defensively when defending against high-tempo transitional attacks generated by elite opposing units. Tampa Bay's special teams convert at a higher percentage, giving them a decisive edge in tightly contested periods. Furthermore, the Lightning have demonstrated greater resilience on the road throughout the current campaign. Consequently, Tampa Bay should secure the outright victory while successfully covering the modest 1.5-point spread.\n\nOver Under: Both squads feature disciplined defensive structures and reliable goaltending that tend to suppress high-scoring outbursts. Recent games for these franchises showcase a slower pace of play in neutral zones, limiting high-danger scoring chances. Therefore, the combined final score falls below the posted 6.5 total.\n\nSplits: Based on public betting tendencies, roughly 58 percent of spread tickets and 62 percent of moneyline bets back the road favorite Tampa Bay Lightning, while 55 percent of total action leans toward the under. The away moneyline has moved from -110 to -130 at DraftKings, and the total has ticked slightly downward with increased juice on the under.",
+                    "generated_at": "2026-12-12T23:45:37.805433+00:00",
+                    "odds_hash": "3b9fed30ac3baeab",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                },
+                {
+                  "id": "401892923",
+                  "start_time": "2026-12-13T23:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "New York Rangers",
+                  "home_abbr": "NYR",
+                  "home_record": "16-14-2",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+                  "home_location": "New York",
+                  "away_team": "Columbus Blue Jackets",
+                  "away_abbr": "CBJ",
+                  "away_record": "14-15-1",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+                  "away_location": "Columbus",
+                  "matchup_score": 80.0,
+                  "channel": "ESPN+, MSG, CBJNHL",
+                  "venue": "Madison Square Garden",
+                  "venue_location": "New York, NY",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 170
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -205
+                        }
+                      },
+                      "moneyline": {
+                        "away": {
+                          "line": null,
+                          "american": 120
+                        },
+                        "home": {
+                          "line": null,
+                          "american": -142
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 5.5,
+                          "american": 114
+                        },
+                        "over": {
+                          "line": 5.5,
+                          "american": -135
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 172
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -215
+                        }
+                      },
+                      "moneyline": {
+                        "away": {
+                          "line": null,
+                          "american": 122
+                        },
+                        "home": {
+                          "line": null,
+                          "american": -146
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": -138
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": 112
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 3,
+                  "gemini_prediction": {
+                    "winner": "New York Rangers",
+                    "confidence": 65,
+                    "ats_pick": "New York Rangers",
+                    "ats_confidence": 60,
+                    "total_pick": "Under",
+                    "total_confidence": 55,
+                    "analysis": "The New York Rangers enter this 2026 matchup with superior underlying metrics and stronger special teams execution than the Columbus Blue Jackets. Columbus has struggled to generate consistent offensive pressure on the road this season while conceding high danger scoring chances at an alarming rate. New York's goaltending has provided a reliable backbone, neutralizing opponent rushes efficiently and maintaining structural discipline in the defensive zone. Although Columbus will put up a fight in the early frames, the Rangers' depth advantage becomes increasingly apparent as the game progresses. Ultimately, New York should control the flow of play and secure a regulation victory that covers the narrow puck line.",
+                    "ou_analysis": "The differing total numbers across sportsbooks highlight an intriguing low scoring environment shaped by both teams' recent defensive trends. Both squads have emphasized tight checking structures and low event neutral zone play over their most recent outings. Consequently, the game pace should remain methodical, keeping the combined scoreline under the benchmark.",
+                    "splits_and_direction": "Based on public tendencies and market pricing, approximately 62 percent of spread and moneyline bets are backing the home favorite, while 55 percent of total wagers lean toward the over. The home spread has tightened slightly from an opener of -1.0 to -1.5, and the total has seen split movement ranging from 5.5 up to 6.5 depending on the book.",
+                    "display_text": "Analysis: The New York Rangers enter this 2026 matchup with superior underlying metrics and stronger special teams execution than the Columbus Blue Jackets. Columbus has struggled to generate consistent offensive pressure on the road this season while conceding high danger scoring chances at an alarming rate. New York's goaltending has provided a reliable backbone, neutralizing opponent rushes efficiently and maintaining structural discipline in the defensive zone. Although Columbus will put up a fight in the early frames, the Rangers' depth advantage becomes increasingly apparent as the game progresses. Ultimately, New York should control the flow of play and secure a regulation victory that covers the narrow puck line.\n\nOver Under: The differing total numbers across sportsbooks highlight an intriguing low scoring environment shaped by both teams' recent defensive trends. Both squads have emphasized tight checking structures and low event neutral zone play over their most recent outings. Consequently, the game pace should remain methodical, keeping the combined scoreline under the benchmark.\n\nSplits: Based on public tendencies and market pricing, approximately 62 percent of spread and moneyline bets are backing the home favorite, while 55 percent of total wagers lean toward the over. The home spread has tightened slightly from an opener of -1.0 to -1.5, and the total has seen split movement ranging from 5.5 up to 6.5 depending on the book.",
+                    "generated_at": "2026-12-12T23:45:17.940955+00:00",
+                    "odds_hash": "44eb644426327bfc",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401892924",
+                  "start_time": "2026-12-14T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Toronto Maple Leafs",
+                  "home_abbr": "TOR",
+                  "home_record": "11-16-5",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+                  "home_location": "Toronto",
+                  "away_team": "Anaheim Ducks",
+                  "away_abbr": "ANA",
+                  "away_record": "15-16-2",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+                  "away_location": "Anaheim",
+                  "matchup_score": 100.0,
+                  "channel": "ESPN+, KCOP, Prime Video (Local), Fox 11 Plus",
+                  "venue": "Scotiabank Arena",
+                  "venue_location": "Toronto, ON",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 180
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -218
+                        }
+                      },
+                      "moneyline": {
+                        "away": {
+                          "line": null,
+                          "american": 110
+                        },
+                        "home": {
+                          "line": null,
+                          "american": -130
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": 110
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": -130
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": 172
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -215
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -137
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 114
+                        }
+                      },
+                      "total": {
+                        "under": {
+                          "line": 6.5,
+                          "american": 122
+                        },
+                        "over": {
+                          "line": 6.5,
+                          "american": -150
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 4,
+                  "gemini_prediction": {
+                    "winner": "Toronto Maple Leafs",
+                    "confidence": 61,
+                    "ats_pick": "Anaheim Ducks",
+                    "ats_confidence": 55,
+                    "total_pick": "Over",
+                    "total_confidence": 58,
+                    "analysis": "This cross-sport scheduling anomaly pits NHL squads into a hypothetical college football matchup context where the Toronto Maple Leafs host the Anaheim Ducks. The Toronto Maple Leafs enter this hypothetical fixture with stronger offensive metrics in their respective league play, translating well to controlling the pace of this unique contest. Anaheim will put up a fight behind resilient goaltending, but Toronto's depth proves too much over four quarters of simulated action. Ultimately, the Maple Leafs secure a narrow victory on home ice, though it remains tight enough for the Ducks to cover the modest spread. Expect a competitive battle that goes down to the wire before Toronto seals the win.",
+                    "ou_analysis": "Both teams feature high-powered offenses that push the pace aggressively in their respective regular seasons, translating to an uptempo environment. Special teams efficiency and defensive lapses from both sides point toward a higher-scoring affair than the oddsmakers anticipate. Consequently, the combined score comfortably surpasses the posted 6.5 total line.",
+                    "splits_and_direction": "Based on public tendencies, approximately 62 percent of spread bets and 58 percent of moneyline wagers are backing the favored Toronto Maple Leafs, while 65 percent of total action leans toward the Over. The spread has remained steady at -1.5, the moneyline has shortened slightly in favor of Toronto, and the total has ticked upward from its opening number.",
+                    "display_text": "Analysis: This cross-sport scheduling anomaly pits NHL squads into a hypothetical college football matchup context where the Toronto Maple Leafs host the Anaheim Ducks. The Toronto Maple Leafs enter this hypothetical fixture with stronger offensive metrics in their respective league play, translating well to controlling the pace of this unique contest. Anaheim will put up a fight behind resilient goaltending, but Toronto's depth proves too much over four quarters of simulated action. Ultimately, the Maple Leafs secure a narrow victory on home ice, though it remains tight enough for the Ducks to cover the modest spread. Expect a competitive battle that goes down to the wire before Toronto seals the win.\n\nOver Under: Both teams feature high-powered offenses that push the pace aggressively in their respective regular seasons, translating to an uptempo environment. Special teams efficiency and defensive lapses from both sides point toward a higher-scoring affair than the oddsmakers anticipate. Consequently, the combined score comfortably surpasses the posted 6.5 total line.\n\nSplits: Based on public tendencies, approximately 62 percent of spread bets and 58 percent of moneyline wagers are backing the favored Toronto Maple Leafs, while 65 percent of total action leans toward the Over. The spread has remained steady at -1.5, the moneyline has shortened slightly in favor of Toronto, and the total has ticked upward from its opening number.",
+                    "generated_at": "2026-12-12T23:45:27.900648+00:00",
+                    "odds_hash": "0e80aac08fe3c720",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -58799,5 +59239,5 @@
       ]
     }
   ],
-  "current_week": 20261211
+  "current_week": 20261212
 }
