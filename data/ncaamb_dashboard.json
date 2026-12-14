@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:36:18.309160+00:00",
+  "generated_at": "2026-12-14T03:22:14.170028+00:00",
   "season": 2026,
   "main_channels": [
     "ABC",
@@ -26470,12 +26470,12 @@
                   "start_time_tbd": false,
                   "home_team": "Texas Tech Red Raiders",
                   "home_rank": 8,
-                  "home_record": "8-1",
+                  "home_record": "8-2",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
                   "home_location": "Texas Tech",
                   "away_team": "USC Trojans",
                   "away_rank": 22,
-                  "away_record": "10-1",
+                  "away_record": "11-1",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
                   "away_location": "USC",
                   "matchup_score": 51.5,
@@ -26550,7 +26550,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Texas Tech Red Raiders",
                     "confidence": 78,
@@ -26566,6 +26565,7 @@
                     "odds_hash": "babf9751663179c6",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 2,
                   "is_slot_pick": true
                 }
               ]
@@ -26581,12 +26581,12 @@
                   "start_time_tbd": false,
                   "home_team": "Houston Cougars",
                   "home_rank": 1,
-                  "home_record": "11-0",
+                  "home_record": "11-1",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
                   "home_location": "Houston",
                   "away_team": "LSU Tigers",
                   "away_rank": 14,
-                  "away_record": "10-0",
+                  "away_record": "11-0",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
                   "away_location": "LSU",
                   "matchup_score": 25.0,
@@ -26661,7 +26661,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Houston Cougars",
                     "confidence": 88,
@@ -26677,6 +26676,7 @@
                     "odds_hash": "9dc727fa2f72807c",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 1,
                   "is_slot_pick": true
                 },
                 {
@@ -26685,12 +26685,12 @@
                   "start_time_tbd": false,
                   "home_team": "North Texas Mean Green",
                   "home_rank": null,
-                  "home_record": "7-3",
+                  "home_record": "7-4",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
                   "home_location": "North Texas",
                   "away_team": "Texas State Bobcats",
                   "away_rank": null,
-                  "away_record": "12-1",
+                  "away_record": "13-1",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
                   "away_location": "Texas State",
                   "matchup_score": 75.0,
@@ -26765,7 +26765,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Texas State Bobcats",
                     "confidence": 68,
@@ -26781,6 +26780,7 @@
                     "odds_hash": "23375ea224fe11fe",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 3,
                   "is_slot_pick": false
                 }
               ]
@@ -26825,17 +26825,86 @@
                   "is_nebraska": false,
                   "odds": {
                     "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -111
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -109
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -125
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 104
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 154.5,
+                          "american": -105
+                        },
+                        "under": {
+                          "line": 154.5,
+                          "american": -115
+                        }
+                      }
                     },
                     "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -120
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -102
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -132
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 110
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 154.5,
+                          "american": -106
+                        },
+                        "under": {
+                          "line": 154.5,
+                          "american": -114
+                        }
+                      }
                     }
                   },
                   "matchup_rank": 1,
+                  "gemini_prediction": {
+                    "winner": "Oregon State Beavers",
+                    "confidence": 61,
+                    "ats_pick": "Oregon State Beavers",
+                    "ats_confidence": 58,
+                    "total_pick": "Under",
+                    "total_confidence": 55,
+                    "analysis": "Oregon State enters this matchup with a more cohesive offensive structure and steady home-court execution during the current 2026 campaign. Arizona State has struggled to find consistent scoring punch away from home, frequently turning the ball over under defensive pressure. The Beavers' frontcourt efficiency should allow them to secure crucial second-chance points throughout the contest. Furthermore, Oregon State's disciplined half-court defense limits easy transition opportunities for opposing guards. We expect the home side to control the tempo and secure a narrow victory that covers the modest 1.5-point spread.",
+                    "ou_analysis": "Both teams feature deliberate half-court offensive paces that consistently keep possession counts below the Division I average. The scoring environment will be further restricted by physical interior defense and lengthy possessions from each squad. Consequently, the combined final score is projected to fall below the posted 154.5-point threshold.",
+                    "splits_and_direction": "Approximately 58% of public bets are backing the home team on the spread and moneyline, while the over is drawing 54% of the total action. The spread has ticked up slightly from an opening line of -1.0 to -1.5, and the total has remained steady at 154.5 since opening.",
+                    "display_text": "Analysis: Oregon State enters this matchup with a more cohesive offensive structure and steady home-court execution during the current 2026 campaign. Arizona State has struggled to find consistent scoring punch away from home, frequently turning the ball over under defensive pressure. The Beavers' frontcourt efficiency should allow them to secure crucial second-chance points throughout the contest. Furthermore, Oregon State's disciplined half-court defense limits easy transition opportunities for opposing guards. We expect the home side to control the tempo and secure a narrow victory that covers the modest 1.5-point spread.\n\nOver Under: Both teams feature deliberate half-court offensive paces that consistently keep possession counts below the Division I average. The scoring environment will be further restricted by physical interior defense and lengthy possessions from each squad. Consequently, the combined final score is projected to fall below the posted 154.5-point threshold.\n\nSplits: Approximately 58% of public bets are backing the home team on the spread and moneyline, while the over is drawing 54% of the total action. The spread has ticked up slightly from an opening line of -1.0 to -1.5, and the total has remained steady at 154.5 since opening.",
+                    "generated_at": "2026-12-14T03:22:13.844702+00:00",
+                    "odds_hash": "c2f55743a1a0b2cf",
+                    "model": "gemini-3.5-flash-lite"
+                  },
                   "is_slot_pick": true
                 }
               ]
