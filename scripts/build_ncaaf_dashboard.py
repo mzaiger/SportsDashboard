@@ -104,7 +104,7 @@ def current_season_year():
 # NBCSN = NBC Sports Network (relaunched; carries Peacock/NBCSN college
 # games, e.g. Illinois at Texas Tech on Nov 10, 2026). "NBC Sports Network"
 # is aliased below in case ESPN spells it out instead of "NBCSN".
-MAIN_CHANNELS = {"ABC", "CBS", "NBC", "FOX", "ESPN", "ESPN2", "FS1", "CW", "NBCSN"}
+MAIN_CHANNELS = {"ABC", "CBS", "NBC", "FOX", "ESPN", "ESPN2", "FS1", "CW", "NBCSN","TNT", "TBS", "truTV"}
 
 # Nebraska always gets pulled onto the board and always wins its time
 # slot's "Time Slot Most Watchable Game" pick, no matter its AP rank or
