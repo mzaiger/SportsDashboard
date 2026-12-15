@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:13:31.680638+00:00",
+  "generated_at": "2026-12-15T12:59:50.508158+00:00",
   "season": 2026,
   "season_type": 2,
   "display_timezone": "America/Chicago",
@@ -20739,7 +20739,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 19.3,
+              "best_matchup_score": 18.1,
               "pick_reason": "blended_score",
               "games": [
                 {
@@ -20756,7 +20756,7 @@
                   "away_record": "10-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
                   "away_location": "Minnesota",
-                  "matchup_score": 19.3,
+                  "matchup_score": 18.1,
                   "channel": "Prime Video",
                   "venue": "Gillette Stadium",
                   "venue_location": "Foxborough, MA",
@@ -20976,7 +20976,7 @@
                   "away_record": "10-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
                   "away_location": "Denver",
-                  "matchup_score": 21.5,
+                  "matchup_score": 20.5,
                   "channel": "CBS",
                   "venue": "MetLife Stadium",
                   "venue_location": "East Rutherford, NJ",
@@ -21079,7 +21079,7 @@
                   "away_record": "3-10",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
                   "away_location": "Atlanta",
-                  "matchup_score": 35.1,
+                  "matchup_score": 33.0,
                   "channel": "CBS",
                   "venue": "Huntington Bank Field",
                   "venue_location": "Cleveland, OH",
@@ -21182,7 +21182,7 @@
                   "away_record": "5-8",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
                   "away_location": "Houston",
-                  "matchup_score": 35.1,
+                  "matchup_score": 34.6,
                   "channel": "CBS",
                   "venue": "Northwest Stadium",
                   "venue_location": "Landover, MD",
@@ -21285,7 +21285,7 @@
                   "away_record": "5-8",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
                   "away_location": "Tampa Bay",
-                  "matchup_score": 42.4,
+                  "matchup_score": 42.2,
                   "channel": "Fox",
                   "venue": "M&T Bank Stadium",
                   "venue_location": "Baltimore, MD",
@@ -21372,6 +21372,109 @@
                     "model": "gemini-3.5-flash-lite"
                   },
                   "matchup_rank": 10,
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401873115",
+                  "start_time": "2026-12-13T18:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Carolina Panthers",
+                  "home_abbr": "CAR",
+                  "home_record": "7-6",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+                  "home_location": "Carolina",
+                  "away_team": "New Orleans Saints",
+                  "away_abbr": "NO",
+                  "away_record": "3-10",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+                  "away_location": "New Orleans",
+                  "matchup_score": 49.8,
+                  "channel": "CBS",
+                  "venue": "Bank of America Stadium",
+                  "venue_location": "Charlotte, NC",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -5.5,
+                          "american": -108
+                        },
+                        "away": {
+                          "line": 5.5,
+                          "american": -111
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -257
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 212
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 45.5,
+                          "american": -111
+                        },
+                        "under": {
+                          "line": 45.5,
+                          "american": -108
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -5.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 5.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -260
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 215
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 45.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 45.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "gemini_prediction": {
+                    "winner": "Carolina Panthers",
+                    "confidence": 68,
+                    "ats_pick": "Carolina Panthers",
+                    "ats_confidence": 62,
+                    "total_pick": "Over",
+                    "total_confidence": 59,
+                    "analysis": "The Carolina Panthers enter this Week 14 matchup showing steady offensive improvement throughout the 2026 season. Meanwhile, the New Orleans Saints have struggled defensively on the road, frequently giving up explosive plays in crucial situations. Carolina's home-field advantage provides a significant boost against a depleted Saints roster dealing with multiple key injuries. Expect the Panthers to establish an early lead and maintain control of the clock for most of the contest. Consequently, Carolina should secure a comfortable victory and successfully cover the 5.5-point spread.",
+                    "ou_analysis": "Both teams feature up-tempo offensive philosophies that consistently generate above-average snap counts and plenty of offensive possessions. Defensive lapses on both sides throughout the 2026 campaign suggest that scoring opportunities will be abundant in the red zone. Therefore, the combined final score will safely surpass the posted 45.5-point total.",
+                    "splits_and_direction": "Based on current public tendencies and odds movement, approximately 62% of spread bets are backing the home favorite, while 68% of moneyline action rests on the Panthers. The point spread has ticked up half a point from the opener, and the total has remained steady at 45.5 due to balanced two-way action.",
+                    "display_text": "Analysis: The Carolina Panthers enter this Week 14 matchup showing steady offensive improvement throughout the 2026 season. Meanwhile, the New Orleans Saints have struggled defensively on the road, frequently giving up explosive plays in crucial situations. Carolina's home-field advantage provides a significant boost against a depleted Saints roster dealing with multiple key injuries. Expect the Panthers to establish an early lead and maintain control of the clock for most of the contest. Consequently, Carolina should secure a comfortable victory and successfully cover the 5.5-point spread.\n\nOver Under: Both teams feature up-tempo offensive philosophies that consistently generate above-average snap counts and plenty of offensive possessions. Defensive lapses on both sides throughout the 2026 campaign suggest that scoring opportunities will be abundant in the red zone. Therefore, the combined final score will safely surpass the posted 45.5-point total.\n\nSplits: Based on current public tendencies and odds movement, approximately 62% of spread bets are backing the home favorite, while 68% of moneyline action rests on the Panthers. The point spread has ticked up half a point from the opener, and the total has remained steady at 45.5 due to balanced two-way action.",
+                    "generated_at": "2026-12-13T11:33:22.928176+00:00",
+                    "odds_hash": "d21b3da724ab5e62",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "matchup_rank": 11,
                   "is_slot_pick": false
                 },
                 {
@@ -21474,109 +21577,6 @@
                     "odds_hash": "1834e82db2aebd78",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 11,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401873115",
-                  "start_time": "2026-12-13T18:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Carolina Panthers",
-                  "home_abbr": "CAR",
-                  "home_record": "7-6",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-                  "home_location": "Carolina",
-                  "away_team": "New Orleans Saints",
-                  "away_abbr": "NO",
-                  "away_record": "3-10",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-                  "away_location": "New Orleans",
-                  "matchup_score": 50.1,
-                  "channel": "CBS",
-                  "venue": "Bank of America Stadium",
-                  "venue_location": "Charlotte, NC",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -5.5,
-                          "american": -108
-                        },
-                        "away": {
-                          "line": 5.5,
-                          "american": -111
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -257
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 212
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 45.5,
-                          "american": -111
-                        },
-                        "under": {
-                          "line": 45.5,
-                          "american": -108
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -5.5,
-                          "american": -115
-                        },
-                        "away": {
-                          "line": 5.5,
-                          "american": -105
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -260
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 215
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 45.5,
-                          "american": -110
-                        },
-                        "under": {
-                          "line": 45.5,
-                          "american": -110
-                        }
-                      }
-                    }
-                  },
-                  "gemini_prediction": {
-                    "winner": "Carolina Panthers",
-                    "confidence": 68,
-                    "ats_pick": "Carolina Panthers",
-                    "ats_confidence": 62,
-                    "total_pick": "Over",
-                    "total_confidence": 59,
-                    "analysis": "The Carolina Panthers enter this Week 14 matchup showing steady offensive improvement throughout the 2026 season. Meanwhile, the New Orleans Saints have struggled defensively on the road, frequently giving up explosive plays in crucial situations. Carolina's home-field advantage provides a significant boost against a depleted Saints roster dealing with multiple key injuries. Expect the Panthers to establish an early lead and maintain control of the clock for most of the contest. Consequently, Carolina should secure a comfortable victory and successfully cover the 5.5-point spread.",
-                    "ou_analysis": "Both teams feature up-tempo offensive philosophies that consistently generate above-average snap counts and plenty of offensive possessions. Defensive lapses on both sides throughout the 2026 campaign suggest that scoring opportunities will be abundant in the red zone. Therefore, the combined final score will safely surpass the posted 45.5-point total.",
-                    "splits_and_direction": "Based on current public tendencies and odds movement, approximately 62% of spread bets are backing the home favorite, while 68% of moneyline action rests on the Panthers. The point spread has ticked up half a point from the opener, and the total has remained steady at 45.5 due to balanced two-way action.",
-                    "display_text": "Analysis: The Carolina Panthers enter this Week 14 matchup showing steady offensive improvement throughout the 2026 season. Meanwhile, the New Orleans Saints have struggled defensively on the road, frequently giving up explosive plays in crucial situations. Carolina's home-field advantage provides a significant boost against a depleted Saints roster dealing with multiple key injuries. Expect the Panthers to establish an early lead and maintain control of the clock for most of the contest. Consequently, Carolina should secure a comfortable victory and successfully cover the 5.5-point spread.\n\nOver Under: Both teams feature up-tempo offensive philosophies that consistently generate above-average snap counts and plenty of offensive possessions. Defensive lapses on both sides throughout the 2026 campaign suggest that scoring opportunities will be abundant in the red zone. Therefore, the combined final score will safely surpass the posted 45.5-point total.\n\nSplits: Based on current public tendencies and odds movement, approximately 62% of spread bets are backing the home favorite, while 68% of moneyline action rests on the Panthers. The point spread has ticked up half a point from the opener, and the total has remained steady at 45.5 due to balanced two-way action.",
-                    "generated_at": "2026-12-13T11:33:22.928176+00:00",
-                    "odds_hash": "d21b3da724ab5e62",
-                    "model": "gemini-3.5-flash-lite"
-                  },
                   "matchup_rank": 12,
                   "is_slot_pick": false
                 },
@@ -21594,7 +21594,7 @@
                   "away_record": "2-11",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
                   "away_location": "Tennessee",
-                  "matchup_score": 53.8,
+                  "matchup_score": 53.1,
                   "channel": "Fox",
                   "venue": "Ford Field",
                   "venue_location": "Detroit, MI",
@@ -21697,7 +21697,7 @@
                   "away_record": "11-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
                   "away_location": "Chicago",
-                  "matchup_score": 77.3,
+                  "matchup_score": 76.6,
                   "channel": "CBS",
                   "venue": "Hard Rock Stadium",
                   "venue_location": "Miami Gardens, FL",
@@ -21790,7 +21790,7 @@
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 13.7,
+              "best_matchup_score": 12.3,
               "pick_reason": "blended_score",
               "games": [
                 {
@@ -21807,7 +21807,7 @@
                   "away_record": "7-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
                   "away_location": "Los Angeles",
-                  "matchup_score": 13.7,
+                  "matchup_score": 12.3,
                   "channel": "Fox",
                   "venue": "Levi's Stadium",
                   "venue_location": "Santa Clara, CA",
@@ -21910,7 +21910,7 @@
                   "away_record": "7-5-1",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
                   "away_location": "New York",
-                  "matchup_score": 40.2,
+                  "matchup_score": 39.1,
                   "channel": "Fox",
                   "venue": "Lumen Field",
                   "venue_location": "Seattle, WA",
@@ -22106,7 +22106,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 3.0,
+              "best_matchup_score": 1.6,
               "pick_reason": "blended_score",
               "games": [
                 {
@@ -22123,7 +22123,7 @@
                   "away_record": "11-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
                   "away_location": "Buffalo",
-                  "matchup_score": 3.0,
+                  "matchup_score": 1.6,
                   "channel": "NBC",
                   "venue": "Lambeau Field",
                   "venue_location": "Green Bay, WI",
@@ -22223,7 +22223,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 16.8,
+              "best_matchup_score": 15.4,
               "pick_reason": "blended_score",
               "games": [
                 {
@@ -22232,15 +22232,15 @@
                   "start_time_tbd": false,
                   "home_team": "Jacksonville Jaguars",
                   "home_abbr": "JAX",
-                  "home_record": "8-4",
+                  "home_record": "9-4",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
                   "home_location": "Jacksonville",
                   "away_team": "Pittsburgh Steelers",
                   "away_abbr": "PIT",
-                  "away_record": "8-4",
+                  "away_record": "8-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
                   "away_location": "Pittsburgh",
-                  "matchup_score": 16.8,
+                  "matchup_score": 15.4,
                   "channel": "ESPN",
                   "venue": "EverBank Stadium",
                   "venue_location": "Jacksonville, FL",
@@ -22311,7 +22311,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 4,
                   "gemini_prediction": {
                     "winner": "Jacksonville Jaguars",
                     "confidence": 68,
@@ -22327,6 +22326,7 @@
                     "odds_hash": "f586934f5c32f2b3",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 4,
                   "is_slot_pick": true
                 }
               ]
@@ -22383,21 +22383,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 496
+                          "american": 502
                         },
                         "away": {
                           "line": null,
-                          "american": -690
+                          "american": -700
                         }
                       },
                       "total": {
                         "over": {
                           "line": 49.5,
-                          "american": -110
+                          "american": -116
                         },
                         "under": {
                           "line": 49.5,
-                          "american": -110
+                          "american": -103
                         }
                       }
                     },
@@ -22424,12 +22424,12 @@
                       },
                       "total": {
                         "over": {
-                          "line": 49.5,
-                          "american": -105
+                          "line": 50.5,
+                          "american": -108
                         },
                         "under": {
-                          "line": 49.5,
-                          "american": -115
+                          "line": 50.5,
+                          "american": -112
                         }
                       }
                     }
@@ -22438,16 +22438,16 @@
                   "gemini_prediction": {
                     "winner": "San Francisco 49ers",
                     "confidence": 88,
-                    "ats_pick": "Los Angeles Chargers",
-                    "ats_confidence": 65,
-                    "total_pick": "Over",
-                    "total_confidence": 60,
-                    "analysis": "The San Francisco 49ers enter this late-season matchup with superior roster depth and efficient execution across both offense and defense throughout the 2026 campaign. Los Angeles has struggled to maintain consistency, particularly on the defensive side of the ball against elite competition this year. However, an 11.5-point spread is exceptionally large in the NFL, giving the struggling home underdog a cushion to work with. While the 49ers will control the game script and secure the outright victory comfortably, the Chargers possess enough offensive firepower to backdoor cover late. Therefore, San Francisco wins the game, but Los Angeles successfully covers the massive spread.",
-                    "ou_analysis": "Both teams feature explosive offensive weapons and dynamic quarterbacks who routinely push the pace of play in favorable environmental conditions. San Francisco's high-octane scoring capability combined with Los Angeles's porous defense sets the stage for an aerial shootout. Consequently, the combined final score comfortably clears the posted line of 49.5 points to hit the over.",
-                    "splits_and_direction": "Based on public tendencies toward heavy favorites, an estimated 78 percent of bets are backing the 49ers on the spread and moneyline, while 65 percent of wagers lean toward the over. The spread has ticked up half a point toward San Francisco, and the total has climbed slightly from its opening number of 49 due to early sharp and public money on the over.",
-                    "display_text": "Analysis: The San Francisco 49ers enter this late-season matchup with superior roster depth and efficient execution across both offense and defense throughout the 2026 campaign. Los Angeles has struggled to maintain consistency, particularly on the defensive side of the ball against elite competition this year. However, an 11.5-point spread is exceptionally large in the NFL, giving the struggling home underdog a cushion to work with. While the 49ers will control the game script and secure the outright victory comfortably, the Chargers possess enough offensive firepower to backdoor cover late. Therefore, San Francisco wins the game, but Los Angeles successfully covers the massive spread.\n\nOver Under: Both teams feature explosive offensive weapons and dynamic quarterbacks who routinely push the pace of play in favorable environmental conditions. San Francisco's high-octane scoring capability combined with Los Angeles's porous defense sets the stage for an aerial shootout. Consequently, the combined final score comfortably clears the posted line of 49.5 points to hit the over.\n\nSplits: Based on public tendencies toward heavy favorites, an estimated 78 percent of bets are backing the 49ers on the spread and moneyline, while 65 percent of wagers lean toward the over. The spread has ticked up half a point toward San Francisco, and the total has climbed slightly from its opening number of 49 due to early sharp and public money on the over.",
-                    "generated_at": "2026-12-15T00:07:00.782767+00:00",
-                    "odds_hash": "10bf51ee4120d63b",
+                    "ats_pick": "San Francisco 49ers",
+                    "ats_confidence": 75,
+                    "total_pick": "Under",
+                    "total_confidence": 70,
+                    "analysis": "The San Francisco 49ers enter this week 15 matchup playing at a dominant level that far exceeds the production of the Los Angeles Chargers. San Francisco boasts an elite offense capable of exploiting every weakness in the struggling Los Angeles defensive secondary. Meanwhile, the Chargers offense has struggled heavily throughout the 2026 season to sustain drives against formidable front sevens. Given the vast talent disparity and current efficiency metrics, the 49ers are heavily favored to control the game script from the opening whistle. Expect San Francisco to secure a comfortable multi-score victory that easily covers the double-digit spread.",
+                    "ou_analysis": "The combined scoring environment points toward a lower-scoring affair due to the tenacious pass rush and run-stopping capability of the visiting 49ers defense. Los Angeles will likely struggle to sustain consistent offensive drives, significantly limiting their scoring contributions to the game total. Consequently, the pace will slow down considerably in the second half as San Francisco leans on their rushing attack to bleed the clock.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 75% of spread tickets are backing the heavy underdog Los Angeles Chargers at home while the sharp money leans heavily toward the San Francisco 49ers. The spread has moved slightly upward from its opening number in favor of the visitors, while the total has ticked down slightly from 50.5 to 49.5 at DraftKings due to early under money.",
+                    "display_text": "Analysis: The San Francisco 49ers enter this week 15 matchup playing at a dominant level that far exceeds the production of the Los Angeles Chargers. San Francisco boasts an elite offense capable of exploiting every weakness in the struggling Los Angeles defensive secondary. Meanwhile, the Chargers offense has struggled heavily throughout the 2026 season to sustain drives against formidable front sevens. Given the vast talent disparity and current efficiency metrics, the 49ers are heavily favored to control the game script from the opening whistle. Expect San Francisco to secure a comfortable multi-score victory that easily covers the double-digit spread.\n\nOver Under: The combined scoring environment points toward a lower-scoring affair due to the tenacious pass rush and run-stopping capability of the visiting 49ers defense. Los Angeles will likely struggle to sustain consistent offensive drives, significantly limiting their scoring contributions to the game total. Consequently, the pace will slow down considerably in the second half as San Francisco leans on their rushing attack to bleed the clock.\n\nSplits: Based on public betting tendencies, roughly 75% of spread tickets are backing the heavy underdog Los Angeles Chargers at home while the sharp money leans heavily toward the San Francisco 49ers. The spread has moved slightly upward from its opening number in favor of the visitors, while the total has ticked down slightly from 50.5 to 49.5 at DraftKings due to early under money.",
+                    "generated_at": "2026-12-15T12:50:13.586335+00:00",
+                    "odds_hash": "9b43ee9692cded24",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -22500,11 +22500,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 459
+                          "american": 478
                         },
                         "away": {
                           "line": null,
-                          "american": -620
+                          "american": -660
                         }
                       },
                       "total": {
@@ -22532,11 +22532,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 560
+                          "american": 570
                         },
                         "away": {
                           "line": null,
-                          "american": -800
+                          "american": -820
                         }
                       },
                       "total": {
@@ -22556,15 +22556,15 @@
                     "winner": "Seattle Seahawks",
                     "confidence": 92,
                     "ats_pick": "Philadelphia Eagles",
-                    "ats_confidence": 75,
+                    "ats_confidence": 78,
                     "total_pick": "Under",
                     "total_confidence": 68,
-                    "analysis": "The Seattle Seahawks enter this matchup as massive favorites given their dominant 2026 season performance and high-powered offense. Philadelphia struggles mightily on both sides of the ball this year, making a straight-up upset virtually impossible based on current statistics. However, a double-digit spread of over ten points gives the struggling home squad enough cushion to keep the final margin within the number. Seattle will undoubtedly secure the victory outright, but laying nearly twelve points on the road in a hostile environment is a tall order. Ultimately, the Seahawks win a comfortable game while the Eagles narrowly manage a backdoor cover.",
-                    "ou_analysis": "Both teams feature conservative offensive pacing and heavily rely on defensive stops to stay competitive in 2026. Philadelphia's offensive limitations severely cap their scoring potential against a stout Seattle defensive unit. Therefore, the combined final score will comfortably fall short of the modest 39.5-point threshold.",
-                    "splits_and_direction": "Based on current odds and public tendencies, approximately 78% of bets are backing the heavy favorite Seattle on the moneyline and spread, while the total has seen moderate action leaning toward the under. The spread has moved upward from an opening of 9.5 to 11.5 at DraftKings, and the total has ticked downward slightly from an opening of 40.5 to 39.5.",
-                    "display_text": "Analysis: The Seattle Seahawks enter this matchup as massive favorites given their dominant 2026 season performance and high-powered offense. Philadelphia struggles mightily on both sides of the ball this year, making a straight-up upset virtually impossible based on current statistics. However, a double-digit spread of over ten points gives the struggling home squad enough cushion to keep the final margin within the number. Seattle will undoubtedly secure the victory outright, but laying nearly twelve points on the road in a hostile environment is a tall order. Ultimately, the Seahawks win a comfortable game while the Eagles narrowly manage a backdoor cover.\n\nOver Under: Both teams feature conservative offensive pacing and heavily rely on defensive stops to stay competitive in 2026. Philadelphia's offensive limitations severely cap their scoring potential against a stout Seattle defensive unit. Therefore, the combined final score will comfortably fall short of the modest 39.5-point threshold.\n\nSplits: Based on current odds and public tendencies, approximately 78% of bets are backing the heavy favorite Seattle on the moneyline and spread, while the total has seen moderate action leaning toward the under. The spread has moved upward from an opening of 9.5 to 11.5 at DraftKings, and the total has ticked downward slightly from an opening of 40.5 to 39.5.",
-                    "generated_at": "2026-12-15T00:07:10.156023+00:00",
-                    "odds_hash": "55919ffa1f3e20fb",
+                    "analysis": "The Seattle Seahawks enter Week 15 as an elite force in the 2026 NFL season, boasting a dominant record and a high-powered offensive attack. Meanwhile, the Philadelphia Eagles have struggled deeply with consistency and offensive execution throughout the year. Seattle's defense has continuously clamped down on struggling opponents, making a blowout win highly probable on paper. However, laying double-digit points on the road in a hostile environment presents a significant challenge for the favorites. Consequently, the Philadelphia Eagles have enough defensive grit at home to backdoor cover the massive 11.5-point spread despite losing outright.",
+                    "ou_analysis": "The low total of 39.5 points reflects both teams' recent offensive trends and methodical paces of play. Philadelphia continues to struggle to sustain drives, while Seattle's defense frequently keeps opponents well below their scoring averages. Given these factors, the game will likely feature conservative playcalling and a heavy dose of the run game, steering the final combined score well under the posted number.",
+                    "splits_and_direction": "Based on public tendencies given the heavy odds, roughly 75% of point spread bets are backing the Seattle Seahawks to crush the double-digit line. The spread has moved up from an opening number of 10.5 to 11.5, while the total has ticked down slightly from 40.0 to 39.5 due to heavy early money on the under.",
+                    "display_text": "Analysis: The Seattle Seahawks enter Week 15 as an elite force in the 2026 NFL season, boasting a dominant record and a high-powered offensive attack. Meanwhile, the Philadelphia Eagles have struggled deeply with consistency and offensive execution throughout the year. Seattle's defense has continuously clamped down on struggling opponents, making a blowout win highly probable on paper. However, laying double-digit points on the road in a hostile environment presents a significant challenge for the favorites. Consequently, the Philadelphia Eagles have enough defensive grit at home to backdoor cover the massive 11.5-point spread despite losing outright.\n\nOver Under: The low total of 39.5 points reflects both teams' recent offensive trends and methodical paces of play. Philadelphia continues to struggle to sustain drives, while Seattle's defense frequently keeps opponents well below their scoring averages. Given these factors, the game will likely feature conservative playcalling and a heavy dose of the run game, steering the final combined score well under the posted number.\n\nSplits: Based on public tendencies given the heavy odds, roughly 75% of point spread bets are backing the Seattle Seahawks to crush the double-digit line. The spread has moved up from an opening number of 10.5 to 11.5, while the total has ticked down slightly from 40.0 to 39.5 due to heavy early money on the under.",
+                    "generated_at": "2026-12-15T12:50:22.952352+00:00",
+                    "odds_hash": "9fab6300daf82d0b",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -22610,21 +22610,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -145
+                          "american": -149
                         },
                         "away": {
                           "line": null,
-                          "american": 123
+                          "american": 126
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 55.5,
-                          "american": -109
+                          "line": 56.5,
+                          "american": -112
                         },
                         "under": {
-                          "line": 55.5,
-                          "american": -110
+                          "line": 56.5,
+                          "american": -107
                         }
                       }
                     },
@@ -22651,12 +22651,12 @@
                       },
                       "total": {
                         "over": {
-                          "line": 55.5,
-                          "american": -105
+                          "line": 56.5,
+                          "american": -110
                         },
                         "under": {
-                          "line": 55.5,
-                          "american": -115
+                          "line": 56.5,
+                          "american": -110
                         }
                       }
                     }
@@ -22664,17 +22664,17 @@
                   "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Buffalo Bills",
-                    "confidence": 62,
+                    "confidence": 61,
                     "ats_pick": "Buffalo Bills",
                     "ats_confidence": 58,
                     "total_pick": "Over",
-                    "total_confidence": 60,
-                    "analysis": "The Buffalo Bills host the Chicago Bears in a high-stakes Week 15 matchup driven by elite offensive output from both teams during the 2026 season. Buffalo holds home-field advantage and boasts a slightly more dynamic passing attack that routinely exploits opposing secondaries. Chicago has shown impressive resilience this year, keeping games competitive with an efficient rushing game and opportunistic defense. However, the Bills execute more consistently in the red zone and possess the situational awareness required to close out tight contests. Buffalo ultimately secures a narrow home victory by a field goal, successfully covering the modest -2.5 point spread.",
-                    "ou_analysis": "Both teams feature top-tier scoring units and high-tempo offensive schemes that naturally push the pace well above league averages. Favorable December weather conditions in Buffalo should allow both quarterbacks to move the chains effectively without major weather disruptions. Consequently, the combined final score easily surpasses the lofty 55.5-point total in a thrilling back-and-forth shootout.",
-                    "splits_and_direction": "Approximately 58 percent of public bets are currently backing the Buffalo Bills on the point spread and moneyline, while the over is drawing heavy 65 percent support on the total. Reflecting this sharp and public action, the home spread has ticked up slightly from an opening of -2.0 to -2.5, and the total has climbed one point from an opener of 54.5.",
-                    "display_text": "Analysis: The Buffalo Bills host the Chicago Bears in a high-stakes Week 15 matchup driven by elite offensive output from both teams during the 2026 season. Buffalo holds home-field advantage and boasts a slightly more dynamic passing attack that routinely exploits opposing secondaries. Chicago has shown impressive resilience this year, keeping games competitive with an efficient rushing game and opportunistic defense. However, the Bills execute more consistently in the red zone and possess the situational awareness required to close out tight contests. Buffalo ultimately secures a narrow home victory by a field goal, successfully covering the modest -2.5 point spread.\n\nOver Under: Both teams feature top-tier scoring units and high-tempo offensive schemes that naturally push the pace well above league averages. Favorable December weather conditions in Buffalo should allow both quarterbacks to move the chains effectively without major weather disruptions. Consequently, the combined final score easily surpasses the lofty 55.5-point total in a thrilling back-and-forth shootout.\n\nSplits: Approximately 58 percent of public bets are currently backing the Buffalo Bills on the point spread and moneyline, while the over is drawing heavy 65 percent support on the total. Reflecting this sharp and public action, the home spread has ticked up slightly from an opening of -2.0 to -2.5, and the total has climbed one point from an opener of 54.5.",
-                    "generated_at": "2026-12-15T00:10:19.316475+00:00",
-                    "odds_hash": "1d0d55a2770c6fcd",
+                    "total_confidence": 65,
+                    "analysis": "The Buffalo Bills return home to face a surging Chicago Bears squad in what promises to be a high-stakes late-season clash. Buffalo's explosive offense has consistently performed at a high level under optimal home-field conditions this year. Chicago brings a dynamic rushing and passing attack that will certainly test the Bills' defensive front throughout the afternoon. However, the Bills possess a slight edge in execution and situational efficiency during late-game drives. Ultimately, Buffalo does enough at home to secure a narrow victory and cover the modest spread.",
+                    "ou_analysis": "Both teams feature top-tier offensive units that excel in pace of play and red-zone conversion efficiency during the 2026 campaign. Favorable weather conditions inside the stadium will assist both quarterbacks in pushing the ball downfield all game long. Consequently, the high-flying nature of both offenses makes the over a strong play against this large posted total.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 58 percent of spread and moneyline bets are backing the home Bills while the total is seeing heavy action toward the over. The spread has remained relatively stable at 2.5 while the total has ticked upward slightly from its opening number due to early offensive-heavy support.",
+                    "display_text": "Analysis: The Buffalo Bills return home to face a surging Chicago Bears squad in what promises to be a high-stakes late-season clash. Buffalo's explosive offense has consistently performed at a high level under optimal home-field conditions this year. Chicago brings a dynamic rushing and passing attack that will certainly test the Bills' defensive front throughout the afternoon. However, the Bills possess a slight edge in execution and situational efficiency during late-game drives. Ultimately, Buffalo does enough at home to secure a narrow victory and cover the modest spread.\n\nOver Under: Both teams feature top-tier offensive units that excel in pace of play and red-zone conversion efficiency during the 2026 campaign. Favorable weather conditions inside the stadium will assist both quarterbacks in pushing the ball downfield all game long. Consequently, the high-flying nature of both offenses makes the over a strong play against this large posted total.\n\nSplits: Based on public betting tendencies, roughly 58 percent of spread and moneyline bets are backing the home Bills while the total is seeing heavy action toward the over. The spread has remained relatively stable at 2.5 while the total has ticked upward slightly from its opening number due to early offensive-heavy support.",
+                    "generated_at": "2026-12-15T12:50:30.278110+00:00",
+                    "odds_hash": "c1febd81a41fb009",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -22690,9 +22690,215 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 24.0,
+              "best_matchup_score": 21.8,
               "pick_reason": "blended_score",
               "games": [
+                {
+                  "id": "401873130",
+                  "start_time": "2026-12-20T18:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "New York Giants",
+                  "home_abbr": "NYG",
+                  "home_record": "7-5-1",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+                  "home_location": "New York",
+                  "away_team": "Cleveland Browns",
+                  "away_abbr": "CLE",
+                  "away_record": "8-5",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+                  "away_location": "Cleveland",
+                  "matchup_score": 21.8,
+                  "channel": "CBS",
+                  "venue": "MetLife Stadium",
+                  "venue_location": "East Rutherford, NJ",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -104
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -144
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 122
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 39.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 39.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -120
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": 100
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -148
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 126
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 39.5,
+                          "american": -116
+                        },
+                        "under": {
+                          "line": 39.5,
+                          "american": -104
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 3,
+                  "gemini_prediction": {
+                    "winner": "New York Giants",
+                    "confidence": 56,
+                    "ats_pick": "Cleveland Browns",
+                    "ats_confidence": 53,
+                    "total_pick": "Under",
+                    "total_confidence": 55,
+                    "analysis": "The New York Giants return home for a crucial late-season matchup against the Cleveland Browns in Week 15 of 2026. New York holds a slight edge due to home-field advantage and a slightly more cohesive defensive unit this year. Cleveland continues to struggle with offensive consistency, making sustained drives difficult against disciplined fronts. However, the Browns defense keeps games close enough to prevent blowouts against similarly struggling opponents. Expect the Giants to squeak out a narrow victory, but the Browns should comfortably cover the 2.5-point spread.",
+                    "ou_analysis": "Both teams feature conservative offensive play-calling and rely heavily on field position rather than explosive downfield passing. These limitations naturally suppress the overall scoring environment and lead to prolonged possessions that drain the game clock. Consequently, the combined score should comfortably fall short of the modest 39.5-point total.",
+                    "splits_and_direction": "Approximately 58% of public bets are currently backing the home Giants on the spread and moneyline, while the total has seen slight sharp action pushing it down from an opener of 40.5. Both the spread and moneyline have remained relatively stable with minor juice adjustments favoring New York since opening.",
+                    "display_text": "Analysis: The New York Giants return home for a crucial late-season matchup against the Cleveland Browns in Week 15 of 2026. New York holds a slight edge due to home-field advantage and a slightly more cohesive defensive unit this year. Cleveland continues to struggle with offensive consistency, making sustained drives difficult against disciplined fronts. However, the Browns defense keeps games close enough to prevent blowouts against similarly struggling opponents. Expect the Giants to squeak out a narrow victory, but the Browns should comfortably cover the 2.5-point spread.\n\nOver Under: Both teams feature conservative offensive play-calling and rely heavily on field position rather than explosive downfield passing. These limitations naturally suppress the overall scoring environment and lead to prolonged possessions that drain the game clock. Consequently, the combined score should comfortably fall short of the modest 39.5-point total.\n\nSplits: Approximately 58% of public bets are currently backing the home Giants on the spread and moneyline, while the total has seen slight sharp action pushing it down from an opener of 40.5. Both the spread and moneyline have remained relatively stable with minor juice adjustments favoring New York since opening.",
+                    "generated_at": "2026-12-15T12:51:03.206625+00:00",
+                    "odds_hash": "50849fb5480576d3",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                },
+                {
+                  "id": "401873132",
+                  "start_time": "2026-12-20T18:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Houston Texans",
+                  "home_abbr": "HOU",
+                  "home_record": "5-8",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+                  "home_location": "Houston",
+                  "away_team": "Jacksonville Jaguars",
+                  "away_abbr": "JAX",
+                  "away_record": "9-4",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+                  "away_location": "Jacksonville",
+                  "matchup_score": 22.5,
+                  "channel": "CBS",
+                  "venue": "Reliant Stadium",
+                  "venue_location": "Houston, TX",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -104
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -115
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -117
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -101
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 45.5,
+                          "american": -113
+                        },
+                        "under": {
+                          "line": 45.5,
+                          "american": -106
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -110
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -110
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -120
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 102
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 44.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 44.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 4,
+                  "gemini_prediction": {
+                    "winner": "Houston Texans",
+                    "confidence": 62,
+                    "ats_pick": "Houston Texans",
+                    "ats_confidence": 60,
+                    "total_pick": "Over",
+                    "total_confidence": 55,
+                    "analysis": "The Houston Texans return to their home turf with a distinct edge in overall execution during the 2026 campaign. Jacksonville Jaguars struggle to establish defensive consistency on the road against high-tempo divisional opponents. Houston's offense utilizes crisp execution in the red zone to capitalize on early scoring opportunities. Expect the home side to dictate the pace of the game through a balanced offensive attack. Ultimately, the Texans do just enough defensively late in the fourth quarter to secure a narrow victory.",
+                    "ou_analysis": "Both teams showcase efficient aerial attacks that should push the pace well above league averages. Favorable indoor or moderate weather conditions in Houston support clean passing games and higher scoring efficiency. Consequently, the combined score eclipses the mid-40s threshold to clear the posted total.",
+                    "splits_and_direction": "Approximately 58 percent of public bets are backing the home Texans to cover the short 1.5-point spread. The spread has ticked up slightly from an opener of 1.0, while the total has fluctuated between 44.5 and 45.5 with heavy action leaning toward the over.",
+                    "display_text": "Analysis: The Houston Texans return to their home turf with a distinct edge in overall execution during the 2026 campaign. Jacksonville Jaguars struggle to establish defensive consistency on the road against high-tempo divisional opponents. Houston's offense utilizes crisp execution in the red zone to capitalize on early scoring opportunities. Expect the home side to dictate the pace of the game through a balanced offensive attack. Ultimately, the Texans do just enough defensively late in the fourth quarter to secure a narrow victory.\n\nOver Under: Both teams showcase efficient aerial attacks that should push the pace well above league averages. Favorable indoor or moderate weather conditions in Houston support clean passing games and higher scoring efficiency. Consequently, the combined score eclipses the mid-40s threshold to clear the posted total.\n\nSplits: Approximately 58 percent of public bets are backing the home Texans to cover the short 1.5-point spread. The spread has ticked up slightly from an opener of 1.0, while the total has fluctuated between 44.5 and 45.5 with heavy action leaning toward the over.",
+                    "generated_at": "2026-12-15T12:51:50.943500+00:00",
+                    "odds_hash": "55cd812ec9981393",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
                 {
                   "id": "401873129",
                   "start_time": "2026-12-20T18:00Z",
@@ -22717,21 +22923,21 @@
                       "spread": {
                         "home": {
                           "line": 3.5,
-                          "american": -114
+                          "american": -106
                         },
                         "away": {
                           "line": -3.5,
-                          "american": -106
+                          "american": -113
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 161
+                          "american": 175
                         },
                         "away": {
                           "line": null,
-                          "american": -192
+                          "american": -209
                         }
                       },
                       "total": {
@@ -22759,226 +22965,20 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 168
+                          "american": 166
                         },
                         "away": {
                           "line": null,
-                          "american": -200
+                          "american": -198
                         }
                       },
                       "total": {
                         "over": {
                           "line": 56.5,
-                          "american": 100
+                          "american": -105
                         },
                         "under": {
                           "line": 56.5,
-                          "american": -120
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 3,
-                  "gemini_prediction": {
-                    "winner": "Cincinnati Bengals",
-                    "confidence": 76,
-                    "ats_pick": "Cincinnati Bengals",
-                    "ats_confidence": 71,
-                    "total_pick": "Over",
-                    "total_confidence": 65,
-                    "analysis": "The Cincinnati Bengals showcase a dynamic offensive unit that has consistently outperformed expectations throughout the 2026 season. Meanwhile, the Carolina Panthers struggle defensively, allowing opponents to sustain long drives and put up significant points. Joe Burrow and the passing attack should find multiple favorable matchups downfield against a depleted Carolina secondary. Although playing on the road introduces minor volatility, the sheer talent discrepancy on offense gives Cincinnati a clear edge. Consequently, the Bengals not only secure the outright victory but comfortably cover the 3.5-point spread.",
-                    "ou_analysis": "Both teams operate at an above-average pace of play with high passing-to-rushing ratios that naturally inflate scoring opportunities. The indoor-style conditions and porous nature of the Panthers' defense point directly toward a high-scoring environment. Therefore, the combined score will surpass the high posted total of 56.5.",
-                    "splits_and_direction": "Approximately 68% of public bets are backing the Cincinnati Bengals to cover the spread and win on the moneyline, while the over is drawing roughly 61% of total tickets. The spread has shifted slightly from an opener of Cincinnati -3 to -3.5, and the total has climbed one point from an opening number of 55.5 to 56.5.",
-                    "display_text": "Analysis: The Cincinnati Bengals showcase a dynamic offensive unit that has consistently outperformed expectations throughout the 2026 season. Meanwhile, the Carolina Panthers struggle defensively, allowing opponents to sustain long drives and put up significant points. Joe Burrow and the passing attack should find multiple favorable matchups downfield against a depleted Carolina secondary. Although playing on the road introduces minor volatility, the sheer talent discrepancy on offense gives Cincinnati a clear edge. Consequently, the Bengals not only secure the outright victory but comfortably cover the 3.5-point spread.\n\nOver Under: Both teams operate at an above-average pace of play with high passing-to-rushing ratios that naturally inflate scoring opportunities. The indoor-style conditions and porous nature of the Panthers' defense point directly toward a high-scoring environment. Therefore, the combined score will surpass the high posted total of 56.5.\n\nSplits: Approximately 68% of public bets are backing the Cincinnati Bengals to cover the spread and win on the moneyline, while the over is drawing roughly 61% of total tickets. The spread has shifted slightly from an opener of Cincinnati -3 to -3.5, and the total has climbed one point from an opening number of 55.5 to 56.5.",
-                    "generated_at": "2026-12-15T00:12:34.945630+00:00",
-                    "odds_hash": "1a276b970cd1ff55",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": true
-                },
-                {
-                  "id": "401873130",
-                  "start_time": "2026-12-20T18:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "New York Giants",
-                  "home_abbr": "NYG",
-                  "home_record": "7-5-1",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-                  "home_location": "New York",
-                  "away_team": "Cleveland Browns",
-                  "away_abbr": "CLE",
-                  "away_record": "8-5",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-                  "away_location": "Cleveland",
-                  "matchup_score": 24.9,
-                  "channel": "CBS",
-                  "venue": "MetLife Stadium",
-                  "venue_location": "East Rutherford, NJ",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -3.0,
-                          "american": -103
-                        },
-                        "away": {
-                          "line": 3.0,
-                          "american": -116
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -151
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 128
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 39.5,
-                          "american": -108
-                        },
-                        "under": {
-                          "line": 39.5,
-                          "american": -111
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -2.5,
-                          "american": -114
-                        },
-                        "away": {
-                          "line": 2.5,
-                          "american": -106
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -142
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 120
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 39.5,
-                          "american": -110
-                        },
-                        "under": {
-                          "line": 39.5,
-                          "american": -110
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 4,
-                  "gemini_prediction": {
-                    "winner": "New York Giants",
-                    "confidence": 62,
-                    "ats_pick": "New York Giants",
-                    "ats_confidence": 58,
-                    "total_pick": "Under",
-                    "total_confidence": 60,
-                    "analysis": "The New York Giants return home for a crucial late-season matchup where their defensive front holds a distinct advantage over the Cleveland Browns' struggling offensive line. Cleveland continues to experience recurring offensive inconsistencies and turnover issues throughout the 2026 campaign, stalling drives with regularity. New York's offense has found moderate success establishing the run game, which should help control the clock and field position. Playing at MetLife Stadium provides a minor situational boost that compensates for their own limited offensive firepower. Ultimately, the Giants do just enough defensively to secure a narrow victory and cover the modest spread.",
-                    "ou_analysis": "Both teams feature conservative play-calling tendencies and struggle to sustain drives consistently through the air, creating a sluggish overall pace. The low total of 39.5 reflects two bottom-tier scoring units that rely heavily on field position and punting rather than explosive downfield plays. Expect a low-scoring, defensive affair that easily falls short of the number.",
-                    "splits_and_direction": "Approximately 58 percent of public bets are backing the New York Giants to cover the short home spread, while the moneyline has seen moderate action leaning toward the home favorite. The spread has ticked down from opening at 3 to 2.5 at FanDuel, and the total has remained relatively stable at 39.5 points across major sportsbooks.",
-                    "display_text": "Analysis: The New York Giants return home for a crucial late-season matchup where their defensive front holds a distinct advantage over the Cleveland Browns' struggling offensive line. Cleveland continues to experience recurring offensive inconsistencies and turnover issues throughout the 2026 campaign, stalling drives with regularity. New York's offense has found moderate success establishing the run game, which should help control the clock and field position. Playing at MetLife Stadium provides a minor situational boost that compensates for their own limited offensive firepower. Ultimately, the Giants do just enough defensively to secure a narrow victory and cover the modest spread.\n\nOver Under: Both teams feature conservative play-calling tendencies and struggle to sustain drives consistently through the air, creating a sluggish overall pace. The low total of 39.5 reflects two bottom-tier scoring units that rely heavily on field position and punting rather than explosive downfield plays. Expect a low-scoring, defensive affair that easily falls short of the number.\n\nSplits: Approximately 58 percent of public bets are backing the New York Giants to cover the short home spread, while the moneyline has seen moderate action leaning toward the home favorite. The spread has ticked down from opening at 3 to 2.5 at FanDuel, and the total has remained relatively stable at 39.5 points across major sportsbooks.",
-                    "generated_at": "2026-12-15T00:10:56.533337+00:00",
-                    "odds_hash": "5a231072b56c9980",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401873132",
-                  "start_time": "2026-12-20T18:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Houston Texans",
-                  "home_abbr": "HOU",
-                  "home_record": "5-8",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-                  "home_location": "Houston",
-                  "away_team": "Jacksonville Jaguars",
-                  "away_abbr": "JAX",
-                  "away_record": "8-4",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-                  "away_location": "Jacksonville",
-                  "matchup_score": 27.7,
-                  "channel": "CBS",
-                  "venue": "Reliant Stadium",
-                  "venue_location": "Houston, TX",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": 2.5,
-                          "american": -105
-                        },
-                        "away": {
-                          "line": -2.5,
-                          "american": -115
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": 120
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -142
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 47.5,
-                          "american": -101
-                        },
-                        "under": {
-                          "line": 47.5,
-                          "american": -118
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": 2.5,
-                          "american": -105
-                        },
-                        "away": {
-                          "line": -2.5,
-                          "american": -115
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": 118
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -138
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 47.5,
-                          "american": -105
-                        },
-                        "under": {
-                          "line": 47.5,
                           "american": -115
                         }
                       }
@@ -22986,18 +22986,18 @@
                   },
                   "matchup_rank": 5,
                   "gemini_prediction": {
-                    "winner": "Jacksonville Jaguars",
-                    "confidence": 65,
-                    "ats_pick": "Houston Texans",
-                    "ats_confidence": 60,
+                    "winner": "Cincinnati Bengals",
+                    "confidence": 76,
+                    "ats_pick": "Carolina Panthers",
+                    "ats_confidence": 68,
                     "total_pick": "Over",
-                    "total_confidence": 58,
-                    "analysis": "The Jacksonville Jaguars enter this late-season divisional matchup with superior offensive efficiency and a more balanced attack throughout the 2026 campaign. Houston has struggled defensively to contain explosive passing plays, which Jacksonville's receiving corps should exploit consistently. However, the Texans play much tougher at home and possess enough offensive firepower to keep the contest within a single score. Given the tight divisional nature of this matchup, the Jaguars should edge out a narrow victory on the road. Consequently, the home underdog covers the 2.5-point spread despite falling just short of the outright win.",
-                    "ou_analysis": "Both teams feature up-tempo offensive schemes that prioritize quick snaps and high passing volume, naturally driving up the pace of play. Recent defensive injuries on both sides create favorable matchups for opposing wide receivers in a dome-like scoring environment. Therefore, the combined score will comfortably surpass the 47.5-point total as both offenses find regular success.",
-                    "splits_and_direction": "Approximately 58% of public bets are backing the Jacksonville Jaguars on the moneyline and spread due to their stronger overall record this season. The spread has remained steady at 2.5 while the total has ticked up slightly from an opening number of 46.5 to 47.5 based on heavy early money on the over.",
-                    "display_text": "Analysis: The Jacksonville Jaguars enter this late-season divisional matchup with superior offensive efficiency and a more balanced attack throughout the 2026 campaign. Houston has struggled defensively to contain explosive passing plays, which Jacksonville's receiving corps should exploit consistently. However, the Texans play much tougher at home and possess enough offensive firepower to keep the contest within a single score. Given the tight divisional nature of this matchup, the Jaguars should edge out a narrow victory on the road. Consequently, the home underdog covers the 2.5-point spread despite falling just short of the outright win.\n\nOver Under: Both teams feature up-tempo offensive schemes that prioritize quick snaps and high passing volume, naturally driving up the pace of play. Recent defensive injuries on both sides create favorable matchups for opposing wide receivers in a dome-like scoring environment. Therefore, the combined score will comfortably surpass the 47.5-point total as both offenses find regular success.\n\nSplits: Approximately 58% of public bets are backing the Jacksonville Jaguars on the moneyline and spread due to their stronger overall record this season. The spread has remained steady at 2.5 while the total has ticked up slightly from an opening number of 46.5 to 47.5 based on heavy early money on the over.",
-                    "generated_at": "2026-12-15T00:12:43.828650+00:00",
-                    "odds_hash": "08602e23b31e5c3e",
+                    "total_confidence": 62,
+                    "analysis": "The Cincinnati Bengals feature an explosive offensive attack that consistently stresses opposing secondaries through the air this season. Meanwhile, the Carolina Panthers have shown resilience at home by staying competitive in high-scoring matchups throughout the year. While Cincinnati boasts the superior firepower to secure the outright victory, the generous three and a half point cushion heavily favors the hosts. Carolina's ability to sustain offensive drives will keep the final margin well within the required threshold. Consequently, the Bengals win the game, but the Panthers successfully cover the spread.",
+                    "ou_analysis": "Both teams operate at a rapid offensive pace with heavy passing volumes that consistently exploit vulnerable defensive units. The matchup takes place in a favorable dome-like or mild environment, which further enhances scoring efficiency for both high-powered offenses. Therefore, the combined final score easily surpasses the lofty posted total of fifty-five and a half points.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately sixty-five percent of spread bets are backing the underdog Carolina Panthers while the Cincinnati Bengals command seventy percent of moneyline wagers. The spread has ticked down slightly from opening numbers in favor of the home team, and the total has climbed one full point up to fifty-six and a half at FanDuel due to heavy early over money.",
+                    "display_text": "Analysis: The Cincinnati Bengals feature an explosive offensive attack that consistently stresses opposing secondaries through the air this season. Meanwhile, the Carolina Panthers have shown resilience at home by staying competitive in high-scoring matchups throughout the year. While Cincinnati boasts the superior firepower to secure the outright victory, the generous three and a half point cushion heavily favors the hosts. Carolina's ability to sustain offensive drives will keep the final margin well within the required threshold. Consequently, the Bengals win the game, but the Panthers successfully cover the spread.\n\nOver Under: Both teams operate at a rapid offensive pace with heavy passing volumes that consistently exploit vulnerable defensive units. The matchup takes place in a favorable dome-like or mild environment, which further enhances scoring efficiency for both high-powered offenses. Therefore, the combined final score easily surpasses the lofty posted total of fifty-five and a half points.\n\nSplits: Based on public betting tendencies, approximately sixty-five percent of spread bets are backing the underdog Carolina Panthers while the Cincinnati Bengals command seventy percent of moneyline wagers. The spread has ticked down slightly from opening numbers in favor of the home team, and the total has climbed one full point up to fifty-six and a half at FanDuel due to heavy early over money.",
+                    "generated_at": "2026-12-15T12:51:41.029576+00:00",
+                    "odds_hash": "50dddd5aade22700",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23008,7 +23008,7 @@
                   "start_time_tbd": false,
                   "home_team": "Pittsburgh Steelers",
                   "home_abbr": "PIT",
-                  "home_record": "8-4",
+                  "home_record": "8-5",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
                   "home_location": "Pittsburgh",
                   "away_team": "Baltimore Ravens",
@@ -23016,7 +23016,7 @@
                   "away_record": "4-9",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
                   "away_location": "Baltimore",
-                  "matchup_score": 32.6,
+                  "matchup_score": 33.6,
                   "channel": "CBS",
                   "venue": "Acrisure Stadium",
                   "venue_location": "Pittsburgh, PA",
@@ -23030,27 +23030,27 @@
                         },
                         "away": {
                           "line": 2.5,
-                          "american": -105
+                          "american": -104
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -143
+                          "american": -142
                         },
                         "away": {
                           "line": null,
-                          "american": 121
+                          "american": 120
                         }
                       },
                       "total": {
                         "over": {
                           "line": 38.5,
-                          "american": -115
+                          "american": -116
                         },
                         "under": {
                           "line": 38.5,
-                          "american": -104
+                          "american": -103
                         }
                       }
                     },
@@ -23077,11 +23077,11 @@
                       },
                       "total": {
                         "over": {
-                          "line": 39.5,
+                          "line": 38.5,
                           "american": -110
                         },
                         "under": {
-                          "line": 39.5,
+                          "line": 38.5,
                           "american": -110
                         }
                       }
@@ -23090,17 +23090,17 @@
                   "matchup_rank": 6,
                   "gemini_prediction": {
                     "winner": "Pittsburgh Steelers",
-                    "confidence": 62,
+                    "confidence": 55,
                     "ats_pick": "Pittsburgh Steelers",
-                    "ats_confidence": 60,
+                    "ats_confidence": 55,
                     "total_pick": "Under",
-                    "total_confidence": 65,
-                    "analysis": "The Pittsburgh Steelers return home for this crucial divisional matchup holding a slight edge in overall consistency during the 2026 campaign. Baltimore continues to struggle with offensive execution on the road, frequently stalling in the red zone against elite defensive fronts. Pittsburgh's defense creates consistent pressure and forces critical turnovers that swing close contests in their favor. Furthermore, the Steelers running game controls the clock effectively, limiting possessions for the opposing offense. Expect Pittsburgh to secure a narrow victory by a field goal, successfully covering the modest 2.5-point spread.",
-                    "ou_analysis": "Both squads feature aggressive defensive units that consistently dictate low-scoring game scripts through stifling line-play and disciplined secondary coverage. The divisional familiarity breeds conservative play-calling, heavily prioritizing field position and ball security over high-risk aerial attacks. Consequently, the game pace will remain methodical and slow, pointing firmly toward an under result for the 38.5-point total.",
-                    "splits_and_direction": "Based on public tendencies and odds movement, approximately 58 percent of spread bets and 61 percent of moneyline wagers are backing the visiting Ravens as small underdogs. The spread has remained stable at -2.5 while the total has ticked downward from an opening number of 39.5 down to 38.5 due to heavy early sharp money on the under.",
-                    "display_text": "Analysis: The Pittsburgh Steelers return home for this crucial divisional matchup holding a slight edge in overall consistency during the 2026 campaign. Baltimore continues to struggle with offensive execution on the road, frequently stalling in the red zone against elite defensive fronts. Pittsburgh's defense creates consistent pressure and forces critical turnovers that swing close contests in their favor. Furthermore, the Steelers running game controls the clock effectively, limiting possessions for the opposing offense. Expect Pittsburgh to secure a narrow victory by a field goal, successfully covering the modest 2.5-point spread.\n\nOver Under: Both squads feature aggressive defensive units that consistently dictate low-scoring game scripts through stifling line-play and disciplined secondary coverage. The divisional familiarity breeds conservative play-calling, heavily prioritizing field position and ball security over high-risk aerial attacks. Consequently, the game pace will remain methodical and slow, pointing firmly toward an under result for the 38.5-point total.\n\nSplits: Based on public tendencies and odds movement, approximately 58 percent of spread bets and 61 percent of moneyline wagers are backing the visiting Ravens as small underdogs. The spread has remained stable at -2.5 while the total has ticked downward from an opening number of 39.5 down to 38.5 due to heavy early sharp money on the under.",
-                    "generated_at": "2026-12-15T00:10:59.030758+00:00",
-                    "odds_hash": "087a65dadf77a21d",
+                    "total_confidence": 60,
+                    "analysis": "This fierce divisional clash features two closely matched teams fighting for crucial late-season positioning in 2026. Pittsburgh holds home-field advantage and a slight defensive edge based on current defensive efficiency metrics this year. Baltimore's offense has struggled to find consistent rhythm on the road against elite front sevens. The Steelers should grind out a tight defensive battle in front of their home crowd. Therefore, Pittsburgh wins a low-scoring affair and narrowly covers the small 2.5-point spread.",
+                    "ou_analysis": "Both teams heavily rely on ground games and methodical play-calling that consistently drains the game clock. The 38.5-point total reflects two of the league's stingiest defenses relative to their respective offensive outputs. Given the cold December conditions and strong defensive fronts, scoring opportunities will be at a premium. Consequently, the game total easily falls short of the number.",
+                    "splits_and_direction": "Public betting splits are currently estimated at roughly 56 percent on the Ravens due to their star power, while sharp money heavily leans toward the Steelers. Both the spread and total have remained relatively stable with minor juice adjustments since opening at these numbers.",
+                    "display_text": "Analysis: This fierce divisional clash features two closely matched teams fighting for crucial late-season positioning in 2026. Pittsburgh holds home-field advantage and a slight defensive edge based on current defensive efficiency metrics this year. Baltimore's offense has struggled to find consistent rhythm on the road against elite front sevens. The Steelers should grind out a tight defensive battle in front of their home crowd. Therefore, Pittsburgh wins a low-scoring affair and narrowly covers the small 2.5-point spread.\n\nOver Under: Both teams heavily rely on ground games and methodical play-calling that consistently drains the game clock. The 38.5-point total reflects two of the league's stingiest defenses relative to their respective offensive outputs. Given the cold December conditions and strong defensive fronts, scoring opportunities will be at a premium. Consequently, the game total easily falls short of the number.\n\nSplits: Public betting splits are currently estimated at roughly 56 percent on the Ravens due to their star power, while sharp money heavily leans toward the Steelers. Both the spread and total have remained relatively stable with minor juice adjustments since opening at these numbers.",
+                    "generated_at": "2026-12-15T12:51:14.294392+00:00",
+                    "odds_hash": "f3d348ee7c91f7e0",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23128,12 +23128,12 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -1.5,
-                          "american": 102
+                          "line": 1.5,
+                          "american": -123
                         },
                         "away": {
-                          "line": 1.5,
-                          "american": -122
+                          "line": -1.5,
+                          "american": 102
                         }
                       },
                       "moneyline": {
@@ -23148,12 +23148,12 @@
                       },
                       "total": {
                         "over": {
-                          "line": 47.5,
-                          "american": -115
+                          "line": 48.5,
+                          "american": -104
                         },
                         "under": {
-                          "line": 47.5,
-                          "american": -104
+                          "line": 48.5,
+                          "american": -116
                         }
                       }
                     },
@@ -23161,31 +23161,31 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": -106
+                          "american": 100
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -114
+                          "american": -120
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -120
+                          "american": -112
                         },
                         "away": {
                           "line": null,
-                          "american": 102
+                          "american": -104
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 48.5,
-                          "american": -105
+                          "line": 47.5,
+                          "american": -115
                         },
                         "under": {
-                          "line": 48.5,
-                          "american": -115
+                          "line": 47.5,
+                          "american": -105
                         }
                       }
                     }
@@ -23193,17 +23193,17 @@
                   "matchup_rank": 9,
                   "gemini_prediction": {
                     "winner": "Indianapolis Colts",
-                    "confidence": 55,
+                    "confidence": 62,
                     "ats_pick": "Indianapolis Colts",
-                    "ats_confidence": 55,
+                    "ats_confidence": 60,
                     "total_pick": "Over",
-                    "total_confidence": 53,
-                    "analysis": "The Indianapolis Colts travel to face the Tennessee Titans in a crucial late-season AFC South divisional matchup. Indianapolis has demonstrated marginally better offensive consistency over the course of the 2026 campaign. Tennessee holds home-field advantage, but their defensive struggles down the stretch have compromised their win probability. Anthony Richardson's rushing upside creates distinct red-zone advantages against a vulnerable Titans front seven. Consequently, the Colts are positioned to secure a narrow victory on the road.",
-                    "ou_analysis": "Both teams feature up-tempo offensive philosophies that consistently drive high play volume throughout regulation. Defensive lapses and weak secondary containment from both squads should yield plenty of explosive scoring opportunities. Therefore, the combined score will comfortably surpass the 47.5-point threshold.",
-                    "splits_and_direction": "Approximately 58% of public bets are backing the home Titans on the spread, though sharp money has trickled in on the visiting Colts. The spread has ticked down slightly from an opener of -2.5 to -1.5, while the total has crept upward from 47.0 to 47.5 based on early over-support.",
-                    "display_text": "Analysis: The Indianapolis Colts travel to face the Tennessee Titans in a crucial late-season AFC South divisional matchup. Indianapolis has demonstrated marginally better offensive consistency over the course of the 2026 campaign. Tennessee holds home-field advantage, but their defensive struggles down the stretch have compromised their win probability. Anthony Richardson's rushing upside creates distinct red-zone advantages against a vulnerable Titans front seven. Consequently, the Colts are positioned to secure a narrow victory on the road.\n\nOver Under: Both teams feature up-tempo offensive philosophies that consistently drive high play volume throughout regulation. Defensive lapses and weak secondary containment from both squads should yield plenty of explosive scoring opportunities. Therefore, the combined score will comfortably surpass the 47.5-point threshold.\n\nSplits: Approximately 58% of public bets are backing the home Titans on the spread, though sharp money has trickled in on the visiting Colts. The spread has ticked down slightly from an opener of -2.5 to -1.5, while the total has crept upward from 47.0 to 47.5 based on early over-support.",
-                    "generated_at": "2026-12-15T00:10:29.096938+00:00",
-                    "odds_hash": "fbd5f37e07b7b369",
+                    "total_confidence": 55,
+                    "analysis": "The Indianapolis Colts enter this late-season divisional matchup with a slightly more efficient offensive attack that has consistently moved the chains throughout the 2026 campaign. Tennessee has struggled to establish defensive consistency, frequently allowing opponents to sustain drives and control the game clock. While the Titans hold home-field advantage, their offensive limitations make it difficult to pull away when trailing late in games. Indianapolis features enough playmakers on the perimeter to exploit a vulnerable Tennessee secondary over four quarters. Ultimately, the Colts execute better in high-leverage situations, securing a narrow victory on the road.",
+                    "ou_analysis": "Both teams showcase up-tempo offensive schemes that naturally inflate snap counts and total offensive opportunities. Defensive injuries on both rosters have degraded red-zone efficiency and tackling reliability down the stretch of the 2026 season. Consequently, these combined factors push the final combined score past the closing consensus total.",
+                    "splits_and_direction": "Approximately 58% of public bets are backing the home underdog Tennessee Titans on the spread and moneyline, while the over is drawing 62% of the total action. The spread has shifted slightly from a pick'em toward Tennessee -1.5 at FanDuel, and the total has ticked downward from 48.5 to 47.5 across major sportsbooks.",
+                    "display_text": "Analysis: The Indianapolis Colts enter this late-season divisional matchup with a slightly more efficient offensive attack that has consistently moved the chains throughout the 2026 campaign. Tennessee has struggled to establish defensive consistency, frequently allowing opponents to sustain drives and control the game clock. While the Titans hold home-field advantage, their offensive limitations make it difficult to pull away when trailing late in games. Indianapolis features enough playmakers on the perimeter to exploit a vulnerable Tennessee secondary over four quarters. Ultimately, the Colts execute better in high-leverage situations, securing a narrow victory on the road.\n\nOver Under: Both teams showcase up-tempo offensive schemes that naturally inflate snap counts and total offensive opportunities. Defensive injuries on both rosters have degraded red-zone efficiency and tackling reliability down the stretch of the 2026 season. Consequently, these combined factors push the final combined score past the closing consensus total.\n\nSplits: Approximately 58% of public bets are backing the home underdog Tennessee Titans on the spread and moneyline, while the over is drawing 62% of the total action. The spread has shifted slightly from a pick'em toward Tennessee -1.5 at FanDuel, and the total has ticked downward from 48.5 to 47.5 across major sportsbooks.",
+                    "generated_at": "2026-12-15T12:50:52.261700+00:00",
+                    "odds_hash": "e4cb5263c9364a6d",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23242,11 +23242,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -250
+                          "american": -241
                         },
                         "away": {
                           "line": null,
-                          "american": 206
+                          "american": 200
                         }
                       },
                       "total": {
@@ -23284,11 +23284,11 @@
                       "total": {
                         "over": {
                           "line": 41.5,
-                          "american": -110
+                          "american": -112
                         },
                         "under": {
                           "line": 41.5,
-                          "american": -110
+                          "american": -108
                         }
                       }
                     }
@@ -23298,15 +23298,15 @@
                     "winner": "Washington Commanders",
                     "confidence": 76,
                     "ats_pick": "Washington Commanders",
-                    "ats_confidence": 71,
-                    "total_pick": "Over",
+                    "ats_confidence": 70,
+                    "total_pick": "Under",
                     "total_confidence": 65,
-                    "analysis": "The Washington Commanders have consistently showcased an elite offensive attack throughout the 2026 season. Atlanta's defense has struggled mightily to contain mobile quarterbacks and high-efficiency passing games on the road. Washington's defense possesses enough pass-rushing capability to disrupt the Falcons' rhythm early in the contest. Furthermore, home-field advantage provides a crucial boost for the Commanders as they push for optimal playoff seeding. Expect Washington to control the line of scrimmage and secure a comfortable victory by more than a field goal.",
-                    "ou_analysis": "Both teams feature dynamic playmakers who excel at generating explosive plays in favorable conditions. Washington's up-tempo pace combined with Atlanta's vulnerable secondary creates a high-scoring environment throughout four quarters. Consequently, these offensive capabilities easily push the combined score past the modest posted total of 41.5 points.",
-                    "splits_and_direction": "Based on public tendencies and the current odds, approximately 68 percent of bets are backing the home favorite Commanders to cover the spread. The spread has moved slightly upward from an opening of -4.5 to -5.5, while the total has remained steady at 41.5 with heavy money leaning toward the over.",
-                    "display_text": "Analysis: The Washington Commanders have consistently showcased an elite offensive attack throughout the 2026 season. Atlanta's defense has struggled mightily to contain mobile quarterbacks and high-efficiency passing games on the road. Washington's defense possesses enough pass-rushing capability to disrupt the Falcons' rhythm early in the contest. Furthermore, home-field advantage provides a crucial boost for the Commanders as they push for optimal playoff seeding. Expect Washington to control the line of scrimmage and secure a comfortable victory by more than a field goal.\n\nOver Under: Both teams feature dynamic playmakers who excel at generating explosive plays in favorable conditions. Washington's up-tempo pace combined with Atlanta's vulnerable secondary creates a high-scoring environment throughout four quarters. Consequently, these offensive capabilities easily push the combined score past the modest posted total of 41.5 points.\n\nSplits: Based on public tendencies and the current odds, approximately 68 percent of bets are backing the home favorite Commanders to cover the spread. The spread has moved slightly upward from an opening of -4.5 to -5.5, while the total has remained steady at 41.5 with heavy money leaning toward the over.",
-                    "generated_at": "2026-12-15T00:11:21.759395+00:00",
-                    "odds_hash": "79829a2874055077",
+                    "analysis": "The Washington Commanders have maintained a potent offensive rhythm and a disruptive defensive front throughout the 2026 season. Atlanta continues to struggle with consistency on the road, particularly against high-efficiency passing attacks that exploit their secondary weaknesses. Washington's home-field advantage provides a crucial boost in controlling the line of scrimmage on both sides of the ball. While the Falcons will put up a fight, their inability to sustain long drives against elite front sevens will hurt their scoring potential. Consequently, the Commanders should comfortably cover the 5.5-point spread and secure a convincing victory.",
+                    "ou_analysis": "Both teams feature defenses that excel in red-zone efficiency, which naturally suppresses overall game scoring and limits explosive plays. The pace of play is expected to be methodical as Washington relies on establishing a balanced rushing attack to grind down the clock. Considering these factors and the low 41.5-point line, the game script strongly points toward a lower-scoring affair that stays under the total.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 68 percent of spread bets and 75 percent of moneyline wagers are backing the heavily favored Washington Commanders at home. The point spread has held steady at 5.5 across major sportsbooks, while the total has ticked down slightly from an opening number of 42.0 to 41.5 due to sharp money favoring the under.",
+                    "display_text": "Analysis: The Washington Commanders have maintained a potent offensive rhythm and a disruptive defensive front throughout the 2026 season. Atlanta continues to struggle with consistency on the road, particularly against high-efficiency passing attacks that exploit their secondary weaknesses. Washington's home-field advantage provides a crucial boost in controlling the line of scrimmage on both sides of the ball. While the Falcons will put up a fight, their inability to sustain long drives against elite front sevens will hurt their scoring potential. Consequently, the Commanders should comfortably cover the 5.5-point spread and secure a convincing victory.\n\nOver Under: Both teams feature defenses that excel in red-zone efficiency, which naturally suppresses overall game scoring and limits explosive plays. The pace of play is expected to be methodical as Washington relies on establishing a balanced rushing attack to grind down the clock. Considering these factors and the low 41.5-point line, the game script strongly points toward a lower-scoring affair that stays under the total.\n\nSplits: Based on public betting tendencies, approximately 68 percent of spread bets and 75 percent of moneyline wagers are backing the heavily favored Washington Commanders at home. The point spread has held steady at 5.5 across major sportsbooks, while the total has ticked down slightly from an opening number of 42.0 to 41.5 due to sharp money favoring the under.",
+                    "generated_at": "2026-12-15T12:51:31.770704+00:00",
+                    "odds_hash": "aaebc6e47a44334b",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23345,21 +23345,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -315
+                          "american": -301
                         },
                         "away": {
                           "line": null,
-                          "american": 255
+                          "american": 245
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 43.5,
-                          "american": -110
+                          "line": 42.5,
+                          "american": -114
                         },
                         "under": {
-                          "line": 43.5,
-                          "american": -109
+                          "line": 42.5,
+                          "american": -105
                         }
                       }
                     },
@@ -23400,16 +23400,16 @@
                   "gemini_prediction": {
                     "winner": "Tampa Bay Buccaneers",
                     "confidence": 78,
-                    "ats_pick": "Tampa Bay Buccaneers",
+                    "ats_pick": "New Orleans Saints",
                     "ats_confidence": 65,
                     "total_pick": "Under",
                     "total_confidence": 60,
-                    "analysis": "The Tampa Bay Buccaneers have demonstrated superior offensive consistency and defensive discipline throughout the 2026 NFL season. Meanwhile, the New Orleans Saints continue to struggle with execution on the offensive side of the ball and defensive stops. Tampa Bay's home-field advantage adds a critical layer of dominance given their current-season trajectory. Facing a struggling Saints squad, the Buccaneers are well-positioned to control both line of scrimmages. Consequently, Tampa Bay should secure a decisive victory well past the posted spread.",
-                    "ou_analysis": "The pace of this matchup is expected to be methodical, with Tampa Bay favoring ball-control drives and New Orleans limited by offensive efficiency issues. Defensive adjustments from both units during recent weeks point toward fewer explosive scoring plays throughout the afternoon. Therefore, the combined final score will safely stay under the posted total of 43.5 points.",
-                    "splits_and_direction": "Based on public betting tendencies and current odds, approximately 68% of spread bets and 75% of moneyline wagers are backing the Tampa Bay Buccaneers at home, while roughly 55% of total bets favor the Under. The point spread has ticked up slightly from an opener of -6 to -6.5, and the total has remained steady at 43.5.",
-                    "display_text": "Analysis: The Tampa Bay Buccaneers have demonstrated superior offensive consistency and defensive discipline throughout the 2026 NFL season. Meanwhile, the New Orleans Saints continue to struggle with execution on the offensive side of the ball and defensive stops. Tampa Bay's home-field advantage adds a critical layer of dominance given their current-season trajectory. Facing a struggling Saints squad, the Buccaneers are well-positioned to control both line of scrimmages. Consequently, Tampa Bay should secure a decisive victory well past the posted spread.\n\nOver Under: The pace of this matchup is expected to be methodical, with Tampa Bay favoring ball-control drives and New Orleans limited by offensive efficiency issues. Defensive adjustments from both units during recent weeks point toward fewer explosive scoring plays throughout the afternoon. Therefore, the combined final score will safely stay under the posted total of 43.5 points.\n\nSplits: Based on public betting tendencies and current odds, approximately 68% of spread bets and 75% of moneyline wagers are backing the Tampa Bay Buccaneers at home, while roughly 55% of total bets favor the Under. The point spread has ticked up slightly from an opener of -6 to -6.5, and the total has remained steady at 43.5.",
-                    "generated_at": "2026-12-15T00:11:08.592234+00:00",
-                    "odds_hash": "c1954ad713eee9fb",
+                    "analysis": "The Tampa Bay Buccaneers hold the clear advantage in overall offensive efficiency and defensive execution throughout the 2026 season. Playing at home, they feature a more dynamic passing attack that consistently exploits opposing secondaries. New Orleans has struggled to maintain offensive consistency, heavily relying on a run game that often faces loaded boxes. Although Tampa Bay is expected to win the game outright, the six-and-a-half-point spread presents a challenging margin given divisional familiarity. The Saints' defense tends to keep games relatively close within the division, preventing blowouts despite offensive limitations. Ultimately, the Buccaneers secure a victory, but the Saints do enough to cover the generous spread.",
+                    "ou_analysis": "Both teams feature methodical paces of play that limit overall possession counts and red-zone opportunities. Tampa Bay's defense has excelled at forcing field goals rather than touchdowns inside the twenty-yard line, suppressing overall point production. Consequently, the game projects to stay under the consensus total of 43.5 points.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 68% of spread bets and 75% of moneyline wagers are backing the heavily favored Tampa Bay Buccaneers at home. The home spread has held steady around -6.5 while the total has ticked down slightly from an opening number of 43.5 to 42.5 at DraftKings due to early under money.",
+                    "display_text": "Analysis: The Tampa Bay Buccaneers hold the clear advantage in overall offensive efficiency and defensive execution throughout the 2026 season. Playing at home, they feature a more dynamic passing attack that consistently exploits opposing secondaries. New Orleans has struggled to maintain offensive consistency, heavily relying on a run game that often faces loaded boxes. Although Tampa Bay is expected to win the game outright, the six-and-a-half-point spread presents a challenging margin given divisional familiarity. The Saints' defense tends to keep games relatively close within the division, preventing blowouts despite offensive limitations. Ultimately, the Buccaneers secure a victory, but the Saints do enough to cover the generous spread.\n\nOver Under: Both teams feature methodical paces of play that limit overall possession counts and red-zone opportunities. Tampa Bay's defense has excelled at forcing field goals rather than touchdowns inside the twenty-yard line, suppressing overall point production. Consequently, the game projects to stay under the consensus total of 43.5 points.\n\nSplits: Based on public betting tendencies, approximately 68% of spread bets and 75% of moneyline wagers are backing the heavily favored Tampa Bay Buccaneers at home. The home spread has held steady around -6.5 while the total has ticked down slightly from an opening number of 43.5 to 42.5 at DraftKings due to early under money.",
+                    "generated_at": "2026-12-15T12:51:20.133082+00:00",
+                    "odds_hash": "ddf7f2cbc818cdd6",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23448,11 +23448,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -980
+                          "american": -1040
                         },
                         "away": {
                           "line": null,
-                          "american": 650
+                          "american": 670
                         }
                       },
                       "total": {
@@ -23480,11 +23480,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -950
+                          "american": -1150
                         },
                         "away": {
                           "line": null,
-                          "american": 640
+                          "american": 730
                         }
                       },
                       "total": {
@@ -23502,17 +23502,17 @@
                   "matchup_rank": 16,
                   "gemini_prediction": {
                     "winner": "Green Bay Packers",
-                    "confidence": 88,
+                    "confidence": 91,
                     "ats_pick": "Miami Dolphins",
                     "ats_confidence": 62,
                     "total_pick": "Under",
-                    "total_confidence": 55,
-                    "analysis": "The Green Bay Packers enter week 15 playing elite football with a dominant roster that heavily outclasses the struggling Miami Dolphins. Green Bay's offensive efficiency and disciplined defense create a mismatch against a visiting Miami squad that has faltered consistently throughout the 2026 campaign. While the talent gap clearly favors the home team winning outright, a massive 13.5-point spread introduces significant vulnerability. Miami can capitalize on garbage-time opportunities or backdoor scores to keep the margin within single digits. Ultimately, the Packers will secure a comfortable victory, but the Dolphins possess enough late-game resilience to cover the inflated spread.",
-                    "ou_analysis": "Green Bay's defensive units have tightened significantly down the stretch, suppressing opponent scoring opportunities in cold-weather December environments. Miami's offense struggles to sustain long drives against top-tier defensive fronts, heavily limiting their ability to contribute to a high-scoring shootout. Based on current pace metrics and weather conditions, this matchup stays slightly beneath the closing total of 42.5.",
-                    "splits_and_direction": "Approximately 78 percent of public bets are backing the heavy home favorite Green Bay on the spread and moneyline, while roughly 60 percent of early wagers lean toward the under. The spread has ticked up slightly from an opener of 13 to 13.5, and the total has dropped marginally from an opening line of 43.5 down to 42.5 at FanDuel.",
-                    "display_text": "Analysis: The Green Bay Packers enter week 15 playing elite football with a dominant roster that heavily outclasses the struggling Miami Dolphins. Green Bay's offensive efficiency and disciplined defense create a mismatch against a visiting Miami squad that has faltered consistently throughout the 2026 campaign. While the talent gap clearly favors the home team winning outright, a massive 13.5-point spread introduces significant vulnerability. Miami can capitalize on garbage-time opportunities or backdoor scores to keep the margin within single digits. Ultimately, the Packers will secure a comfortable victory, but the Dolphins possess enough late-game resilience to cover the inflated spread.\n\nOver Under: Green Bay's defensive units have tightened significantly down the stretch, suppressing opponent scoring opportunities in cold-weather December environments. Miami's offense struggles to sustain long drives against top-tier defensive fronts, heavily limiting their ability to contribute to a high-scoring shootout. Based on current pace metrics and weather conditions, this matchup stays slightly beneath the closing total of 42.5.\n\nSplits: Approximately 78 percent of public bets are backing the heavy home favorite Green Bay on the spread and moneyline, while roughly 60 percent of early wagers lean toward the under. The spread has ticked up slightly from an opener of 13 to 13.5, and the total has dropped marginally from an opening line of 43.5 down to 42.5 at FanDuel.",
-                    "generated_at": "2026-12-14T20:39:22.486113+00:00",
-                    "odds_hash": "0520a16a0f3eca69",
+                    "total_confidence": 60,
+                    "analysis": "The Green Bay Packers enter week 15 as dominant home favorites against a struggling Miami Dolphins squad that has faltered significantly throughout the 2026 season. Green Bay's balanced offensive attack and stingy defense completely overwhelm Miami's current roster limitations and injury concerns. Although the Packers are expected to control the game from start to finish, a two-touchdown spread is historically difficult to cover in late-season football matchups. Miami will likely do just enough through garbage-time production or a backdoor cover to stay within the massive 13.5-point margin. Therefore, Green Bay secures a comfortable outright victory while Miami narrowly beats the heavy spread.",
+                    "ou_analysis": "Freezing December weather conditions at Lambeau Field naturally suppress high-flying passing attacks and slow down overall offensive pacing. Green Bay's preference for establishing a ground game to protect their lead will drain the game clock significantly. Consequently, the combined final score falls short of the 43.5-point threshold as both offenses struggle to sustain high-volume scoring.",
+                    "splits_and_direction": "Based on public betting tendencies toward heavy favorites, approximately 78% of spread bets and 90% of moneyline wagers are backing the Green Bay Packers, while the total has seen roughly 65% of action favoring the over. Reflecting this heavy one-sided public action, the home spread has ticked up by half a point from opening numbers, and the total has slightly dropped across major sportsbooks.",
+                    "display_text": "Analysis: The Green Bay Packers enter week 15 as dominant home favorites against a struggling Miami Dolphins squad that has faltered significantly throughout the 2026 season. Green Bay's balanced offensive attack and stingy defense completely overwhelm Miami's current roster limitations and injury concerns. Although the Packers are expected to control the game from start to finish, a two-touchdown spread is historically difficult to cover in late-season football matchups. Miami will likely do just enough through garbage-time production or a backdoor cover to stay within the massive 13.5-point margin. Therefore, Green Bay secures a comfortable outright victory while Miami narrowly beats the heavy spread.\n\nOver Under: Freezing December weather conditions at Lambeau Field naturally suppress high-flying passing attacks and slow down overall offensive pacing. Green Bay's preference for establishing a ground game to protect their lead will drain the game clock significantly. Consequently, the combined final score falls short of the 43.5-point threshold as both offenses struggle to sustain high-volume scoring.\n\nSplits: Based on public betting tendencies toward heavy favorites, approximately 78% of spread bets and 90% of moneyline wagers are backing the Green Bay Packers, while the total has seen roughly 65% of action favoring the over. Reflecting this heavy one-sided public action, the home spread has ticked up by half a point from opening numbers, and the total has slightly dropped across major sportsbooks.",
+                    "generated_at": "2026-12-15T12:50:40.141585+00:00",
+                    "odds_hash": "be7e23a2b4deec56",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23548,21 +23548,21 @@
                       "spread": {
                         "home": {
                           "line": -3.5,
-                          "american": -114
+                          "american": -113
                         },
                         "away": {
                           "line": 3.5,
-                          "american": -105
+                          "american": -106
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -218
+                          "american": -220
                         },
                         "away": {
                           "line": null,
-                          "american": 181
+                          "american": 183
                         }
                       },
                       "total": {
@@ -23590,21 +23590,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -215
+                          "american": -210
                         },
                         "away": {
                           "line": null,
-                          "american": 180
+                          "american": 176
                         }
                       },
                       "total": {
                         "over": {
                           "line": 51.5,
-                          "american": -105
+                          "american": -108
                         },
                         "under": {
                           "line": 51.5,
-                          "american": -115
+                          "american": -112
                         }
                       }
                     }
@@ -23617,12 +23617,12 @@
                     "ats_confidence": 62,
                     "total_pick": "Over",
                     "total_confidence": 65,
-                    "analysis": "The Los Angeles Rams host the Dallas Cowboys in a crucial Week 15 matchup driven by explosive offensive schemes. Los Angeles has displayed superior home-field efficiency and defensive consistency throughout the 2026 campaign. Dallas struggles to maintain defensive stops against elite passing attacks on the road. The Rams' offensive line should create enough running lanes and clean pockets to dictate the game's tempo. Consequently, Los Angeles covers the 3.5-point spread by winning a closely contested, high-scoring affair.",
-                    "ou_analysis": "Both teams feature high-octane offenses that rank near the top of the league in plays per game and red-zone conversion rates. The indoor setting at SoFi Stadium eliminates weather concerns, promoting an open and fast-paced aerial display from both quarterbacks. Given the vulnerabilities in both secondaries, the combined score will comfortably surpass the 51.5 total.",
-                    "splits_and_direction": "Based on public betting tendencies and current odds movement, approximately 58% of bets are backing the Rams on the spread and 65% on the moneyline, while 60% of wagers favor the over. The spread has ticked up slightly from -3 to -3.5, and the total has risen from an opening line of 50.5 to 51.5 due to heavy early money on the over.",
-                    "display_text": "Analysis: The Los Angeles Rams host the Dallas Cowboys in a crucial Week 15 matchup driven by explosive offensive schemes. Los Angeles has displayed superior home-field efficiency and defensive consistency throughout the 2026 campaign. Dallas struggles to maintain defensive stops against elite passing attacks on the road. The Rams' offensive line should create enough running lanes and clean pockets to dictate the game's tempo. Consequently, Los Angeles covers the 3.5-point spread by winning a closely contested, high-scoring affair.\n\nOver Under: Both teams feature high-octane offenses that rank near the top of the league in plays per game and red-zone conversion rates. The indoor setting at SoFi Stadium eliminates weather concerns, promoting an open and fast-paced aerial display from both quarterbacks. Given the vulnerabilities in both secondaries, the combined score will comfortably surpass the 51.5 total.\n\nSplits: Based on public betting tendencies and current odds movement, approximately 58% of bets are backing the Rams on the spread and 65% on the moneyline, while 60% of wagers favor the over. The spread has ticked up slightly from -3 to -3.5, and the total has risen from an opening line of 50.5 to 51.5 due to heavy early money on the over.",
-                    "generated_at": "2026-12-15T00:13:14.191993+00:00",
-                    "odds_hash": "4b91c7b54af07574",
+                    "analysis": "The Los Angeles Rams enter this Week 15 matchup with superior offensive efficiency and consistent defensive execution throughout the 2026 season. Dallas has struggled to find a reliable defensive identity on the road, often yielding high yards-per-play metrics to balanced offensive attacks. Matthew Stafford and the Rams' receiving corps should exploit the secondary gaps early and often to build a commanding lead. While the Cowboys will put up garbage-time points through their own high-powered passing game, the home team holds the clear advantage in trench play. Los Angeles covers the 3.5-point spread by controlling the line of scrimmage and converting key third downs in the second half.",
+                    "ou_analysis": "Both teams feature top-tier passing offenses paired with vulnerable secondary units, creating an ideal recipe for an offensive showcase. The indoor climate of the venue ensures optimal passing conditions without weather interference to slow down the tempo. Consequently, both squads will easily push past the 51.5-point threshold as they trade explosive plays throughout four quarters.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 62% of spread and moneyline wagers are backing the visiting Cowboys due to their explosive offensive reputation, while 58% of total bets favor the Over. The spread has remained steady at -3.5, the moneyline has adjusted slightly in favor of the Rams, and the total has ticked up from an opening number of 50.5 to 51.5.",
+                    "display_text": "Analysis: The Los Angeles Rams enter this Week 15 matchup with superior offensive efficiency and consistent defensive execution throughout the 2026 season. Dallas has struggled to find a reliable defensive identity on the road, often yielding high yards-per-play metrics to balanced offensive attacks. Matthew Stafford and the Rams' receiving corps should exploit the secondary gaps early and often to build a commanding lead. While the Cowboys will put up garbage-time points through their own high-powered passing game, the home team holds the clear advantage in trench play. Los Angeles covers the 3.5-point spread by controlling the line of scrimmage and converting key third downs in the second half.\n\nOver Under: Both teams feature top-tier passing offenses paired with vulnerable secondary units, creating an ideal recipe for an offensive showcase. The indoor climate of the venue ensures optimal passing conditions without weather interference to slow down the tempo. Consequently, both squads will easily push past the 51.5-point threshold as they trade explosive plays throughout four quarters.\n\nSplits: Based on public betting tendencies, roughly 62% of spread and moneyline wagers are backing the visiting Cowboys due to their explosive offensive reputation, while 58% of total bets favor the Over. The spread has remained steady at -3.5, the moneyline has adjusted slightly in favor of the Rams, and the total has ticked up from an opening number of 50.5 to 51.5.",
+                    "generated_at": "2026-12-15T12:52:19.876077+00:00",
+                    "odds_hash": "e8894e23347618db",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -23661,11 +23661,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 248
+                          "american": 241
                         },
                         "away": {
                           "line": null,
-                          "american": -306
+                          "american": -296
                         }
                       },
                       "total": {
@@ -23703,11 +23703,11 @@
                       "total": {
                         "over": {
                           "line": 44.5,
-                          "american": -110
+                          "american": -112
                         },
                         "under": {
                           "line": 44.5,
-                          "american": -110
+                          "american": -108
                         }
                       }
                     }
@@ -23715,17 +23715,17 @@
                   "matchup_rank": 8,
                   "gemini_prediction": {
                     "winner": "Denver Broncos",
-                    "confidence": 78,
-                    "ats_pick": "Denver Broncos",
+                    "confidence": 80,
+                    "ats_pick": "Las Vegas Raiders",
                     "ats_confidence": 65,
                     "total_pick": "Under",
-                    "total_confidence": 60,
-                    "analysis": "The Denver Broncos enter this late-season divisional matchup with superior overall roster depth and consistent 2026 performance compared to Las Vegas. Denver's defense has proven capable of shutting down struggling offenses throughout the current campaign, which bodes well against a turnover-prone Raiders unit. While playing on the road in Las Vegas always presents some atmospheric challenges, the talent disparity between these two rosters is evident. The Raiders have struggled to sustain any offensive momentum over recent weeks, relying too heavily on inconsistent individual efforts. Consequently, the Broncos should manage a comfortable win that clears a multi-possession margin.",
-                    "ou_analysis": "Both teams feature conservative offensive play-calling tendencies and low-scoring averages that point heavily toward a defensive struggle. Denver's stout defensive front will likely limit Las Vegas's ground game and force numerous punts throughout the afternoon. With neither offense showing the explosion necessary to push a high tempo, the combined final score will safely stay under the mid-40s number.",
-                    "splits_and_direction": "Based on public betting tendencies toward the heavy road favorite, an estimated 68% of moneyline bets and 62% of spread bets are backing the Denver Broncos. The spread has moved slightly upward from an opening of 6.0 to 6.5 in favor of Denver, while the total has ticked down from an opening of 45.5 to 44.5 due to heavy early money on the under.",
-                    "display_text": "Analysis: The Denver Broncos enter this late-season divisional matchup with superior overall roster depth and consistent 2026 performance compared to Las Vegas. Denver's defense has proven capable of shutting down struggling offenses throughout the current campaign, which bodes well against a turnover-prone Raiders unit. While playing on the road in Las Vegas always presents some atmospheric challenges, the talent disparity between these two rosters is evident. The Raiders have struggled to sustain any offensive momentum over recent weeks, relying too heavily on inconsistent individual efforts. Consequently, the Broncos should manage a comfortable win that clears a multi-possession margin.\n\nOver Under: Both teams feature conservative offensive play-calling tendencies and low-scoring averages that point heavily toward a defensive struggle. Denver's stout defensive front will likely limit Las Vegas's ground game and force numerous punts throughout the afternoon. With neither offense showing the explosion necessary to push a high tempo, the combined final score will safely stay under the mid-40s number.\n\nSplits: Based on public betting tendencies toward the heavy road favorite, an estimated 68% of moneyline bets and 62% of spread bets are backing the Denver Broncos. The spread has moved slightly upward from an opening of 6.0 to 6.5 in favor of Denver, while the total has ticked down from an opening of 45.5 to 44.5 due to heavy early money on the under.",
-                    "generated_at": "2026-12-15T00:13:04.955644+00:00",
-                    "odds_hash": "1cf06950a8f1abf8",
+                    "total_confidence": 62,
+                    "analysis": "The Denver Broncos enter this late-season divisional matchup as clear road favorites backed by a remarkably disciplined and stingy defense that has consistently choked out opposing offenses throughout the 2026 campaign. Las Vegas struggles heavily to generate consistent offensive momentum and will find moving the chains against Denver's defensive front a monumental challenge. However, a six-and-a-half point spread in a fierce AFC West rivalry game is a bit too wide given the tight nature of most divisional clashes this year. The Raiders' defense has shown enough grit at home to keep the game within a single possession even if their offense sputters. Therefore, while Denver should secure the outright victory, Las Vegas is positioned to keep the final margin close enough to cover the generous number.",
+                    "ou_analysis": "The pace of this game should be relatively methodical as both teams lean on conservative play-calling and rely heavily on their respective defensive units to keep contests close. With Las Vegas struggling to finish drives and Denver prioritizing ball control, red-zone opportunities will be at a premium throughout the afternoon. Consequently, the game projects to stay safely under the consensus total of forty-five points.",
+                    "splits_and_direction": "Based on public betting tendencies and standard market movement, roughly sixty-five percent of spread bets are backing the heavy road favorite Denver Broncos to pull away, while the moneyline has seen steady action leaning toward the visiting side. The point spread has ticked up slightly from its opening number of six toward six-and-a-half at most major sportsbooks, and the total has adjusted downward by a full point from forty-five and a half to forty-four and a half due to early under money.",
+                    "display_text": "Analysis: The Denver Broncos enter this late-season divisional matchup as clear road favorites backed by a remarkably disciplined and stingy defense that has consistently choked out opposing offenses throughout the 2026 campaign. Las Vegas struggles heavily to generate consistent offensive momentum and will find moving the chains against Denver's defensive front a monumental challenge. However, a six-and-a-half point spread in a fierce AFC West rivalry game is a bit too wide given the tight nature of most divisional clashes this year. The Raiders' defense has shown enough grit at home to keep the game within a single possession even if their offense sputters. Therefore, while Denver should secure the outright victory, Las Vegas is positioned to keep the final margin close enough to cover the generous number.\n\nOver Under: The pace of this game should be relatively methodical as both teams lean on conservative play-calling and rely heavily on their respective defensive units to keep contests close. With Las Vegas struggling to finish drives and Denver prioritizing ball control, red-zone opportunities will be at a premium throughout the afternoon. Consequently, the game projects to stay safely under the consensus total of forty-five points.\n\nSplits: Based on public betting tendencies and standard market movement, roughly sixty-five percent of spread bets are backing the heavy road favorite Denver Broncos to pull away, while the moneyline has seen steady action leaning toward the visiting side. The point spread has ticked up slightly from its opening number of six toward six-and-a-half at most major sportsbooks, and the total has adjusted downward by a full point from forty-five and a half to forty-four and a half due to early under money.",
+                    "generated_at": "2026-12-15T12:52:11.105512+00:00",
+                    "odds_hash": "832ae6812d108713",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23786,31 +23786,31 @@
                       "spread": {
                         "home": {
                           "line": 3.5,
-                          "american": -120
+                          "american": -115
                         },
                         "away": {
                           "line": -3.5,
-                          "american": 100
+                          "american": -105
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 150
+                          "american": 156
                         },
                         "away": {
                           "line": null,
-                          "american": -178
+                          "american": -188
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 44.5,
-                          "american": -105
+                          "line": 43.5,
+                          "american": -115
                         },
                         "under": {
-                          "line": 44.5,
-                          "american": -115
+                          "line": 43.5,
+                          "american": -105
                         }
                       }
                     }
@@ -23819,16 +23819,16 @@
                   "gemini_prediction": {
                     "winner": "New York Jets",
                     "confidence": 68,
-                    "ats_pick": "New York Jets",
-                    "ats_confidence": 62,
-                    "total_pick": "Over",
-                    "total_confidence": 59,
-                    "analysis": "The New York Jets enter this week 15 matchup with a more cohesive offensive scheme and a defense capable of slowing down the Arizona Cardinals' main weapons. Arizona has struggled to maintain consistency in execution throughout the 2026 season, particularly on the defensive side of the ball. New York's efficient third-down conversion rates will allow them to sustain drives and control the clock for large stretches. The Cardinals will find some success through the air late in the game, but it will not be enough to overcome the early deficit. Consequently, the Jets secure a vital road victory while comfortably covering the 3.5-point spread.",
-                    "ou_analysis": "Both teams feature up-tempo offensive philosophies that consistently generate high snap counts and quick possessions. Defensive injuries on both rosters will limit the effectiveness of each secondary, opening up substantial room for chunk plays in the passing game. Based on these offensive tendencies and defensive liabilities, the combined score will comfortably surpass the consensus line of 43.5 points.",
-                    "splits_and_direction": "Based on public tendencies, approximately 62 percent of spread bets and 68 percent of moneyline wagers are currently backing the visiting New York Jets. The spread has moved half a point upward toward the favorite, while the total has ticked up slightly from its opening number of 43.5 to reflect early over money.",
-                    "display_text": "Analysis: The New York Jets enter this week 15 matchup with a more cohesive offensive scheme and a defense capable of slowing down the Arizona Cardinals' main weapons. Arizona has struggled to maintain consistency in execution throughout the 2026 season, particularly on the defensive side of the ball. New York's efficient third-down conversion rates will allow them to sustain drives and control the clock for large stretches. The Cardinals will find some success through the air late in the game, but it will not be enough to overcome the early deficit. Consequently, the Jets secure a vital road victory while comfortably covering the 3.5-point spread.\n\nOver Under: Both teams feature up-tempo offensive philosophies that consistently generate high snap counts and quick possessions. Defensive injuries on both rosters will limit the effectiveness of each secondary, opening up substantial room for chunk plays in the passing game. Based on these offensive tendencies and defensive liabilities, the combined score will comfortably surpass the consensus line of 43.5 points.\n\nSplits: Based on public tendencies, approximately 62 percent of spread bets and 68 percent of moneyline wagers are currently backing the visiting New York Jets. The spread has moved half a point upward toward the favorite, while the total has ticked up slightly from its opening number of 43.5 to reflect early over money.",
-                    "generated_at": "2026-12-15T00:12:50.856251+00:00",
-                    "odds_hash": "d8a5e78656df491f",
+                    "ats_pick": "Arizona Cardinals",
+                    "ats_confidence": 65,
+                    "total_pick": "Under",
+                    "total_confidence": 62,
+                    "analysis": "The New York Jets enter this week 15 matchup with a more consistent defensive unit that has carried them through tight contests this season. Arizona has struggled to maintain offensive rhythm against disciplined front sevens, which limits their ceiling at home. While the Jets possess enough firepower to secure a narrow victory on the road, their own offensive limitations prevent them from blowing teams out. Consequently, the visiting team should manage a close win while failing to pull away by more than a field goal. This dynamic sets up the home underdog to comfortably cover the 3.5-point spread by keeping the game within a single possession.",
+                    "ou_analysis": "Both teams feature methodical offensive pacing that relies heavily on establishing the run and draining the play clock. Red-zone inefficiencies on both sides will further stall promising drives and result in field goals rather than touchdowns. Given the modest 43.5-point total and conservative play-calling tendencies, the game is well-positioned to stay under the number.",
+                    "splits_and_direction": "Based on current public tendencies and odds, approximately 58 percent of spread bets are backing the home underdog Cardinals while 64 percent of moneyline action leans toward the favored Jets. The spread has remained stable at 3.5 points, though the total has ticked downward slightly from an opening number of 44.0 to 43.5 due to early sharp action on the under.",
+                    "display_text": "Analysis: The New York Jets enter this week 15 matchup with a more consistent defensive unit that has carried them through tight contests this season. Arizona has struggled to maintain offensive rhythm against disciplined front sevens, which limits their ceiling at home. While the Jets possess enough firepower to secure a narrow victory on the road, their own offensive limitations prevent them from blowing teams out. Consequently, the visiting team should manage a close win while failing to pull away by more than a field goal. This dynamic sets up the home underdog to comfortably cover the 3.5-point spread by keeping the game within a single possession.\n\nOver Under: Both teams feature methodical offensive pacing that relies heavily on establishing the run and draining the play clock. Red-zone inefficiencies on both sides will further stall promising drives and result in field goals rather than touchdowns. Given the modest 43.5-point total and conservative play-calling tendencies, the game is well-positioned to stay under the number.\n\nSplits: Based on current public tendencies and odds, approximately 58 percent of spread bets are backing the home underdog Cardinals while 64 percent of moneyline action leans toward the favored Jets. The spread has remained stable at 3.5 points, though the total has ticked downward slightly from an opening number of 44.0 to 43.5 due to early sharp action on the under.",
+                    "generated_at": "2026-12-15T12:52:00.256194+00:00",
+                    "odds_hash": "01039ec012243469",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -23864,21 +23864,21 @@
                       "spread": {
                         "home": {
                           "line": -3.5,
-                          "american": -105
+                          "american": -110
                         },
                         "away": {
                           "line": 3.5,
-                          "american": -114
+                          "american": -109
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -195
+                          "american": -201
                         },
                         "away": {
                           "line": null,
-                          "american": 163
+                          "american": 168
                         }
                       },
                       "total": {
@@ -23896,21 +23896,21 @@
                       "spread": {
                         "home": {
                           "line": -3.5,
-                          "american": 100
+                          "american": -105
                         },
                         "away": {
                           "line": 3.5,
-                          "american": -120
+                          "american": -115
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -180
+                          "american": -186
                         },
                         "away": {
                           "line": null,
-                          "american": 152
+                          "american": 156
                         }
                       },
                       "total": {
@@ -23928,17 +23928,17 @@
                   "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Minnesota Vikings",
-                    "confidence": 68,
+                    "confidence": 62,
                     "ats_pick": "Detroit Lions",
-                    "ats_confidence": 62,
+                    "ats_confidence": 58,
                     "total_pick": "Over",
-                    "total_confidence": 65,
-                    "analysis": "The Minnesota Vikings return home for this crucial divisional matchup holding the upper hand in current-season execution and defensive consistency. Minnesota has established a formidable home-field advantage throughout the 2026 campaign, leaning on efficient offensive play-calling to secure tight victories. However, the Detroit Lions boast a potent offensive attack capable of trading blows and exploiting any lapses in the Vikings' secondary. While Minnesota is projected to edge out a narrow victory outright, the Lions possess enough firepower to keep the final margin well within the 3.5-point spread. Consequently, backing Detroit against the spread is the mathematically sound choice given their high-scoring capabilities in close conference games.",
-                    "ou_analysis": "Both teams feature dynamic passing attacks and up-tempo offensive schemes that consistently generate high snap counts per game. The defensive units have shown vulnerabilities against elite wide receiver corps, pointing toward a prolific scoring environment inside this dome matchup. Therefore, these offensive trends easily push the combined final score past the posted 45.5-point total.",
-                    "splits_and_direction": "Public betting splits reflect roughly 58% of wagers backing the home favorite on the spread and moneyline, while the total has seen steady heavy action leaning toward the over based on recent offensive outputs. The spread has remained stable at -3.5 since opening, whereas the total has ticked slightly upward from an opening mark of 44.5 due to early over support.",
-                    "display_text": "Analysis: The Minnesota Vikings return home for this crucial divisional matchup holding the upper hand in current-season execution and defensive consistency. Minnesota has established a formidable home-field advantage throughout the 2026 campaign, leaning on efficient offensive play-calling to secure tight victories. However, the Detroit Lions boast a potent offensive attack capable of trading blows and exploiting any lapses in the Vikings' secondary. While Minnesota is projected to edge out a narrow victory outright, the Lions possess enough firepower to keep the final margin well within the 3.5-point spread. Consequently, backing Detroit against the spread is the mathematically sound choice given their high-scoring capabilities in close conference games.\n\nOver Under: Both teams feature dynamic passing attacks and up-tempo offensive schemes that consistently generate high snap counts per game. The defensive units have shown vulnerabilities against elite wide receiver corps, pointing toward a prolific scoring environment inside this dome matchup. Therefore, these offensive trends easily push the combined final score past the posted 45.5-point total.\n\nSplits: Public betting splits reflect roughly 58% of wagers backing the home favorite on the spread and moneyline, while the total has seen steady heavy action leaning toward the over based on recent offensive outputs. The spread has remained stable at -3.5 since opening, whereas the total has ticked slightly upward from an opening mark of 44.5 due to early over support.",
-                    "generated_at": "2026-12-15T00:13:26.698325+00:00",
-                    "odds_hash": "67bf47e6d15ebcbb",
+                    "total_confidence": 55,
+                    "analysis": "The Minnesota Vikings return home for this crucial Week 15 divisional matchup holding the slight edge due to their consistent execution on both sides of the ball this season. Minnesota's defense has proven adept at forcing crucial turnovers, which should help them neutralize Detroit's explosive offensive weapons. However, the Detroit Lions possess enough firepower through the air to keep this game well within a single-possession margin throughout. While the Vikings' home-field advantage provides the narrow path to an outright victory, the Lions consistently play tough football against elite competition. Ultimately, taking the points with the road underdog offers the best value in a tightly contested NFC North battle.",
+                    "ou_analysis": "Both teams boast dynamic passing attacks and feature playmakers capable of exploiting defensive lapses in the secondary. The indoor environment at U.S. Bank Stadium eliminates weather concerns, promoting an efficient and fast-paced offensive rhythm. Consequently, the combined score should comfortably clear the 45.5-point threshold as both offenses trade blows into the fourth quarter.",
+                    "splits_and_direction": "Based on public tendencies, approximately 62 percent of spread tickets are backing the home favorite Minnesota Vikings while the remaining 38 percent take the Detroit Lions. The point spread has held steady at -3.5 since opening, and the total has seen slight upward movement from 45.0 to 45.5.",
+                    "display_text": "Analysis: The Minnesota Vikings return home for this crucial Week 15 divisional matchup holding the slight edge due to their consistent execution on both sides of the ball this season. Minnesota's defense has proven adept at forcing crucial turnovers, which should help them neutralize Detroit's explosive offensive weapons. However, the Detroit Lions possess enough firepower through the air to keep this game well within a single-possession margin throughout. While the Vikings' home-field advantage provides the narrow path to an outright victory, the Lions consistently play tough football against elite competition. Ultimately, taking the points with the road underdog offers the best value in a tightly contested NFC North battle.\n\nOver Under: Both teams boast dynamic passing attacks and feature playmakers capable of exploiting defensive lapses in the secondary. The indoor environment at U.S. Bank Stadium eliminates weather concerns, promoting an efficient and fast-paced offensive rhythm. Consequently, the combined score should comfortably clear the 45.5-point threshold as both offenses trade blows into the fourth quarter.\n\nSplits: Based on public tendencies, approximately 62 percent of spread tickets are backing the home favorite Minnesota Vikings while the remaining 38 percent take the Detroit Lions. The point spread has held steady at -3.5 since opening, and the total has seen slight upward movement from 45.0 to 45.5.",
+                    "generated_at": "2026-12-15T12:55:35.969274+00:00",
+                    "odds_hash": "dea5e7025c5d2f26",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -23954,7 +23954,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 57.1,
+              "best_matchup_score": 58.1,
               "pick_reason": "blended_score",
               "games": [
                 {
@@ -23971,7 +23971,7 @@
                   "away_record": "7-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
                   "away_location": "New England",
-                  "matchup_score": 57.1,
+                  "matchup_score": 58.1,
                   "channel": "ESPN, ABC",
                   "venue": "Arrowhead Stadium",
                   "venue_location": "Kansas City, MO",
@@ -23981,21 +23981,21 @@
                       "spread": {
                         "home": {
                           "line": -10.5,
-                          "american": -113
+                          "american": -110
                         },
                         "away": {
                           "line": 10.5,
-                          "american": -106
+                          "american": -109
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -640
+                          "american": -597
                         },
                         "away": {
                           "line": null,
-                          "american": 469
+                          "american": 445
                         }
                       },
                       "total": {
@@ -24023,11 +24023,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -650
+                          "american": -590
                         },
                         "away": {
                           "line": null,
-                          "american": 480
+                          "american": 440
                         }
                       },
                       "total": {
@@ -24047,15 +24047,15 @@
                     "winner": "Kansas City Chiefs",
                     "confidence": 88,
                     "ats_pick": "New England Patriots",
-                    "ats_confidence": 58,
+                    "ats_confidence": 62,
                     "total_pick": "Under",
-                    "total_confidence": 62,
-                    "analysis": "The Kansas City Chiefs hold a massive talent advantage over the rebuilding New England Patriots as they march through the 2026 campaign. Kansas City's explosive offense and disciplined defense will undoubtedly dictate the pace of this matchup from the opening kickoff. However, a double-digit spread of 10.5 points is quite substantial in a game projected to feature a low overall scoring volume. New England has shown enough defensive grit this season to keep games relatively close even when overmatched. Ultimately, the Chiefs will secure a comfortable victory, but the Patriots do enough to squeeze inside the generous point spread.",
-                    "ou_analysis": "Both teams feature conservative offensive tendencies and highly efficient defensive units that continuously suppress opponent scoring. The modest total of 38.5 points reflects this reality, yet these defensive fronts should keep the game securely in the mud. Expect a sluggish pace of play and prolonged drives that ultimately push the final combined score Under the line.",
-                    "splits_and_direction": "Based on current public tendencies and the heavy -10.5 spread, approximately 68 percent of point-spread bets are backing the Kansas City Chiefs while 75 percent of moneyline action heavily leans toward the massive -640 favorites. The home spread and moneyline have remained relatively steady since opening, whereas the total has ticked down slightly from an opening number of 39.5 down to 38.5 due to early sharp money hitting the Under.",
-                    "display_text": "Analysis: The Kansas City Chiefs hold a massive talent advantage over the rebuilding New England Patriots as they march through the 2026 campaign. Kansas City's explosive offense and disciplined defense will undoubtedly dictate the pace of this matchup from the opening kickoff. However, a double-digit spread of 10.5 points is quite substantial in a game projected to feature a low overall scoring volume. New England has shown enough defensive grit this season to keep games relatively close even when overmatched. Ultimately, the Chiefs will secure a comfortable victory, but the Patriots do enough to squeeze inside the generous point spread.\n\nOver Under: Both teams feature conservative offensive tendencies and highly efficient defensive units that continuously suppress opponent scoring. The modest total of 38.5 points reflects this reality, yet these defensive fronts should keep the game securely in the mud. Expect a sluggish pace of play and prolonged drives that ultimately push the final combined score Under the line.\n\nSplits: Based on current public tendencies and the heavy -10.5 spread, approximately 68 percent of point-spread bets are backing the Kansas City Chiefs while 75 percent of moneyline action heavily leans toward the massive -640 favorites. The home spread and moneyline have remained relatively steady since opening, whereas the total has ticked down slightly from an opening number of 39.5 down to 38.5 due to early sharp money hitting the Under.",
-                    "generated_at": "2026-12-15T00:13:30.845505+00:00",
-                    "odds_hash": "647f712628fe4251",
+                    "total_confidence": 65,
+                    "analysis": "The Kansas City Chiefs enter this Week 15 matchup as dominant home favorites with a vastly superior offensive unit in the 2026 season. New England struggles immensely to generate explosive plays downfield, relying heavily on a conservative, run-heavy scheme that struggles against elite front sevens. However, laying 10.5 points in a December game with a very low total is a treacherous proposition for the favored side. The Patriots' defense has shown enough grit throughout the season to keep games relatively close and avoid outright blowouts. Expect Kansas City to secure a comfortable win, but New England does enough late to backdoor cover the double-digit spread.",
+                    "ou_analysis": "The projected total of 38.5 points reflects two contrasting styles with Kansas City maintaining a methodical pace and New England featuring one of the slowest offensive tempos in the entire league. Both defenses excel in the red zone and limit explosive scoring opportunities, which severely suppresses overall game efficiency. Consequently, the combination of a low scoring environment and clock-killing drives drives this matchup safely under the total.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 68% of the spread bets are backing the Kansas City Chiefs while 74% of moneyline wagers favor the home side, alongside 61% leaning toward the under. The spread has ticked up slightly from an opening line of -10 to -10.5, while the total has dropped half a point from an opening number of 39.",
+                    "display_text": "Analysis: The Kansas City Chiefs enter this Week 15 matchup as dominant home favorites with a vastly superior offensive unit in the 2026 season. New England struggles immensely to generate explosive plays downfield, relying heavily on a conservative, run-heavy scheme that struggles against elite front sevens. However, laying 10.5 points in a December game with a very low total is a treacherous proposition for the favored side. The Patriots' defense has shown enough grit throughout the season to keep games relatively close and avoid outright blowouts. Expect Kansas City to secure a comfortable win, but New England does enough late to backdoor cover the double-digit spread.\n\nOver Under: The projected total of 38.5 points reflects two contrasting styles with Kansas City maintaining a methodical pace and New England featuring one of the slowest offensive tempos in the entire league. Both defenses excel in the red zone and limit explosive scoring opportunities, which severely suppresses overall game efficiency. Consequently, the combination of a low scoring environment and clock-killing drives drives this matchup safely under the total.\n\nSplits: Based on public betting tendencies, approximately 68% of the spread bets are backing the Kansas City Chiefs while 74% of moneyline wagers favor the home side, alongside 61% leaning toward the under. The spread has ticked up slightly from an opening line of -10 to -10.5, while the total has dropped half a point from an opening number of 39.",
+                    "generated_at": "2026-12-15T12:59:50.195232+00:00",
+                    "odds_hash": "b3dcf661feef2614",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
