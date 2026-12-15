@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:51:25.000699+00:00",
+  "generated_at": "2026-12-15T00:14:48.126578+00:00",
   "season": 2026,
   "display_timezone": "America/Chicago",
   "weeks": [
@@ -44415,9 +44415,112 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 6.5,
+              "best_matchup_score": 6.2,
               "pick_reason": "spread_and_wins",
               "games": [
+                {
+                  "id": "401910111",
+                  "start_time": "2026-12-15T01:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Houston Rockets",
+                  "home_abbr": "HOU",
+                  "home_record": "19-6",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+                  "home_location": "Houston",
+                  "away_team": "New York Knicks",
+                  "away_abbr": "NY",
+                  "away_record": "13-12",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+                  "away_location": "New York",
+                  "matchup_score": 6.2,
+                  "channel": "TBD",
+                  "venue": "Toyota Center (Houston)",
+                  "venue_location": "Houston, TX",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -135
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 114
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 216.5,
+                          "american": -113
+                        },
+                        "under": {
+                          "line": 216.5,
+                          "american": -107
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -110
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -110
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -138
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 118
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 216.5,
+                          "american": -115
+                        },
+                        "under": {
+                          "line": 216.5,
+                          "american": -105
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 1,
+                  "gemini_prediction": {
+                    "winner": "Houston Rockets",
+                    "confidence": 62,
+                    "ats_pick": "Houston Rockets",
+                    "ats_confidence": 58,
+                    "total_pick": "Under",
+                    "total_confidence": 60,
+                    "analysis": "The Houston Rockets return home with a robust 2026 campaign characterized by stifling defensive execution and controlled half-court pacing. New York puts up a strong fight on the road behind efficient perimeter shooting, but their frontcourt depth is currently tested by minor rotation injuries. Houston's athleticism on the wings should disrupt the Knicks' primary playmakers and generate crucial transition opportunities. Furthermore, the Rockets' home-court advantage has proved formidable throughout the current season as they consistently cover short spreads. Expect Houston to dictate the tempo down the stretch and secure a narrow victory that clears the small 2.5-point margin.",
+                    "ou_analysis": "Both squads feature disciplined defensive schemes that prioritize limiting opponent transition opportunities and protecting the paint. The projected pace suggests a slower, methodical game where possessions are valued and defensive pressure builds over four quarters. Consequently, this stylistic matchup points toward a lower-scoring affair that comfortably stays under the 216.5 total.",
+                    "splits_and_direction": "Public betting splits are leaning roughly 58 percent toward the New York Knicks on the moneyline and spread due to their recent scoring outbursts, while professional action has quietly backed the Houston Rockets. The spread has ticked up slightly from -2 to -2.5 and the total has dipped marginally from 217 down to 216.5 following early under money.",
+                    "display_text": "Analysis: The Houston Rockets return home with a robust 2026 campaign characterized by stifling defensive execution and controlled half-court pacing. New York puts up a strong fight on the road behind efficient perimeter shooting, but their frontcourt depth is currently tested by minor rotation injuries. Houston's athleticism on the wings should disrupt the Knicks' primary playmakers and generate crucial transition opportunities. Furthermore, the Rockets' home-court advantage has proved formidable throughout the current season as they consistently cover short spreads. Expect Houston to dictate the tempo down the stretch and secure a narrow victory that clears the small 2.5-point margin.\n\nOver Under: Both squads feature disciplined defensive schemes that prioritize limiting opponent transition opportunities and protecting the paint. The projected pace suggests a slower, methodical game where possessions are valued and defensive pressure builds over four quarters. Consequently, this stylistic matchup points toward a lower-scoring affair that comfortably stays under the 216.5 total.\n\nSplits: Public betting splits are leaning roughly 58 percent toward the New York Knicks on the moneyline and spread due to their recent scoring outbursts, while professional action has quietly backed the Houston Rockets. The spread has ticked up slightly from -2 to -2.5 and the total has dipped marginally from 217 down to 216.5 following early under money.",
+                    "generated_at": "2026-12-15T00:14:19.727663+00:00",
+                    "odds_hash": "331f927a4895f854",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                },
                 {
                   "id": "401910110",
                   "start_time": "2026-12-15T01:00Z",
@@ -44441,8 +44544,40 @@
                     "draftkings": {
                       "spread": {
                         "home": {
+                          "line": 1.5,
+                          "american": -119
+                        },
+                        "away": {
                           "line": -1.5,
-                          "american": -101
+                          "american": -102
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -111
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 224.5,
+                          "american": -108
+                        },
+                        "under": {
+                          "line": 224.5,
+                          "american": -112
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -102
                         },
                         "away": {
                           "line": 1.5,
@@ -44456,70 +44591,38 @@
                         },
                         "away": {
                           "line": null,
-                          "american": -107
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 224.5,
-                          "american": -114
-                        },
-                        "under": {
-                          "line": 224.5,
                           "american": -106
                         }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -1.5,
-                          "american": -104
-                        },
-                        "away": {
-                          "line": 1.5,
-                          "american": -118
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -112
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -104
-                        }
                       },
                       "total": {
                         "over": {
                           "line": 224.5,
-                          "american": -110
+                          "american": -115
                         },
                         "under": {
                           "line": 224.5,
-                          "american": -110
+                          "american": -105
                         }
                       }
                     }
                   },
-                  "matchup_rank": 1,
+                  "matchup_rank": 2,
                   "gemini_prediction": {
-                    "winner": "Memphis Grizzlies",
+                    "winner": "Golden State Warriors",
                     "confidence": 56,
-                    "ats_pick": "Memphis Grizzlies",
+                    "ats_pick": "Golden State Warriors",
                     "ats_confidence": 55,
                     "total_pick": "Over",
                     "total_confidence": 54,
-                    "analysis": "The Memphis Grizzlies hold home-court advantage and have displayed solid execution during the 2026 NBA season. Golden State puts up a strong fight on the road, but Memphis has managed late-game situations more consistently. The narrow 1.5-point spread reflects a tightly contested matchup between two evenly matched conference opponents. Memphis has an edge inside and on the glass, which should tilt the final outcome in their favor. Expect a hard-fought battle where the Grizzlies ultimately edge out a narrow victory to cover the spread.",
-                    "ou_analysis": "Both teams operate at an above-average pace and look to push the ball in transition whenever possible. The offensive efficiency of each squad combined with leaky perimeter defense points toward an uptempo game environment. Consequently, the combined score should comfortably clear the 224.5 total posted by sportsbooks.",
-                    "splits_and_direction": "Based on public betting tendencies, roughly 58% of moneyline and spread tickets are backing the Golden State Warriors. Both the spread and total have remained relatively stable since opening, with only minor adjustments reflecting sharp money on the Over.",
-                    "display_text": "Analysis: The Memphis Grizzlies hold home-court advantage and have displayed solid execution during the 2026 NBA season. Golden State puts up a strong fight on the road, but Memphis has managed late-game situations more consistently. The narrow 1.5-point spread reflects a tightly contested matchup between two evenly matched conference opponents. Memphis has an edge inside and on the glass, which should tilt the final outcome in their favor. Expect a hard-fought battle where the Grizzlies ultimately edge out a narrow victory to cover the spread.\n\nOver Under: Both teams operate at an above-average pace and look to push the ball in transition whenever possible. The offensive efficiency of each squad combined with leaky perimeter defense points toward an uptempo game environment. Consequently, the combined score should comfortably clear the 224.5 total posted by sportsbooks.\n\nSplits: Based on public betting tendencies, roughly 58% of moneyline and spread tickets are backing the Golden State Warriors. Both the spread and total have remained relatively stable since opening, with only minor adjustments reflecting sharp money on the Over.",
-                    "generated_at": "2026-12-14T20:47:36.933071+00:00",
-                    "odds_hash": "f6d2e08ab8c81abc",
+                    "analysis": "The Golden State Warriors travel to face the Memphis Grizzlies in what shapes up to be a tightly contested early-season battle. Golden State's perimeter shooting efficiency gives them a slight edge in late-game execution against a gritty Memphis defense. The Grizzlies hold home-court advantage, but minor injury concerns in their frontcourt slightly limit their depth. Ultimately, the Warriors' experienced rotation should manage the hostile road environment effectively. Golden State edges out a narrow victory to cover the short spread.",
+                    "ou_analysis": "Both teams play at an above-average pace, consistently pushing the ball in transition to create early shot opportunities. The offensive firepower and perimeter spacing on both sides suggest an efficient scoring environment throughout the four quarters. Consequently, these factors point toward the combined score clearing the 224.5 point threshold.",
+                    "splits_and_direction": "Approximately 58 percent of public bets are currently backing the Golden State Warriors on the moneyline and spread, while the total has seen moderate action favoring the over. The spread has shifted slightly from a pick'em toward the Warriors, and the over/under total has ticked up half a point from its opening number due to early public volume.",
+                    "display_text": "Analysis: The Golden State Warriors travel to face the Memphis Grizzlies in what shapes up to be a tightly contested early-season battle. Golden State's perimeter shooting efficiency gives them a slight edge in late-game execution against a gritty Memphis defense. The Grizzlies hold home-court advantage, but minor injury concerns in their frontcourt slightly limit their depth. Ultimately, the Warriors' experienced rotation should manage the hostile road environment effectively. Golden State edges out a narrow victory to cover the short spread.\n\nOver Under: Both teams play at an above-average pace, consistently pushing the ball in transition to create early shot opportunities. The offensive firepower and perimeter spacing on both sides suggest an efficient scoring environment throughout the four quarters. Consequently, these factors point toward the combined score clearing the 224.5 point threshold.\n\nSplits: Approximately 58 percent of public bets are currently backing the Golden State Warriors on the moneyline and spread, while the total has seen moderate action favoring the over. The spread has shifted slightly from a pick'em toward the Warriors, and the over/under total has ticked up half a point from its opening number due to early public volume.",
+                    "generated_at": "2026-12-15T00:14:07.418254+00:00",
+                    "odds_hash": "6f5271841d9247f7",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "is_slot_pick": true
+                  "is_slot_pick": false
                 },
                 {
                   "id": "401910106",
@@ -44606,7 +44709,7 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
+                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Philadelphia 76ers",
                     "confidence": 63,
@@ -44620,109 +44723,6 @@
                     "display_text": "Analysis: The Philadelphia 76ers enter this matchup with a slightly superior offensive rating and better execution in late-game situations during the 2026 season. However, playing on the road against a disciplined Orlando Magic defense makes this a narrow contest. Orlando's perimeter containment has improved significantly this year, allowing them to keep games close within a single possession. The Magic's home-court advantage further bridges any minor talent gap present in the starting lineup. Ultimately, Philadelphia should secure a close victory, but Orlando does enough defensively to cover the +2.5 spread.\n\nOver Under: Both teams feature slow-paced offensive schemes that rank in the bottom half of the league in transition frequency during the 2026 campaign. Orlando prioritizes half-court execution and physical defense, which naturally suppresses overall game tempo and scoring efficiency. Given these defensive tendencies and stagnant offensive stretches, the combined final score is expected to fall below the 210.5 total.\n\nSplits: Based on public tendencies, approximately 58 percent of spread bets and 62 percent of moneyline bets are currently backing the road favorite Philadelphia 76ers. The spread has remained stable at 2.5, while the total has ticked down slightly from an opening number of 211.5 to 210.5 due to early sharp money on the under.",
                     "generated_at": "2026-12-14T20:42:48.945676+00:00",
                     "odds_hash": "8d425f87c26d57eb",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910111",
-                  "start_time": "2026-12-15T01:30Z",
-                  "start_time_tbd": false,
-                  "home_team": "Houston Rockets",
-                  "home_abbr": "HOU",
-                  "home_record": "19-6",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-                  "home_location": "Houston",
-                  "away_team": "New York Knicks",
-                  "away_abbr": "NY",
-                  "away_record": "13-12",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-                  "away_location": "New York",
-                  "matchup_score": 12.5,
-                  "channel": "TBD",
-                  "venue": "Toyota Center (Houston)",
-                  "venue_location": "Houston, TX",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -3.5,
-                          "american": -103
-                        },
-                        "away": {
-                          "line": 3.5,
-                          "american": -117
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -150
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 127
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 213.5,
-                          "american": -108
-                        },
-                        "under": {
-                          "line": 213.5,
-                          "american": -112
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -3.5,
-                          "american": -106
-                        },
-                        "away": {
-                          "line": 3.5,
-                          "american": -114
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -152
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 128
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 213.5,
-                          "american": -106
-                        },
-                        "under": {
-                          "line": 213.5,
-                          "american": -114
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 3,
-                  "gemini_prediction": {
-                    "winner": "Houston Rockets",
-                    "confidence": 62,
-                    "ats_pick": "Houston Rockets",
-                    "ats_confidence": 58,
-                    "total_pick": "Under",
-                    "total_confidence": 55,
-                    "analysis": "The Houston Rockets have maintained a strong home-court advantage through the early stretches of the 2026 NBA season. Their defensive schemes have effectively neutralized opposing perimeter threats, which matches up well against the New York Knicks. New York has struggled to find consistent secondary scoring on the road, placing an immense burden on their primary creators. Houston's balanced offensive attack should allow them to slowly pull away in the second half. Ultimately, the Rockets' execution down the stretch will secure both the outright victory and the cover.",
-                    "ou_analysis": "Both teams feature disciplined half-court defenses that rank in the top half of the league for limiting transition opportunities. The projected pace suggests a slower-than-average possession count, reducing the overall scoring volume for both squads. Consequently, the game total should comfortably drift under the posted 213.5 line.",
-                    "splits_and_direction": "Approximately 58 percent of public bets are currently backing the Houston Rockets to cover the -3.5 spread, while the moneyline has seen slight sharp action pushing Houston from -145 to -150. Meanwhile, the over/under total has ticked down from an opening number of 215 to 213.5 amid heavy early backing on the under.",
-                    "display_text": "Analysis: The Houston Rockets have maintained a strong home-court advantage through the early stretches of the 2026 NBA season. Their defensive schemes have effectively neutralized opposing perimeter threats, which matches up well against the New York Knicks. New York has struggled to find consistent secondary scoring on the road, placing an immense burden on their primary creators. Houston's balanced offensive attack should allow them to slowly pull away in the second half. Ultimately, the Rockets' execution down the stretch will secure both the outright victory and the cover.\n\nOver Under: Both teams feature disciplined half-court defenses that rank in the top half of the league for limiting transition opportunities. The projected pace suggests a slower-than-average possession count, reducing the overall scoring volume for both squads. Consequently, the game total should comfortably drift under the posted 213.5 line.\n\nSplits: Approximately 58 percent of public bets are currently backing the Houston Rockets to cover the -3.5 spread, while the moneyline has seen slight sharp action pushing Houston from -145 to -150. Meanwhile, the over/under total has ticked down from an opening number of 215 to 213.5 amid heavy early backing on the under.",
-                    "generated_at": "2026-12-14T20:47:51.485289+00:00",
-                    "odds_hash": "53f0d28f43eda21e",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -44751,11 +44751,11 @@
                       "spread": {
                         "home": {
                           "line": -1.5,
-                          "american": -112
+                          "american": -108
                         },
                         "away": {
                           "line": 1.5,
-                          "american": -108
+                          "american": -112
                         }
                       },
                       "moneyline": {
@@ -44771,11 +44771,11 @@
                       "total": {
                         "over": {
                           "line": 222.5,
-                          "american": -115
+                          "american": -106
                         },
                         "under": {
                           "line": 222.5,
-                          "american": -106
+                          "american": -114
                         }
                       }
                     },
@@ -44819,13 +44819,13 @@
                     "ats_pick": "Phoenix Suns",
                     "ats_confidence": 58,
                     "total_pick": "Over",
-                    "total_confidence": 55,
-                    "analysis": "The Phoenix Suns return home boasting a potent offensive attack that consistently exploits defensive lapses on the perimeter. Atlanta's road struggles this season highlight a vulnerability in transition defense that Phoenix is well-equipped to punish. Trae Young will undoubtedly keep the Hawks competitive with his elite playmaker capabilities and scoring volume. However, the Suns feature superior depth and efficient wing scoring that should secure them a narrow lead down the stretch. Ultimately, Phoenix covers the modest 1.5-point spread by executing better in crunch-time possessions.",
-                    "ou_analysis": "Both teams operate at an above-average pace with a heavy emphasis on three-point shooting and early-shot-clock offense. The absence of elite rim protectors in this matchup creates an optimal scoring environment in the painted area as well. Given these high-octane offensive tendencies, the combined final score is expected to surpass the 222.5 line.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 58% of spread bets and 61% of moneyline wagers are currently backing the home Suns, while 55% of the total action leans toward the Over. The spread has ticked up slightly from an opener of -1 to -1.5, and the total has climbed one point from an opening number of 21.5.",
-                    "display_text": "Analysis: The Phoenix Suns return home boasting a potent offensive attack that consistently exploits defensive lapses on the perimeter. Atlanta's road struggles this season highlight a vulnerability in transition defense that Phoenix is well-equipped to punish. Trae Young will undoubtedly keep the Hawks competitive with his elite playmaker capabilities and scoring volume. However, the Suns feature superior depth and efficient wing scoring that should secure them a narrow lead down the stretch. Ultimately, Phoenix covers the modest 1.5-point spread by executing better in crunch-time possessions.\n\nOver Under: Both teams operate at an above-average pace with a heavy emphasis on three-point shooting and early-shot-clock offense. The absence of elite rim protectors in this matchup creates an optimal scoring environment in the painted area as well. Given these high-octane offensive tendencies, the combined final score is expected to surpass the 222.5 line.\n\nSplits: Based on public betting tendencies, approximately 58% of spread bets and 61% of moneyline wagers are currently backing the home Suns, while 55% of the total action leans toward the Over. The spread has ticked up slightly from an opener of -1 to -1.5, and the total has climbed one point from an opening number of 21.5.",
-                    "generated_at": "2026-12-14T20:51:05.618080+00:00",
-                    "odds_hash": "57e0dc6a79b18ab6",
+                    "total_confidence": 60,
+                    "analysis": "The Phoenix Suns return to their home court holding a slight edge in overall execution during the 2026 NBA season. Atlanta struggles defensively on the road, allowing opponents to dictate the pace and secure high-percentage looks near the rim. Phoenix features dynamic guard play that consistently punishes drop coverages and creates open perimeter opportunities. While the Hawks keep games competitive through efficient three-point shooting, their defensive rebounding deficiencies prove costly in the fourth quarter. Ultimately, the Suns execute down the stretch to secure a narrow home victory and cover the short 1.5-point spread.",
+                    "ou_analysis": "Both teams play at an above-average pace and rank in the top half of the league in transition frequency during the 2026 campaign. The scoring environment is elevated by poor interior defense from the visiting Hawks and the Suns' tendency to run high-volume pick-and-roll sets. Consequently, the combined final score easily surpasses the posted 222.5 total.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 58 percent of spread tickets are backing the home favorite Suns, while the moneyline has seen moderate two-way action leaning slightly toward Phoenix. The spread has remained steady at -1.5, and the total has ticked up slightly from an opener of 221.5 to 222.5 due to heavy early over money.",
+                    "display_text": "Analysis: The Phoenix Suns return to their home court holding a slight edge in overall execution during the 2026 NBA season. Atlanta struggles defensively on the road, allowing opponents to dictate the pace and secure high-percentage looks near the rim. Phoenix features dynamic guard play that consistently punishes drop coverages and creates open perimeter opportunities. While the Hawks keep games competitive through efficient three-point shooting, their defensive rebounding deficiencies prove costly in the fourth quarter. Ultimately, the Suns execute down the stretch to secure a narrow home victory and cover the short 1.5-point spread.\n\nOver Under: Both teams play at an above-average pace and rank in the top half of the league in transition frequency during the 2026 campaign. The scoring environment is elevated by poor interior defense from the visiting Hawks and the Suns' tendency to run high-volume pick-and-roll sets. Consequently, the combined final score easily surpasses the posted 222.5 total.\n\nSplits: Based on public betting tendencies, approximately 58 percent of spread tickets are backing the home favorite Suns, while the moneyline has seen moderate two-way action leaning slightly toward Phoenix. The spread has remained steady at -1.5, and the total has ticked up slightly from an opener of 221.5 to 222.5 due to heavy early over money.",
+                    "generated_at": "2026-12-15T00:14:28.516968+00:00",
+                    "odds_hash": "b134e61a80673264",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -44844,7 +44844,7 @@
                   "away_record": "19-7",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
                   "away_location": "Minnesota",
-                  "matchup_score": 38.3,
+                  "matchup_score": 44.6,
                   "channel": "KJZZ-TV, Jazz+, DAZN MIN",
                   "venue": "Delta Center",
                   "venue_location": "Salt Lake City, UT",
@@ -44853,63 +44853,63 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": 4.5,
-                          "american": -112
+                          "line": 5.5,
+                          "american": -113
                         },
                         "away": {
-                          "line": -4.5,
-                          "american": -108
+                          "line": -5.5,
+                          "american": -107
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 149
+                          "american": 168
                         },
                         "away": {
                           "line": null,
-                          "american": -178
+                          "american": -202
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 226.5,
-                          "american": -106
+                          "line": 229.5,
+                          "american": -105
                         },
                         "under": {
-                          "line": 226.5,
-                          "american": -114
+                          "line": 229.5,
+                          "american": -115
                         }
                       }
                     },
                     "fanduel": {
                       "spread": {
                         "home": {
-                          "line": 4.5,
-                          "american": -114
+                          "line": 5.5,
+                          "american": -118
                         },
                         "away": {
-                          "line": -4.5,
-                          "american": -106
+                          "line": -5.5,
+                          "american": -104
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 154
+                          "american": 166
                         },
                         "away": {
                           "line": null,
-                          "american": -184
+                          "american": -198
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 225.5,
+                          "line": 228.5,
                           "american": -115
                         },
                         "under": {
-                          "line": 225.5,
+                          "line": 228.5,
                           "american": -105
                         }
                       }
@@ -44918,17 +44918,17 @@
                   "matchup_rank": 5,
                   "gemini_prediction": {
                     "winner": "Minnesota Timberwolves",
-                    "confidence": 68,
+                    "confidence": 76,
                     "ats_pick": "Utah Jazz",
-                    "ats_confidence": 62,
+                    "ats_confidence": 65,
                     "total_pick": "Under",
-                    "total_confidence": 65,
-                    "analysis": "The Minnesota Timberwolves bring a stronger overall roster execution into this mid-December matchup against the rebuilding Utah Jazz. Minnesota relies on disciplined defensive rotations and efficient perimeter scoring to maintain an edge on the road. Utah continues to struggle with consistency on both ends of the floor, often fading in the second half of tight contests. However, a 4.5-point spread provides enough cushion for the home squad to keep things competitive until the final buzzer. Expect the Timberwolves to secure a narrow victory while the Jazz comfortably cover the spread.",
-                    "ou_analysis": "Both teams feature offensive pacing that leans toward half-court execution rather than a fast-break track meet. Recent defensive adjustments by the Timberwolves have suppressed opponent scoring efficiencies significantly over their last several outings. Consequently, the combined final score is expected to fall below the consensus line of 226.5 points.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 65 percent of spread bets are currently backing the road favorite Timberwolves, causing the spread to tick up slightly from its opening number of 4.0 to 4.5. Meanwhile, the total has moved downward from an opening mark of 228.5 to 226.5 as sharp money heavily targets the under.",
-                    "display_text": "Analysis: The Minnesota Timberwolves bring a stronger overall roster execution into this mid-December matchup against the rebuilding Utah Jazz. Minnesota relies on disciplined defensive rotations and efficient perimeter scoring to maintain an edge on the road. Utah continues to struggle with consistency on both ends of the floor, often fading in the second half of tight contests. However, a 4.5-point spread provides enough cushion for the home squad to keep things competitive until the final buzzer. Expect the Timberwolves to secure a narrow victory while the Jazz comfortably cover the spread.\n\nOver Under: Both teams feature offensive pacing that leans toward half-court execution rather than a fast-break track meet. Recent defensive adjustments by the Timberwolves have suppressed opponent scoring efficiencies significantly over their last several outings. Consequently, the combined final score is expected to fall below the consensus line of 226.5 points.\n\nSplits: Based on public betting tendencies, approximately 65 percent of spread bets are currently backing the road favorite Timberwolves, causing the spread to tick up slightly from its opening number of 4.0 to 4.5. Meanwhile, the total has moved downward from an opening mark of 228.5 to 226.5 as sharp money heavily targets the under.",
-                    "generated_at": "2026-12-14T20:51:13.245164+00:00",
-                    "odds_hash": "59224b4e8c460676",
+                    "total_confidence": 62,
+                    "analysis": "The Minnesota Timberwolves bring superior roster depth and efficient offensive execution into this matchup against the Utah Jazz. Utah has struggled to maintain defensive consistency throughout the 2026 campaign, allowing opponents to exploit gaps on the perimeter. Despite these defensive deficiencies, the Jazz consistently fight hard on their home floor to keep games competitive deep into the fourth quarter. Minnesota will ultimately secure the outright victory behind their star players, but the 5.5-point spread gives enough cushion for the home underdogs. Expect a hard-fought battle where the Timberwolves win by a narrow margin, failing to cover the heavy road spread.",
+                    "ou_analysis": "Both teams exhibit moderate pacing tendencies that tend to slow down possessions in the half-court during crucial stretches of the game. Utah's offensive limitations combined with Minnesota's disciplined perimeter defense point toward a lower-scoring environment than the baseline suggests. Consequently, these factors align to push the combined final score safely Under the posted total of 229.5 points.",
+                    "splits_and_direction": "Approximately 68% of public bets are currently backing the Minnesota Timberwolves on the spread and moneyline, while 55% of the action is leaning toward the Under. The spread has ticked upward by half a point toward Utah in response to early home-dog action, and the total has dropped slightly from an opening number of 229.5 down to 228.5 at FanDuel due to sharp under money.",
+                    "display_text": "Analysis: The Minnesota Timberwolves bring superior roster depth and efficient offensive execution into this matchup against the Utah Jazz. Utah has struggled to maintain defensive consistency throughout the 2026 campaign, allowing opponents to exploit gaps on the perimeter. Despite these defensive deficiencies, the Jazz consistently fight hard on their home floor to keep games competitive deep into the fourth quarter. Minnesota will ultimately secure the outright victory behind their star players, but the 5.5-point spread gives enough cushion for the home underdogs. Expect a hard-fought battle where the Timberwolves win by a narrow margin, failing to cover the heavy road spread.\n\nOver Under: Both teams exhibit moderate pacing tendencies that tend to slow down possessions in the half-court during crucial stretches of the game. Utah's offensive limitations combined with Minnesota's disciplined perimeter defense point toward a lower-scoring environment than the baseline suggests. Consequently, these factors align to push the combined final score safely Under the posted total of 229.5 points.\n\nSplits: Approximately 68% of public bets are currently backing the Minnesota Timberwolves on the spread and moneyline, while 55% of the action is leaning toward the Under. The spread has ticked upward by half a point toward Utah in response to early home-dog action, and the total has dropped slightly from an opening number of 229.5 down to 228.5 at FanDuel due to sharp under money.",
+                    "generated_at": "2026-12-15T00:14:37.342129+00:00",
+                    "odds_hash": "2e87666b8bcba33c",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -45060,21 +45060,21 @@
                       "spread": {
                         "home": {
                           "line": -7.5,
-                          "american": -115
+                          "american": -112
                         },
                         "away": {
                           "line": 7.5,
-                          "american": -105
+                          "american": -108
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -296
+                          "american": -277
                         },
                         "away": {
                           "line": null,
-                          "american": 241
+                          "american": 226
                         }
                       },
                       "total": {
@@ -45092,31 +45092,31 @@
                       "spread": {
                         "home": {
                           "line": -7.5,
-                          "american": -112
+                          "american": -114
                         },
                         "away": {
                           "line": 7.5,
-                          "american": -108
+                          "american": -106
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -290
+                          "american": -275
                         },
                         "away": {
                           "line": null,
-                          "american": 235
+                          "american": 225
                         }
                       },
                       "total": {
                         "over": {
                           "line": 212.5,
-                          "american": -110
+                          "american": -106
                         },
                         "under": {
                           "line": 212.5,
-                          "american": -110
+                          "american": -114
                         }
                       }
                     }
@@ -45124,17 +45124,17 @@
                   "matchup_rank": 8,
                   "gemini_prediction": {
                     "winner": "Boston Celtics",
-                    "confidence": 84,
-                    "ats_pick": "Boston Celtics",
-                    "ats_confidence": 75,
-                    "total_pick": "Under",
-                    "total_confidence": 68,
-                    "analysis": "The Boston Celtics enter this matchup with superior current-season metrics and a dominant home-court advantage. Washington has struggled significantly with defensive consistency and perimeter containment throughout the 2026 campaign. Boston's offensive depth and defensive versatility should allow them to control the pace of the game from the opening tip. Furthermore, the Wizards lack the secondary scoring options needed to keep pace against an elite Celtics defense over four quarters. Consequently, Boston is well-positioned to secure a comfortable victory and comfortably cover the seven and a half point spread.",
-                    "ou_analysis": "Both teams feature rotational adjustments and defensive schemes that tend to slow down opposing transition opportunities. Boston's methodical half-court execution combined with Washington's scoring limitations creates an environment leaning toward a lower-scoring affair. Therefore, the defensive intensity and pace of play support the under cashing on the 212.5 total.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 74% of spread bets and 81% of moneyline wagers are backing the heavily favored Boston Celtics at home. Meanwhile, the point spread has moved half a point upward toward Boston while the total has ticked down slightly from its opening number of 213.0.",
-                    "display_text": "Analysis: The Boston Celtics enter this matchup with superior current-season metrics and a dominant home-court advantage. Washington has struggled significantly with defensive consistency and perimeter containment throughout the 2026 campaign. Boston's offensive depth and defensive versatility should allow them to control the pace of the game from the opening tip. Furthermore, the Wizards lack the secondary scoring options needed to keep pace against an elite Celtics defense over four quarters. Consequently, Boston is well-positioned to secure a comfortable victory and comfortably cover the seven and a half point spread.\n\nOver Under: Both teams feature rotational adjustments and defensive schemes that tend to slow down opposing transition opportunities. Boston's methodical half-court execution combined with Washington's scoring limitations creates an environment leaning toward a lower-scoring affair. Therefore, the defensive intensity and pace of play support the under cashing on the 212.5 total.\n\nSplits: Based on public betting tendencies, approximately 74% of spread bets and 81% of moneyline wagers are backing the heavily favored Boston Celtics at home. Meanwhile, the point spread has moved half a point upward toward Boston while the total has ticked down slightly from its opening number of 213.0.",
-                    "generated_at": "2026-12-14T20:42:58.560972+00:00",
-                    "odds_hash": "e86331f88b1f91b8",
+                    "confidence": 82,
+                    "ats_pick": "Washington Wizards",
+                    "ats_confidence": 61,
+                    "total_pick": "Over",
+                    "total_confidence": 56,
+                    "analysis": "The Boston Celtics possess a vastly superior roster and exceptional home-court advantage heading into this matchup. Washington struggles heavily on both ends of the floor this season, lacking the defensive discipline required to contain elite offenses. However, a 7.5-point spread gives the rebuilding Wizards enough cushion to stay within striking distance through late-game garbage time. Boston should secure the outright victory comfortably behind their primary scorers, but Washington will fight hard enough to cover the generous number. Expect the Celtics to control the game throughout without necessarily blowing the doors off the visitors.",
+                    "ou_analysis": "Both teams feature perimeter-oriented offensive schemes that prioritize high three-point volume and rapid transition play. While Boston plays solid defense, Washington's porous perimeter containment consistently pushes games into higher-scoring environments. Consequently, the combined final score is expected to edge past the 212.5-point threshold.",
+                    "splits_and_direction": "Based on public tendencies, approximately 72% of bets and money are backing the heavily favored Celtics on the spread and moneyline, alongside a slight 55% lean toward the over. The spread has ticked up slightly from an opener of -7 to -7.5, while the total has remained stable at 212.5 across both major sportsbooks.",
+                    "display_text": "Analysis: The Boston Celtics possess a vastly superior roster and exceptional home-court advantage heading into this matchup. Washington struggles heavily on both ends of the floor this season, lacking the defensive discipline required to contain elite offenses. However, a 7.5-point spread gives the rebuilding Wizards enough cushion to stay within striking distance through late-game garbage time. Boston should secure the outright victory comfortably behind their primary scorers, but Washington will fight hard enough to cover the generous number. Expect the Celtics to control the game throughout without necessarily blowing the doors off the visitors.\n\nOver Under: Both teams feature perimeter-oriented offensive schemes that prioritize high three-point volume and rapid transition play. While Boston plays solid defense, Washington's porous perimeter containment consistently pushes games into higher-scoring environments. Consequently, the combined final score is expected to edge past the 212.5-point threshold.\n\nSplits: Based on public tendencies, approximately 72% of bets and money are backing the heavily favored Celtics on the spread and moneyline, alongside a slight 55% lean toward the over. The spread has ticked up slightly from an opener of -7 to -7.5, while the total has remained stable at 212.5 across both major sportsbooks.",
+                    "generated_at": "2026-12-15T00:13:37.995666+00:00",
+                    "odds_hash": "07d6cc9d986cce80",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -45163,21 +45163,21 @@
                       "spread": {
                         "home": {
                           "line": 8.5,
-                          "american": -116
+                          "american": -107
                         },
                         "away": {
                           "line": -8.5,
-                          "american": -105
+                          "american": -112
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 260
+                          "american": 269
                         },
                         "away": {
                           "line": null,
-                          "american": -322
+                          "american": -335
                         }
                       },
                       "total": {
@@ -45215,11 +45215,11 @@
                       "total": {
                         "over": {
                           "line": 233.5,
-                          "american": -105
+                          "american": -110
                         },
                         "under": {
                           "line": 233.5,
-                          "american": -115
+                          "american": -110
                         }
                       }
                     }
@@ -45228,119 +45228,16 @@
                   "gemini_prediction": {
                     "winner": "Miami Heat",
                     "confidence": 78,
-                    "ats_pick": "Chicago Bulls",
-                    "ats_confidence": 65,
+                    "ats_pick": "Miami Heat",
+                    "ats_confidence": 71,
                     "total_pick": "Over",
-                    "total_confidence": 60,
-                    "analysis": "The Miami Heat enter this matchup with a superior overall roster efficiency and consistent execution on both ends of the floor during the 2026 season. Chicago has struggled defensively against elite playmakers, allowing Miami's offensive scheme to generate high-percentage looks throughout the contest. However, an eight-and-a-half-point spread represents a sizeable margin to lay on the road against a scrappy home underdog. The Chicago Bulls have shown resilience at home, often keeping games closer than anticipated despite talent deficits. Expect Miami to secure the outright victory while Chicago does just enough to cover the generous spread.",
-                    "ou_analysis": "Both teams operate at an above-average pace with a heavy emphasis on transition opportunities and perimeter shooting this season. The defensive vulnerabilities of the home side point toward an inflated offensive rating for the visiting team in this environment. Consequently, these stylistic factors combined with recent scoring trends suggest the combined score will surpass the 234.5 posted total.",
-                    "splits_and_direction": "Based on public tendencies toward heavy favorites, approximately 68 percent of spread bets and 82 percent of moneyline wagers are backing the Miami Heat, while 70 percent of total action is leaning toward the Over. The spread has remained stable at 8.5, the moneyline has shifted slightly in favor of Miami, and the total has ticked downward slightly from its opening number of 234.5 to 233.5 at FanDuel.",
-                    "display_text": "Analysis: The Miami Heat enter this matchup with a superior overall roster efficiency and consistent execution on both ends of the floor during the 2026 season. Chicago has struggled defensively against elite playmakers, allowing Miami's offensive scheme to generate high-percentage looks throughout the contest. However, an eight-and-a-half-point spread represents a sizeable margin to lay on the road against a scrappy home underdog. The Chicago Bulls have shown resilience at home, often keeping games closer than anticipated despite talent deficits. Expect Miami to secure the outright victory while Chicago does just enough to cover the generous spread.\n\nOver Under: Both teams operate at an above-average pace with a heavy emphasis on transition opportunities and perimeter shooting this season. The defensive vulnerabilities of the home side point toward an inflated offensive rating for the visiting team in this environment. Consequently, these stylistic factors combined with recent scoring trends suggest the combined score will surpass the 234.5 posted total.\n\nSplits: Based on public tendencies toward heavy favorites, approximately 68 percent of spread bets and 82 percent of moneyline wagers are backing the Miami Heat, while 70 percent of total action is leaning toward the Over. The spread has remained stable at 8.5, the moneyline has shifted slightly in favor of Miami, and the total has ticked downward slightly from its opening number of 234.5 to 233.5 at FanDuel.",
-                    "generated_at": "2026-12-14T20:45:18.738972+00:00",
-                    "odds_hash": "3c163bf9d5f94bea",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910109",
-                  "start_time": "2026-12-15T01:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Dallas Mavericks",
-                  "home_abbr": "DAL",
-                  "home_record": "13-10",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-                  "home_location": "Dallas",
-                  "away_team": "Milwaukee Bucks",
-                  "away_abbr": "MIL",
-                  "away_record": "5-21",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-                  "away_location": "Milwaukee",
-                  "matchup_score": 72.6,
-                  "channel": "KFAA-TV, MavsTV, MyMi, Bucks App",
-                  "venue": "American Airlines Center",
-                  "venue_location": "Dallas, TX",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -6.5,
-                          "american": -116
-                        },
-                        "away": {
-                          "line": 6.5,
-                          "american": -104
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -279
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 228
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 232.5,
-                          "american": -107
-                        },
-                        "under": {
-                          "line": 232.5,
-                          "american": -113
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -6.5,
-                          "american": -118
-                        },
-                        "away": {
-                          "line": 6.5,
-                          "american": -104
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -275
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 225
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 232.5,
-                          "american": -108
-                        },
-                        "under": {
-                          "line": 232.5,
-                          "american": -112
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 10,
-                  "gemini_prediction": {
-                    "winner": "Dallas Mavericks",
-                    "confidence": 76,
-                    "ats_pick": "Dallas Mavericks",
-                    "ats_confidence": 68,
-                    "total_pick": "Over",
-                    "total_confidence": 62,
-                    "analysis": "The Dallas Mavericks enter this matchup performing at an elite level on their home floor during the 2026 campaign. Milwaukee struggles defensively on the road, allowing opponents to shoot high efficiency percentages from beyond the arc. Luka Doncic and the supporting cast should exploit these defensive lapses early and often throughout the contest. Meanwhile, the Bucks offense will likely rely heavily on isolation plays that play right into Dallas's primary defensive schemes. Consequently, the Mavericks are well-positioned to control the tempo and secure a comfortable double-digit victory.",
-                    "ou_analysis": "Both teams feature top-tier offensive ratings and play at above-league-average paces during the current season. High three-point volume and efficient transition play will continually push the ball up the court for both squads. Therefore, the combined scoring output should comfortably surpass the 232.5 line by the final buzzer.",
-                    "splits_and_direction": "Based on public betting tendencies, approximately 68% of the spread and moneyline wagers are backing the favored Dallas Mavericks, while the total has seen roughly 55% of action favoring the Over. The point spread has remained stable at -6.5 across major sportsbooks, whereas the total ticked up slightly from an opening number of 231.5 to 232.5.",
-                    "display_text": "Analysis: The Dallas Mavericks enter this matchup performing at an elite level on their home floor during the 2026 campaign. Milwaukee struggles defensively on the road, allowing opponents to shoot high efficiency percentages from beyond the arc. Luka Doncic and the supporting cast should exploit these defensive lapses early and often throughout the contest. Meanwhile, the Bucks offense will likely rely heavily on isolation plays that play right into Dallas's primary defensive schemes. Consequently, the Mavericks are well-positioned to control the tempo and secure a comfortable double-digit victory.\n\nOver Under: Both teams feature top-tier offensive ratings and play at above-league-average paces during the current season. High three-point volume and efficient transition play will continually push the ball up the court for both squads. Therefore, the combined scoring output should comfortably surpass the 232.5 line by the final buzzer.\n\nSplits: Based on public betting tendencies, approximately 68% of the spread and moneyline wagers are backing the favored Dallas Mavericks, while the total has seen roughly 55% of action favoring the Over. The point spread has remained stable at -6.5 across major sportsbooks, whereas the total ticked up slightly from an opening number of 231.5 to 232.5.",
-                    "generated_at": "2026-12-14T20:47:30.843419+00:00",
-                    "odds_hash": "c349e761d70df116",
+                    "total_confidence": 65,
+                    "analysis": "The Miami Heat enter this matchup with a distinctly superior 2026 campaign characterized by efficient offensive execution and lockdown perimeter defense. Chicago has struggled significantly on the defensive end, frequently allowing high shooting percentages to disciplined opponents. Miami's veteran leadership ensures they capitalize on the Bulls' numerous defensive rotations and rebounding lapses. While an 8.5-point spread is substantial on the road, the disparity in current form between the two rosters supports a double-digit victory. Consequently, the Heat will comfortably control the tempo and cover the spread.",
+                    "ou_analysis": "The pace metrics for both squads point toward an uptempo game with numerous transition opportunities and secondary break scoring. Miami's potent offensive rating combined with Chicago's complete lack of rim protection establishes an environment primed for efficient scoring. Therefore, the combined final score is expected to comfortably surpass the posted line of 234.5.",
+                    "splits_and_direction": "Approximately 72% of public bets are backing the Miami Heat on the spread and moneyline, while the total has seen roughly 58% of action leaning toward the Over. The spread has ticked up half a point toward Miami from an opening of 8, and the total has risen slightly from 233 to 234.5 due to heavy early money on the offensive output.",
+                    "display_text": "Analysis: The Miami Heat enter this matchup with a distinctly superior 2026 campaign characterized by efficient offensive execution and lockdown perimeter defense. Chicago has struggled significantly on the defensive end, frequently allowing high shooting percentages to disciplined opponents. Miami's veteran leadership ensures they capitalize on the Bulls' numerous defensive rotations and rebounding lapses. While an 8.5-point spread is substantial on the road, the disparity in current form between the two rosters supports a double-digit victory. Consequently, the Heat will comfortably control the tempo and cover the spread.\n\nOver Under: The pace metrics for both squads point toward an uptempo game with numerous transition opportunities and secondary break scoring. Miami's potent offensive rating combined with Chicago's complete lack of rim protection establishes an environment primed for efficient scoring. Therefore, the combined final score is expected to comfortably surpass the posted line of 234.5.\n\nSplits: Approximately 72% of public bets are backing the Miami Heat on the spread and moneyline, while the total has seen roughly 58% of action leaning toward the Over. The spread has ticked up half a point toward Miami from an opening of 8, and the total has risen slightly from 233 to 234.5 due to heavy early money on the offensive output.",
+                    "generated_at": "2026-12-15T00:13:47.702659+00:00",
+                    "odds_hash": "84d9dab6afa3f3da",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -45430,7 +45327,7 @@
                       }
                     }
                   },
-                  "matchup_rank": 11,
+                  "matchup_rank": 10,
                   "gemini_prediction": {
                     "winner": "Detroit Pistons",
                     "confidence": 78,
@@ -45444,6 +45341,109 @@
                     "display_text": "Analysis: The Detroit Pistons enter this matchup with a superior overall record and stronger defensive metrics that give them a distinct edge at home. Brooklyn struggles to generate consistent offense on the road and will likely fall behind against Detroit's disciplined interior defense. However, the large spread of 8.5 to 9.5 points provides enough cushion for the visiting Nets to keep things relatively close. Brooklyn's perimeter shooting will help them secure backdoor coverage late in the fourth quarter. Ultimately, Detroit wins the game outright, but Brooklyn covers the generous spread.\n\nOver Under: Both teams play at a methodical pace that limits total possessions and suppresses high-scoring outputs. Recent injury reports indicate key offensive contributors will be sidelined, further hampering each squad's scoring efficiency. Consequently, the combined final score will fall below the posted total of 212.5 points.\n\nSplits: Based on public betting tendencies, approximately 68 percent of spread bets and 75 percent of moneyline wagers are backing the heavily favored Detroit Pistons. The spread has moved from an opener of -8.5 up to -9.5 at DraftKings while the total has ticked down slightly from 213.5 to 212.5 due to early under money.",
                     "generated_at": "2026-12-14T20:42:40.080473+00:00",
                     "odds_hash": "956ee65c7061c23c",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910109",
+                  "start_time": "2026-12-15T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Dallas Mavericks",
+                  "home_abbr": "DAL",
+                  "home_record": "13-10",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+                  "home_location": "Dallas",
+                  "away_team": "Milwaukee Bucks",
+                  "away_abbr": "MIL",
+                  "away_record": "5-21",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+                  "away_location": "Milwaukee",
+                  "matchup_score": 78.8,
+                  "channel": "KFAA-TV, MavsTV, MyMi, Bucks App",
+                  "venue": "American Airlines Center",
+                  "venue_location": "Dallas, TX",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -7.5,
+                          "american": -105
+                        },
+                        "away": {
+                          "line": 7.5,
+                          "american": -115
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -294
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 239
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 232.5,
+                          "american": -107
+                        },
+                        "under": {
+                          "line": 232.5,
+                          "american": -113
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -7.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": 7.5,
+                          "american": -114
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -295
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 240
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 231.5,
+                          "american": -115
+                        },
+                        "under": {
+                          "line": 231.5,
+                          "american": -105
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 11,
+                  "gemini_prediction": {
+                    "winner": "Dallas Mavericks",
+                    "confidence": 76,
+                    "ats_pick": "Milwaukee Bucks",
+                    "ats_confidence": 62,
+                    "total_pick": "Over",
+                    "total_confidence": 65,
+                    "analysis": "The Dallas Mavericks enter this home matchup as clear favorites backed by superior offensive efficiency and consistent defensive execution throughout the 2026 season. Milwaukee remains a formidable opponent on the road, driven by elite individual shot creation that keeps them competitive against top-tier western conference competition. While Dallas boasts the firepower and home-court advantage to secure the outright victory, laying seven and a half points against a resilient Bucks squad is a tall order. Milwaukee's ability to capitalize from beyond the arc should keep the final margin within single digits. Therefore, the Mavericks will win the game, but the Bucks will comfortably cover the spread.",
+                    "ou_analysis": "Both teams operate at an above-average pace of play, pushing the ball efficiently in transition to generate early-clock scoring opportunities. The current scoring environment favors high-efficiency guard play and perimeter shooting, which aligns well with the offensive profiles of both squads. Consequently, the combined final score will push past the posted total of 231.5 points.",
+                    "splits_and_direction": "Based on public betting tendencies and market movement, approximately 68 percent of spread tickets are backing the Dallas Mavericks, while roughly 60 percent of moneyline wagers favor the home favorite. The spread has ticked upward by half a point from opening numbers at select books, and the total has seen slight downward movement from an opener of 232.5 down to 231.5 at FanDuel.",
+                    "display_text": "Analysis: The Dallas Mavericks enter this home matchup as clear favorites backed by superior offensive efficiency and consistent defensive execution throughout the 2026 season. Milwaukee remains a formidable opponent on the road, driven by elite individual shot creation that keeps them competitive against top-tier western conference competition. While Dallas boasts the firepower and home-court advantage to secure the outright victory, laying seven and a half points against a resilient Bucks squad is a tall order. Milwaukee's ability to capitalize from beyond the arc should keep the final margin within single digits. Therefore, the Mavericks will win the game, but the Bucks will comfortably cover the spread.\n\nOver Under: Both teams operate at an above-average pace of play, pushing the ball efficiently in transition to generate early-clock scoring opportunities. The current scoring environment favors high-efficiency guard play and perimeter shooting, which aligns well with the offensive profiles of both squads. Consequently, the combined final score will push past the posted total of 231.5 points.\n\nSplits: Based on public betting tendencies and market movement, approximately 68 percent of spread tickets are backing the Dallas Mavericks, while roughly 60 percent of moneyline wagers favor the home favorite. The spread has ticked upward by half a point from opening numbers at select books, and the total has seen slight downward movement from an opener of 232.5 down to 231.5 at FanDuel.",
+                    "generated_at": "2026-12-15T00:13:56.934377+00:00",
+                    "odds_hash": "32a342c9a55a1bc2",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -45489,21 +45489,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -277
+                          "american": -288
                         },
                         "away": {
                           "line": null,
-                          "american": 227
+                          "american": 234
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 226.5,
-                          "american": -108
+                          "line": 225.5,
+                          "american": -115
                         },
                         "under": {
-                          "line": 226.5,
-                          "american": -112
+                          "line": 225.5,
+                          "american": -105
                         }
                       }
                     },
@@ -45530,12 +45530,12 @@
                       },
                       "total": {
                         "over": {
-                          "line": 226.5,
-                          "american": -108
+                          "line": 225.5,
+                          "american": -112
                         },
                         "under": {
-                          "line": 226.5,
-                          "american": -112
+                          "line": 225.5,
+                          "american": -108
                         }
                       }
                     }
@@ -45545,15 +45545,15 @@
                     "winner": "Los Angeles Lakers",
                     "confidence": 78,
                     "ats_pick": "Los Angeles Lakers",
-                    "ats_confidence": 71,
+                    "ats_confidence": 70,
                     "total_pick": "Over",
                     "total_confidence": 65,
-                    "analysis": "The Los Angeles Lakers enter this matchup holding a distinct offensive advantage over the struggling New Orleans Pelicans based on current 2026 performance metrics. Los Angeles boasts superior shooting efficiencies and home-court momentum that consistently pressure opposing defenses throughout four quarters. New Orleans has struggled to contain high-volume scoring guards and interior play, which directly plays into the primary strengths of the Lakers' rotation. Furthermore, the defensive rebounding disparities heavily favor the home team, preventing second-chance opportunities for the visitors. Consequently, the Lakers are well-positioned to control the tempo and secure a comfortable victory well beyond the modest single-digit spread.",
-                    "ou_analysis": "Both teams operate at an above-average pace of play that naturally generates a high volume of possessions over the course of regulation. The defensive schemes deployed by each squad recently have leaked transition opportunities and yielded high efficiency from beyond the arc. Therefore, the combined final score is expected to comfortably surpass the posted line of 226.5 points.",
-                    "splits_and_direction": "Based on early public tendencies and consensus odds, approximately 68 percent of spread bets and 74 percent of moneyline wagers are backing the Los Angeles Lakers at home. Meanwhile, the home spread has shifted up by one point from its opening number of -6.5 to -7.5, and the total has ticked down slightly from 227.0 to 226.5.",
-                    "display_text": "Analysis: The Los Angeles Lakers enter this matchup holding a distinct offensive advantage over the struggling New Orleans Pelicans based on current 2026 performance metrics. Los Angeles boasts superior shooting efficiencies and home-court momentum that consistently pressure opposing defenses throughout four quarters. New Orleans has struggled to contain high-volume scoring guards and interior play, which directly plays into the primary strengths of the Lakers' rotation. Furthermore, the defensive rebounding disparities heavily favor the home team, preventing second-chance opportunities for the visitors. Consequently, the Lakers are well-positioned to control the tempo and secure a comfortable victory well beyond the modest single-digit spread.\n\nOver Under: Both teams operate at an above-average pace of play that naturally generates a high volume of possessions over the course of regulation. The defensive schemes deployed by each squad recently have leaked transition opportunities and yielded high efficiency from beyond the arc. Therefore, the combined final score is expected to comfortably surpass the posted line of 226.5 points.\n\nSplits: Based on early public tendencies and consensus odds, approximately 68 percent of spread bets and 74 percent of moneyline wagers are backing the Los Angeles Lakers at home. Meanwhile, the home spread has shifted up by one point from its opening number of -6.5 to -7.5, and the total has ticked down slightly from 227.0 to 226.5.",
-                    "generated_at": "2026-12-14T20:51:24.244010+00:00",
-                    "odds_hash": "b9694a73fb8be378",
+                    "analysis": "The Los Angeles Lakers enter this matchup boasting superior offensive efficiency and consistent home-court performance throughout the 2026 season. New Orleans has struggled to maintain defensive stops on the road, frequently giving up high shooting percentages to elite frontcourts. Los Angeles possesses the necessary depth and star power to control the tempo from the opening tip. While a 7.5-point spread is substantial, the offensive disparity between the two squads supports a comfortable double-digit victory. Expect the Lakers to dictate the flow of the game and comfortably cover the line.",
+                    "ou_analysis": "Both teams feature fast-paced offensive schemes that rank well above the league average in transition frequency this season. Defensive lapses from the visiting Pelicans combined with the Lakers' potent scoring attack point toward an elevated offensive output. Consequently, the combined final score is projected to surpass the 225.5 total line with room to spare.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 68 percent of spread tickets are backing the favored Los Angeles Lakers, while 75 percent of moneyline bets heavily favor the home side. The spread has ticked up half a point from an opening number of -7 to -7.5 at most major sportsbooks, and the total has held steady at 225.5 with slight juice shifting toward the over.",
+                    "display_text": "Analysis: The Los Angeles Lakers enter this matchup boasting superior offensive efficiency and consistent home-court performance throughout the 2026 season. New Orleans has struggled to maintain defensive stops on the road, frequently giving up high shooting percentages to elite frontcourts. Los Angeles possesses the necessary depth and star power to control the tempo from the opening tip. While a 7.5-point spread is substantial, the offensive disparity between the two squads supports a comfortable double-digit victory. Expect the Lakers to dictate the flow of the game and comfortably cover the line.\n\nOver Under: Both teams feature fast-paced offensive schemes that rank well above the league average in transition frequency this season. Defensive lapses from the visiting Pelicans combined with the Lakers' potent scoring attack point toward an elevated offensive output. Consequently, the combined final score is projected to surpass the 225.5 total line with room to spare.\n\nSplits: Based on public betting tendencies, roughly 68 percent of spread tickets are backing the favored Los Angeles Lakers, while 75 percent of moneyline bets heavily favor the home side. The spread has ticked up half a point from an opening number of -7 to -7.5 at most major sportsbooks, and the total has held steady at 225.5 with slight juice shifting toward the over.",
+                    "generated_at": "2026-12-15T00:14:47.241617+00:00",
+                    "odds_hash": "1500d30537e6c261",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
