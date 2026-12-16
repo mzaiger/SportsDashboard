@@ -298,7 +298,7 @@
   body.row-view .card{
     display:grid;
     grid-template-columns:auto auto minmax(180px,1fr) 300px 205px;
-    grid-template-rows:auto auto;
+    grid-template-rows:auto auto auto;
     align-items:center;
     column-gap:0.15rem;
     padding:0.35rem 0.7rem;
@@ -315,11 +315,11 @@
   }
   body.row-view .card-top{display:contents;}
   body.row-view .card-top .score-badge{
-    grid-column:1; grid-row:1 / 3; justify-self:start; align-self:center;
+    grid-column:1; grid-row:1 / 4; justify-self:start; align-self:center;
     margin-right:0.45rem;
   }
   body.row-view .card-top .channel-pill{
-    grid-column:2; grid-row:1 / 3; justify-self:start; align-self:center;
+    grid-column:2; grid-row:1 / 4; justify-self:start; align-self:center;
     margin-right:0.4rem;
   }
   body.row-view .matchup{
@@ -330,9 +330,15 @@
     grid-column:3; grid-row:2;
     margin:0; flex-direction:row; gap:0.6rem;
   }
+  /* Rows: the links take a third grid row under the teams, in the free space the
+     tall odds table already leaves there. */
+  body.row-view .game-links{
+    grid-column:3; grid-row:3;
+    margin:0.3rem 0 0; gap:0.3rem;
+  }
   body.row-view table.odds,
   body.row-view .no-odds{
-    grid-column:4; grid-row:1 / 3;
+    grid-column:4; grid-row:1 / 4;
     width:100%;
   }
   body.row-view table.odds{table-layout:fixed; font-size:0.7rem;}
@@ -343,7 +349,7 @@
   body.row-view table.odds td:first-child{width:20px;}
   body.row-view .no-odds{font-size:0.68rem;}
   body.row-view .pick-toolbar{
-    grid-column:5; grid-row:1 / 3;
+    grid-column:5; grid-row:1 / 4;
     margin:0; width:100%; align-self:start;
     display:flex; flex-direction:column; height:100%;
   }
@@ -382,6 +388,7 @@
     body.row-view table.odds,
     body.row-view .no-odds,
     body.row-view .pick-toolbar{width:auto; grid-column:auto; grid-row:auto;}
+    body.row-view .game-links{grid-column:auto; grid-row:auto; margin:-0.45rem 0 0.9rem;}
   }
 
   .hero{
@@ -584,6 +591,15 @@
     justify-content:center; margin-bottom:0.9rem;
   }
 
+  /* Score links (ESPN + the sport's own site) under the date / venue line.
+     Colors, fonts and radius are in assets/theme.css. The negative top margin
+     tucks them up under the date line (the subline's bottom margin collapses
+     into it). */
+  .game-links{
+    display:flex; justify-content:center; flex-wrap:wrap; gap:0.4rem;
+    margin:-0.45rem 0 0.9rem;
+  }
+
   table.odds{
     width:100%; border-collapse:collapse; font-size:0.78rem;
   }
@@ -714,8 +730,8 @@
   body.row-view .gemini-pick-label{text-align:left;}
   body.row-view .gemini-toggle,
   body.row-view .gemini-panel{grid-column:1 / -1;}
-  body.row-view .gemini-toggle{grid-row:3;}
-  body.row-view .gemini-panel{grid-row:4;}
+  body.row-view .gemini-toggle{grid-row:4;}
+  body.row-view .gemini-panel{grid-row:5;}
 
   footer{
     max-width:1180px; margin:3rem auto 0; padding:0 1.5rem;
@@ -965,6 +981,7 @@ function renderGame(g) {
       <span class="venue"><span class="venue-name">${g.venue || ''}</span>${g.venue && g.venue_location ? '<span class="venue-city">' + g.venue_location + '</span>' : ''}</span>
       ${renderLiveStatusLine(gScore)}
     </div>
+    ${renderGameLinks(SPORT)}
     ${oddsBlock}
     ${renderPickToolbar(SPORT, g, gScore)}
     ${renderGeminiBlock(g)}

@@ -2011,3 +2011,45 @@ function renderLiveStatusLine(scoreEntry) {
   if (!scoreEntry || scoreEntry.status !== 'in_progress') return '';
   return `<div class="score-status-line"><span class="live-dot"></span>Live${scoreEntry.status_detail ? ' \u2013 ' + scoreEntry.status_detail : ''}</div>`;
 }
+
+// Score links shown under the date / venue line of every game: ESPN's
+// scoreboard for the sport and the sport's own site. Both are the generic
+// "current games" pages, so no week or date has to be worked into a URL.
+// Keys match the SPORT value each page uses (cfb = college football).
+// Each entry: [label, favicon domain, URL, tooltip].
+const GAME_LINKS = {
+  cfb: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/college-football/scoreboard', 'ESPN college football scoreboard'],
+    ['NCAA.com', 'ncaa.com', 'https://www.ncaa.com/scoreboard/football/fbs', 'NCAA.com FBS scoreboard']
+  ],
+  ncaamb: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/mens-college-basketball/scoreboard', "ESPN men's college basketball scoreboard"],
+    ['NCAA.com', 'ncaa.com', 'https://www.ncaa.com/scoreboard/basketball-men/d1', "NCAA.com Division I men's basketball scoreboard"]
+  ],
+  nfl: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/nfl/scoreboard', 'ESPN NFL scoreboard'],
+    ['NFL.com', 'nfl.com', 'https://www.nfl.com/scores', 'NFL.com scores']
+  ],
+  nba: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/nba/scoreboard', 'ESPN NBA scoreboard'],
+    ['NBA.com', 'nba.com', 'https://www.nba.com/games', 'NBA.com games']
+  ],
+  nhl: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/nhl/scoreboard', 'ESPN NHL scoreboard'],
+    ['NHL.com', 'nhl.com', 'https://www.nhl.com/scores', 'NHL.com scores']
+  ],
+  mlb: [
+    ['ESPN', 'espn.com', 'https://www.espn.com/mlb/scoreboard', 'ESPN MLB scoreboard'],
+    ['MLB.com', 'mlb.com', 'https://www.mlb.com/scores', 'MLB.com scores']
+  ]
+};
+
+function renderGameLinks(sport) {
+  const links = GAME_LINKS[sport];
+  if (!links) return '';
+  return '<div class="game-links">' + links.map(([name, domain, url, title]) =>
+    `<a class="game-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}" aria-label="${title} (opens in a new tab)">` +
+    `<img class="game-link-ico" src="https://www.google.com/s2/favicons?domain=${domain}&sz=64" alt="" width="14" height="14" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">` +
+    `<span class="game-link-name">${name}</span><span class="game-link-arrow" aria-hidden="true">\u2197</span></a>`
+  ).join('') + '</div>';
+}

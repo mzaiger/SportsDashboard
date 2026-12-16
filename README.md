@@ -25,6 +25,11 @@ Every page has:
 - A **Tiles/Rows toggle** — Tiles is the original card grid, Rows lays the
   same games out as a compact list. Defaults to Rows on desktop and Tiles
   on mobile, remembers whichever you pick after that (stored per device).
+- **Score links** on every game: the sport's ESPN scoreboard and the sport's own
+  site (NCAA.com, NFL.com, NBA.com, NHL.com, MLB.com), under the date and venue
+  in Tiles and under the teams in Rows. They are the generic current-games
+  pages, so no week or date has to be built into a URL. The list is
+  `GAME_LINKS` in `picks-store.js` (Trendslope keeps a copy of that file).
 - A floating **Key** button (bottom-right, via `site-key.js`) that opens a
   glossary of every abbreviation on the site (ML, ATS, DK, FD, AP, and the
   sport names) plus a note on the cookie expiry policy.
