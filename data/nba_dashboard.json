@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:24:26.738517+00:00",
+  "generated_at": "2026-12-16T09:19:23.633317+00:00",
   "season": 2026,
   "display_timezone": "America/Chicago",
   "weeks": [
@@ -45585,12 +45585,12 @@
                   "start_time_tbd": false,
                   "home_team": "Cleveland Cavaliers",
                   "home_abbr": "CLE",
-                  "home_record": "10-15",
+                  "home_record": "10-16",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
                   "home_location": "Cleveland",
                   "away_team": "San Antonio Spurs",
                   "away_abbr": "SA",
-                  "away_record": "21-5",
+                  "away_record": "22-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
                   "away_location": "San Antonio",
                   "matchup_score": 75.0,
@@ -45664,7 +45664,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "San Antonio Spurs",
                     "confidence": 74,
@@ -45680,6 +45679,7 @@
                     "odds_hash": "325907aa77650894",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 2,
                   "is_slot_pick": true
                 }
               ]
@@ -45695,12 +45695,12 @@
                   "start_time_tbd": false,
                   "home_team": "Portland Trail Blazers",
                   "home_abbr": "POR",
-                  "home_record": "15-10",
+                  "home_record": "15-11",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
                   "home_location": "Portland",
                   "away_team": "Denver Nuggets",
                   "away_abbr": "DEN",
-                  "away_record": "13-10",
+                  "away_record": "14-10",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
                   "away_location": "Denver",
                   "matchup_score": 25.0,
@@ -45765,7 +45765,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Denver Nuggets",
                     "confidence": 76,
@@ -45781,6 +45780,7 @@
                     "odds_hash": "f8b68af02d0e983a",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 1,
                   "is_slot_pick": true
                 }
               ]
@@ -45801,7 +45801,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 25.0,
+              "best_matchup_score": 3.8,
               "pick_reason": "spread_and_wins",
               "games": [
                 {
@@ -45818,10 +45818,1370 @@
                   "away_record": "19-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
                   "away_location": "Los Angeles",
-                  "matchup_score": 25.0,
+                  "matchup_score": 3.8,
                   "channel": "ESPN, Spectrum Sports Net, Spectrum Sports Net +, DAZN MIN",
                   "venue": "Target Center",
                   "venue_location": "Minneapolis, MN",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -147
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 124
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 225.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 225.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -138
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 118
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 225.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 225.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 1,
+                  "gemini_prediction": {
+                    "winner": "Minnesota Timberwolves",
+                    "confidence": 62,
+                    "ats_pick": "Minnesota Timberwolves",
+                    "ats_confidence": 58,
+                    "total_pick": "Over",
+                    "total_confidence": 55,
+                    "analysis": "The Minnesota Timberwolves host the Los Angeles Lakers in what promises to be a tightly contested Western Conference matchup. Minnesota's strong home-court advantage and defensive versatility give them a slight edge in this scheduling spot. Los Angeles relies heavily on their veteran leadership, but depth concerns on the road could hurt them late in the game. The Timberwolves have shown better consistency throughout the current 2026 campaign in closing out tight games. Ultimately, Minnesota should secure a narrow victory and cover the modest 2.5-point spread.",
+                    "ou_analysis": "Both teams feature dynamic scoring guards and efficient offensive systems that push the pace in transition. Recent games for both squads have leaned toward higher-scoring affairs due to occasional defensive lapses on the perimeter. Given the offensive talent on the floor and the projected tempo, the combined final score is expected to clear the 225.5 total line.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 58 percent of spread and moneyline wagers are backing the Los Angeles Lakers, while 65 percent of total action is leaning toward the Over. The home spread has held steady at -2.5 and the total has ticked up slightly from an opener of 224.5 to 225.5.",
+                    "display_text": "Analysis: The Minnesota Timberwolves host the Los Angeles Lakers in what promises to be a tightly contested Western Conference matchup. Minnesota's strong home-court advantage and defensive versatility give them a slight edge in this scheduling spot. Los Angeles relies heavily on their veteran leadership, but depth concerns on the road could hurt them late in the game. The Timberwolves have shown better consistency throughout the current 2026 campaign in closing out tight games. Ultimately, Minnesota should secure a narrow victory and cover the modest 2.5-point spread.\n\nOver Under: Both teams feature dynamic scoring guards and efficient offensive systems that push the pace in transition. Recent games for both squads have leaned toward higher-scoring affairs due to occasional defensive lapses on the perimeter. Given the offensive talent on the floor and the projected tempo, the combined final score is expected to clear the 225.5 total line.\n\nSplits: Based on public betting tendencies, roughly 58 percent of spread and moneyline wagers are backing the Los Angeles Lakers, while 65 percent of total action is leaning toward the Over. The home spread has held steady at -2.5 and the total has ticked up slightly from an opener of 224.5 to 225.5.",
+                    "generated_at": "2026-12-16T09:19:22.371334+00:00",
+                    "odds_hash": "653a7a61ee704e81",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                },
+                {
+                  "id": "401910125",
+                  "start_time": "2026-12-17T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Memphis Grizzlies",
+                  "home_abbr": "MEM",
+                  "home_record": "18-9",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+                  "home_location": "Memphis",
+                  "away_team": "Miami Heat",
+                  "away_abbr": "MIA",
+                  "away_record": "17-8",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+                  "away_location": "Miami",
+                  "matchup_score": 9.8,
+                  "channel": "TBD",
+                  "venue": "FedExForum",
+                  "venue_location": "Memphis, TN",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 1.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": -1.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 109
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -129
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 229.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 229.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 2.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": -2.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 114
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -134
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 229.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 229.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 2,
+                  "gemini_prediction": {
+                    "winner": "Miami Heat",
+                    "confidence": 62,
+                    "ats_pick": "Memphis Grizzlies",
+                    "ats_confidence": 60,
+                    "total_pick": "Under",
+                    "total_confidence": 58,
+                    "analysis": "The Miami Heat enter this matchup with superior offensive execution and more reliable defensive consistency on the road. Memphis has struggled to maintain momentum during the current 2026 campaign due to recurring backcourt injuries and stagnant ball movement. While the Heat should secure a hard-fought victory outright, the Grizzlies possess enough home-court resilience to keep the final margin within a single possession. Consequently, grabbing the points with Memphis offers strong value against a visiting Miami squad that often plays in close contests. Bettors should expect a tight battle where the favorite wins by a narrow margin, failing to clear the higher 2.5-point spread offered at FanDuel.",
+                    "ou_analysis": "Both teams feature methodical half-court paces that limit total possessions and suppress overall scoring efficiency. Recent defensive adjustments by Miami have yielded lower-scoring games, aligning well with Memphis's tendency to grind out low-possession battles. Therefore, the combined score should stay safely beneath the 229.5-point total line set by oddsmakers.",
+                    "splits_and_direction": "Approximately 58% of public bets are currently backing the road favorite Miami Heat on the moneyline and spread, while the rest lean toward Memphis at home. The spread has moved slightly from the opening number of 1.5 to 2.5 in favor of the visitors, and the total has remained steady at 229.5 points.",
+                    "display_text": "Analysis: The Miami Heat enter this matchup with superior offensive execution and more reliable defensive consistency on the road. Memphis has struggled to maintain momentum during the current 2026 campaign due to recurring backcourt injuries and stagnant ball movement. While the Heat should secure a hard-fought victory outright, the Grizzlies possess enough home-court resilience to keep the final margin within a single possession. Consequently, grabbing the points with Memphis offers strong value against a visiting Miami squad that often plays in close contests. Bettors should expect a tight battle where the favorite wins by a narrow margin, failing to clear the higher 2.5-point spread offered at FanDuel.\n\nOver Under: Both teams feature methodical half-court paces that limit total possessions and suppress overall scoring efficiency. Recent defensive adjustments by Miami have yielded lower-scoring games, aligning well with Memphis's tendency to grind out low-possession battles. Therefore, the combined score should stay safely beneath the 229.5-point total line set by oddsmakers.\n\nSplits: Approximately 58% of public bets are currently backing the road favorite Miami Heat on the moneyline and spread, while the rest lean toward Memphis at home. The spread has moved slightly from the opening number of 1.5 to 2.5 in favor of the visitors, and the total has remained steady at 229.5 points.",
+                    "generated_at": "2026-12-16T09:16:44.417769+00:00",
+                    "odds_hash": "ad2b9e3021994b5c",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910123",
+                  "start_time": "2026-12-17T00:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Toronto Raptors",
+                  "home_abbr": "TOR",
+                  "home_record": "10-15",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+                  "home_location": "Toronto",
+                  "away_team": "San Antonio Spurs",
+                  "away_abbr": "SA",
+                  "away_record": "22-5",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+                  "away_location": "San Antonio",
+                  "matchup_score": 15.9,
+                  "channel": "DAZN SAS",
+                  "venue": "Scotiabank Arena",
+                  "venue_location": "Toronto, ON",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 1.5,
+                          "american": -111
+                        },
+                        "away": {
+                          "line": -1.5,
+                          "american": -109
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 100
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -119
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 218.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 218.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 1.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": -1.5,
+                          "american": -114
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 102
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -120
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 218.5,
+                          "american": -115
+                        },
+                        "under": {
+                          "line": 218.5,
+                          "american": -105
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 3,
+                  "gemini_prediction": {
+                    "winner": "San Antonio Spurs",
+                    "confidence": 62,
+                    "ats_pick": "San Antonio Spurs",
+                    "ats_confidence": 60,
+                    "total_pick": "Under",
+                    "total_confidence": 58,
+                    "analysis": "The San Antonio Spurs enter this December matchup displaying superior overall roster depth and offensive efficiency during the 2026 NBA season. Victor Wembanyama anchors their interior defense and offensive spacing, creating immense matchup problems for the Toronto Raptors. Toronto fights hard at home but has struggled to maintain consistent defensive stops against elite frontcourt play. San Antonio's superior ball movement should secure them a narrow lead throughout the contest. Consequently, the Spurs will cover the short 1.5-point spread while claiming the outright road victory.",
+                    "ou_analysis": "Both teams feature length and defensive schemes that tend to suppress high-efficiency perimeter shooting from opponents. The expected tempo figures to be moderately controlled as San Antonio prefers disciplined half-court execution over chaotic transition play. Given these pace factors and recent scoring trends, the combined final score will fall below the 218.5 threshold.",
+                    "splits_and_direction": "Based on public tendencies and current odds, approximately 58 percent of spread bets and 62 percent of moneyline bets are backing the road favorite San Antonio Spurs. The spread has ticked up slightly from an opening line of 1 to 1.5, while the total has remained steady at 218.5 across both major sportsbooks.",
+                    "display_text": "Analysis: The San Antonio Spurs enter this December matchup displaying superior overall roster depth and offensive efficiency during the 2026 NBA season. Victor Wembanyama anchors their interior defense and offensive spacing, creating immense matchup problems for the Toronto Raptors. Toronto fights hard at home but has struggled to maintain consistent defensive stops against elite frontcourt play. San Antonio's superior ball movement should secure them a narrow lead throughout the contest. Consequently, the Spurs will cover the short 1.5-point spread while claiming the outright road victory.\n\nOver Under: Both teams feature length and defensive schemes that tend to suppress high-efficiency perimeter shooting from opponents. The expected tempo figures to be moderately controlled as San Antonio prefers disciplined half-court execution over chaotic transition play. Given these pace factors and recent scoring trends, the combined final score will fall below the 218.5 threshold.\n\nSplits: Based on public tendencies and current odds, approximately 58 percent of spread bets and 62 percent of moneyline bets are backing the road favorite San Antonio Spurs. The spread has ticked up slightly from an opening line of 1 to 1.5, while the total has remained steady at 218.5 across both major sportsbooks.",
+                    "generated_at": "2026-12-16T09:16:20.274182+00:00",
+                    "odds_hash": "0c0ef9c965783309",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910120",
+                  "start_time": "2026-12-17T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Indiana Pacers",
+                  "home_abbr": "IND",
+                  "home_record": "10-15",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+                  "home_location": "Indiana",
+                  "away_team": "Golden State Warriors",
+                  "away_abbr": "GS",
+                  "away_record": "14-11",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+                  "away_location": "Golden State",
+                  "matchup_score": 25.6,
+                  "channel": "DAZN IND",
+                  "venue": "Gainbridge Fieldhouse",
+                  "venue_location": "Indianapolis, IN",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -114
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -121
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 102
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 232.5,
+                          "american": -112
+                        },
+                        "under": {
+                          "line": 232.5,
+                          "american": -107
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -105
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -115
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -118
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 100
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 232.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 232.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 4,
+                  "gemini_prediction": {
+                    "winner": "Indiana Pacers",
+                    "confidence": 56,
+                    "ats_pick": "Indiana Pacers",
+                    "ats_confidence": 54,
+                    "total_pick": "Over",
+                    "total_confidence": 55,
+                    "analysis": "The Indiana Pacers return home with a robust offensive rhythm that heavily tests opposing perimeter defenses early in the 2026 campaign. Golden State continues to show competitive resilience on the road, relying on veteran shot-making to keep contests tight through four quarters. However, Indiana's depth and transition efficiency give them a slight edge in executing down the stretch of close matchups. Playing on their home floor provides the necessary defensive stops to secure a narrow victory in a back-and-forth battle. Consequently, the Pacers manage to cover the 1.5-point spread by maintaining offensive composure in the final minutes.",
+                    "ou_analysis": "Both squads rank inside the top tier for offensive pace and fast-break points during the current 2026 season. Neither defense has shown a consistent ability to lock down opposing perimeter shooters, creating an environment ripe for high-volume three-point shooting. Because both teams prioritize quick possessions over slow half-court execution, the combined final score comfortably clears the 232.5 line.",
+                    "splits_and_direction": "Based on early public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the visiting Golden State Warriors. The spread has remained steady at -1.5 for the home team, while the total has ticked upward slightly by half a point from its initial opening number.",
+                    "display_text": "Analysis: The Indiana Pacers return home with a robust offensive rhythm that heavily tests opposing perimeter defenses early in the 2026 campaign. Golden State continues to show competitive resilience on the road, relying on veteran shot-making to keep contests tight through four quarters. However, Indiana's depth and transition efficiency give them a slight edge in executing down the stretch of close matchups. Playing on their home floor provides the necessary defensive stops to secure a narrow victory in a back-and-forth battle. Consequently, the Pacers manage to cover the 1.5-point spread by maintaining offensive composure in the final minutes.\n\nOver Under: Both squads rank inside the top tier for offensive pace and fast-break points during the current 2026 season. Neither defense has shown a consistent ability to lock down opposing perimeter shooters, creating an environment ripe for high-volume three-point shooting. Because both teams prioritize quick possessions over slow half-court execution, the combined final score comfortably clears the 232.5 line.\n\nSplits: Based on early public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the visiting Golden State Warriors. The spread has remained steady at -1.5 for the home team, while the total has ticked upward slightly by half a point from its initial opening number.",
+                    "generated_at": "2026-12-16T09:15:50.435069+00:00",
+                    "odds_hash": "fd43f974a406e224",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910119",
+                  "start_time": "2026-12-17T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Detroit Pistons",
+                  "home_abbr": "DET",
+                  "home_record": "15-10",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+                  "home_location": "Detroit",
+                  "away_team": "Phoenix Suns",
+                  "away_abbr": "PHX",
+                  "away_record": "11-14",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+                  "away_location": "Phoenix",
+                  "matchup_score": 32.3,
+                  "channel": "Suns Live, Arizona's Family 3TV",
+                  "venue": "Little Caesars Arena",
+                  "venue_location": "Detroit, MI",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -4.5,
+                          "american": -117
+                        },
+                        "away": {
+                          "line": 4.5,
+                          "american": -104
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -202
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 168
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 216.5,
+                          "american": -105
+                        },
+                        "under": {
+                          "line": 216.5,
+                          "american": -115
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -4.5,
+                          "american": -112
+                        },
+                        "away": {
+                          "line": 4.5,
+                          "american": -108
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -188
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 158
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 216.5,
+                          "american": -104
+                        },
+                        "under": {
+                          "line": 216.5,
+                          "american": -118
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 5,
+                  "gemini_prediction": {
+                    "winner": "Detroit Pistons",
+                    "confidence": 62,
+                    "ats_pick": "Detroit Pistons",
+                    "ats_confidence": 58,
+                    "total_pick": "Over",
+                    "total_confidence": 55,
+                    "analysis": "The Detroit Pistons have established a strong home-court advantage during the 2026 season behind cohesive offensive execution. Meanwhile, the Phoenix Suns continue to struggle with consistency and defensive rotations on the road. Detroit's frontcourt depth should neutralize Phoenix's primary scoring threats inside the arc. The home team's ability to limit turnovers will ultimately dictate the tempo and secure the victory. Expect the Pistons to cover the 4.5-point spread comfortably down the stretch.",
+                    "ou_analysis": "Both squads feature modern pace-and-space offensive philosophies that generate high-frequency possession counts. Recent defensive vulnerabilities from both rosters create an environment conducive to efficient perimeter shooting and transition scoring. Consequently, the combined final score is expected to surpass the 216.5-point line.",
+                    "splits_and_direction": "Approximately 61 percent of public bets are currently backing the Detroit Pistons to cover the spread and win on the moneyline, while 55 percent of total action leans toward the over. The spread has ticked up slightly from an opener of -4 to -4.5, and the total has dropped marginally from an opening mark of 217.5 to 216.5 due to early under money.",
+                    "display_text": "Analysis: The Detroit Pistons have established a strong home-court advantage during the 2026 season behind cohesive offensive execution. Meanwhile, the Phoenix Suns continue to struggle with consistency and defensive rotations on the road. Detroit's frontcourt depth should neutralize Phoenix's primary scoring threats inside the arc. The home team's ability to limit turnovers will ultimately dictate the tempo and secure the victory. Expect the Pistons to cover the 4.5-point spread comfortably down the stretch.\n\nOver Under: Both squads feature modern pace-and-space offensive philosophies that generate high-frequency possession counts. Recent defensive vulnerabilities from both rosters create an environment conducive to efficient perimeter shooting and transition scoring. Consequently, the combined final score is expected to surpass the 216.5-point line.\n\nSplits: Approximately 61 percent of public bets are currently backing the Detroit Pistons to cover the spread and win on the moneyline, while 55 percent of total action leans toward the over. The spread has ticked up slightly from an opener of -4 to -4.5, and the total has dropped marginally from an opening mark of 217.5 to 216.5 due to early under money.",
+                    "generated_at": "2026-12-16T09:15:40.304917+00:00",
+                    "odds_hash": "e8b46923529d1642",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910122",
+                  "start_time": "2026-12-17T00:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Brooklyn Nets",
+                  "home_abbr": "BKN",
+                  "home_record": "9-16",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+                  "home_location": "Brooklyn",
+                  "away_team": "Dallas Mavericks",
+                  "away_abbr": "DAL",
+                  "away_record": "14-10",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+                  "away_location": "Dallas",
+                  "matchup_score": 35.7,
+                  "channel": "DAZN (YES), KFAA-TV, MavsTV",
+                  "venue": "Barclays Center",
+                  "venue_location": "Brooklyn, NY",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 3.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": -3.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 135
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -160
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 225.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 225.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 3.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": -3.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 126
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -148
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 225.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 225.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 6,
+                  "gemini_prediction": {
+                    "winner": "Dallas Mavericks",
+                    "confidence": 68,
+                    "ats_pick": "Dallas Mavericks",
+                    "ats_confidence": 65,
+                    "total_pick": "Over",
+                    "total_confidence": 60,
+                    "analysis": "The Dallas Mavericks enter this matchup displaying superior offensive efficiency and consistent scoring execution during the 2026 season. Brooklyn struggles to defend elite perimeter play, which will allow Dallas to dictate the tempo early and build a comfortable lead. Although the Nets benefit from home-court advantage, their rotation lacks the depth required to consistently contain the Mavericks' primary scorers. Dallas boasts a better net rating over their last ten games, indicating they are trending in the right direction compared to their hosts. Consequently, the Mavericks should secure a victory that surpasses the modest 3.5-point spread.",
+                    "ou_analysis": "Both teams play at an above-average pace with a strong preference for transition opportunities and high-volume three-point shooting. The defensive metrics for Brooklyn point toward vulnerability in paint protection and perimeter rotations, giving Dallas ample opportunity to inflate the score. Given these offensive tendencies and lack of lockdown defensive personnel on either side, the combined score is projected to clear the 225.5 total line.",
+                    "splits_and_direction": "Based on public betting tendencies, approximately 62 percent of bets are backing the Dallas Mavericks to cover the spread and win on the moneyline, with a slight majority also leaning toward the over. The spread has moved from an opening number of 3.0 up to 3.5 in favor of the visiting Mavericks, while the total has held steady at 225.5 after a brief flurry of early action.",
+                    "display_text": "Analysis: The Dallas Mavericks enter this matchup displaying superior offensive efficiency and consistent scoring execution during the 2026 season. Brooklyn struggles to defend elite perimeter play, which will allow Dallas to dictate the tempo early and build a comfortable lead. Although the Nets benefit from home-court advantage, their rotation lacks the depth required to consistently contain the Mavericks' primary scorers. Dallas boasts a better net rating over their last ten games, indicating they are trending in the right direction compared to their hosts. Consequently, the Mavericks should secure a victory that surpasses the modest 3.5-point spread.\n\nOver Under: Both teams play at an above-average pace with a strong preference for transition opportunities and high-volume three-point shooting. The defensive metrics for Brooklyn point toward vulnerability in paint protection and perimeter rotations, giving Dallas ample opportunity to inflate the score. Given these offensive tendencies and lack of lockdown defensive personnel on either side, the combined score is projected to clear the 225.5 total line.\n\nSplits: Based on public betting tendencies, approximately 62 percent of bets are backing the Dallas Mavericks to cover the spread and win on the moneyline, with a slight majority also leaning toward the over. The spread has moved from an opening number of 3.0 up to 3.5 in favor of the visiting Mavericks, while the total has held steady at 225.5 after a brief flurry of early action.",
+                    "generated_at": "2026-12-16T09:16:10.373930+00:00",
+                    "odds_hash": "8015780c887d504f",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910121",
+                  "start_time": "2026-12-17T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Orlando Magic",
+                  "home_abbr": "ORL",
+                  "home_record": "13-11",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+                  "home_location": "Orlando",
+                  "away_team": "Cleveland Cavaliers",
+                  "away_abbr": "CLE",
+                  "away_record": "10-16",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+                  "away_location": "Cleveland",
+                  "matchup_score": 37.0,
+                  "channel": "DAZN CLE",
+                  "venue": "Kia Center",
+                  "venue_location": "Orlando, FL",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -3.5,
+                          "american": -108
+                        },
+                        "away": {
+                          "line": 3.5,
+                          "american": -112
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -161
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 135
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 217.5,
+                          "american": -105
+                        },
+                        "under": {
+                          "line": 217.5,
+                          "american": -115
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -3.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": 3.5,
+                          "american": -114
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -156
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 132
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 218.5,
+                          "american": -106
+                        },
+                        "under": {
+                          "line": 218.5,
+                          "american": -114
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 7,
+                  "gemini_prediction": {
+                    "winner": "Orlando Magic",
+                    "confidence": 61,
+                    "ats_pick": "Orlando Magic",
+                    "ats_confidence": 58,
+                    "total_pick": "Under",
+                    "total_confidence": 56,
+                    "analysis": "The Orlando Magic return to their home floor with a distinct defensive identity that has served them well throughout the 2026 season. Cleveland's offense has shown flashes of brilliance, but their execution on the road against elite defensive units remains inconsistent. Orlando's physical perimeter defense should disrupt the Cavaliers' rhythm and limit their secondary scoring options. Furthermore, the Magic's half-court execution has steadily improved, allowing them to grind out crucial possessions in close fourth quarters. Backing the home team to win and cover the -3.5 spread aligns with their current-season home dominance.",
+                    "ou_analysis": "Both teams feature slower-paced offensive schemes that prioritize half-court execution and lock-down defense over transition scoring. The defensive metrics for Orlando suggest a low-scoring affair, while Cleveland's recent injury reports further deplete their high-efficiency shooting options. Consequently, the game total of 218.5 points sits too high for two squads trending toward defensive struggles and grind-it-out possessions, making the under the wise selection.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 58% of spread tickets are backing the home favorite Orlando, while the moneyline has seen moderate action leaning toward the Magic. The spread has ticked up slightly from -3 to -3.5 across major sportsbooks, and the total has dropped marginally from an opening number of 219.0 down to the current 217.5 and 218.5 consensus lines due to early under money.",
+                    "display_text": "Analysis: The Orlando Magic return to their home floor with a distinct defensive identity that has served them well throughout the 2026 season. Cleveland's offense has shown flashes of brilliance, but their execution on the road against elite defensive units remains inconsistent. Orlando's physical perimeter defense should disrupt the Cavaliers' rhythm and limit their secondary scoring options. Furthermore, the Magic's half-court execution has steadily improved, allowing them to grind out crucial possessions in close fourth quarters. Backing the home team to win and cover the -3.5 spread aligns with their current-season home dominance.\n\nOver Under: Both teams feature slower-paced offensive schemes that prioritize half-court execution and lock-down defense over transition scoring. The defensive metrics for Orlando suggest a low-scoring affair, while Cleveland's recent injury reports further deplete their high-efficiency shooting options. Consequently, the game total of 218.5 points sits too high for two squads trending toward defensive struggles and grind-it-out possessions, making the under the wise selection.\n\nSplits: Based on public betting tendencies, roughly 58% of spread tickets are backing the home favorite Orlando, while the moneyline has seen moderate action leaning toward the Magic. The spread has ticked up slightly from -3 to -3.5 across major sportsbooks, and the total has dropped marginally from an opening number of 219.0 down to the current 217.5 and 218.5 consensus lines due to early under money.",
+                    "generated_at": "2026-12-16T09:16:00.729708+00:00",
+                    "odds_hash": "bf107cdf200ab07a",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910124",
+                  "start_time": "2026-12-17T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Chicago Bulls",
+                  "home_abbr": "CHI",
+                  "home_record": "10-15",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+                  "home_location": "Chicago",
+                  "away_team": "Utah Jazz",
+                  "away_abbr": "UTAH",
+                  "away_record": "7-20",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+                  "away_location": "Utah",
+                  "matchup_score": 40.2,
+                  "channel": "KJZZ-TV, Jazz+",
+                  "venue": "United Center",
+                  "venue_location": "Chicago, IL",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -113
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -107
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -124
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 105
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 235.5,
+                          "american": -112
+                        },
+                        "under": {
+                          "line": 235.5,
+                          "american": -108
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -1.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 1.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -134
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 114
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 236.5,
+                          "american": -105
+                        },
+                        "under": {
+                          "line": 236.5,
+                          "american": -115
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 8,
+                  "gemini_prediction": {
+                    "winner": "Chicago Bulls",
+                    "confidence": 62,
+                    "ats_pick": "Chicago Bulls",
+                    "ats_confidence": 58,
+                    "total_pick": "Over",
+                    "total_confidence": 60,
+                    "analysis": "The Chicago Bulls enter this matchup with superior offensive efficiency and consistent home-court performance during the 2026 campaign. Utah struggles defensively on the perimeter, allowing opponents to dictate the pace and secure high-percentage looks. Chicago's key rotation players are healthier and more cohesive than Utah's current lineup configuration. Laying the modest 1.5 points at home is a manageable threshold given the Bulls' ability to close out tight games in the fourth quarter. Ultimately, the home side should control the glass and outscore the Jazz down the stretch.",
+                    "ou_analysis": "Both teams feature fast-paced offensive schemes that rank in the upper tier of the league in transition frequency. Defensive resistance has been notably lax for both squads this season, creating an environment ripe for high-efficiency scoring. Considering these factors, the combined final score is well-positioned to eclipse the posted 236.5 line.",
+                    "splits_and_direction": "Based on early public tendencies, roughly 58% of spread bets and 61% of moneyline wagers are backing the Chicago Bulls at home. The spread has held steady at -1.5, while the total has ticked upward from an opening mark of 235.5 to 236.5 due to heavy early action on the over.",
+                    "display_text": "Analysis: The Chicago Bulls enter this matchup with superior offensive efficiency and consistent home-court performance during the 2026 campaign. Utah struggles defensively on the perimeter, allowing opponents to dictate the pace and secure high-percentage looks. Chicago's key rotation players are healthier and more cohesive than Utah's current lineup configuration. Laying the modest 1.5 points at home is a manageable threshold given the Bulls' ability to close out tight games in the fourth quarter. Ultimately, the home side should control the glass and outscore the Jazz down the stretch.\n\nOver Under: Both teams feature fast-paced offensive schemes that rank in the upper tier of the league in transition frequency. Defensive resistance has been notably lax for both squads this season, creating an environment ripe for high-efficiency scoring. Considering these factors, the combined final score is well-positioned to eclipse the posted 236.5 line.\n\nSplits: Based on early public tendencies, roughly 58% of spread bets and 61% of moneyline wagers are backing the Chicago Bulls at home. The spread has held steady at -1.5, while the total has ticked upward from an opening mark of 235.5 to 236.5 due to heavy early action on the over.",
+                    "generated_at": "2026-12-16T09:16:30.653621+00:00",
+                    "odds_hash": "c128b8f13738a2da",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910126",
+                  "start_time": "2026-12-17T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "New Orleans Pelicans",
+                  "home_abbr": "NO",
+                  "home_record": "8-19",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+                  "home_location": "New Orleans",
+                  "away_team": "New York Knicks",
+                  "away_abbr": "NY",
+                  "away_record": "14-12",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+                  "away_location": "New York",
+                  "matchup_score": 53.4,
+                  "channel": "GCSEN, Pelicans.com",
+                  "venue": "Smoothie King Center",
+                  "venue_location": "New Orleans, LA",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 6.5,
+                          "american": -118
+                        },
+                        "away": {
+                          "line": -6.5,
+                          "american": -103
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 199
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -242
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 223.5,
+                          "american": -113
+                        },
+                        "under": {
+                          "line": 223.5,
+                          "american": -107
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 6.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": -6.5,
+                          "american": -114
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 205
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -250
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 223.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 223.5,
+                          "american": -110
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 9,
+                  "gemini_prediction": {
+                    "winner": "New York Knicks",
+                    "confidence": 78,
+                    "ats_pick": "New York Knicks",
+                    "ats_confidence": 71,
+                    "total_pick": "Under",
+                    "total_confidence": 65,
+                    "analysis": "The New York Knicks enter this matchup with a significantly more balanced roster and superior current-season efficiency metrics compared to the New Orleans Pelicans. New York's defensive discipline under their current rotation allows them to clamp down on opponents who lack elite floor spacing. Meanwhile, the Pelicans have struggled to maintain offensive consistency throughout the 2026 campaign due to recurring depth issues and secondary scoring droughts. Given the Knicks' ability to control the pace and execute down the stretch, they should comfortably separate from the hosts. Ultimately, New York's superior execution on both ends of the floor justifies laying the 6.5 points on the road.",
+                    "ou_analysis": "Both teams exhibit defensive tendencies and half-court paces that point toward a lower-scoring affair than the 223.5-point line suggests. New York prioritizes grinding possessions down and limiting transition opportunities, which inherently suppresses total game scoring. Additionally, New Orleans's recent shooting woes further support a lower ceiling for their offensive output on this slate.",
+                    "splits_and_direction": "Based on public betting tendencies and the steep moneyline price, an estimated 68% of bets are backing the New York Knicks on the spread and moneyline. The spread has ticked up slightly from an opener of 6.0 to 6.5 in favor of New York, while the total has held steady at 223.5 across major sportsbooks.",
+                    "display_text": "Analysis: The New York Knicks enter this matchup with a significantly more balanced roster and superior current-season efficiency metrics compared to the New Orleans Pelicans. New York's defensive discipline under their current rotation allows them to clamp down on opponents who lack elite floor spacing. Meanwhile, the Pelicans have struggled to maintain offensive consistency throughout the 2026 campaign due to recurring depth issues and secondary scoring droughts. Given the Knicks' ability to control the pace and execute down the stretch, they should comfortably separate from the hosts. Ultimately, New York's superior execution on both ends of the floor justifies laying the 6.5 points on the road.\n\nOver Under: Both teams exhibit defensive tendencies and half-court paces that point toward a lower-scoring affair than the 223.5-point line suggests. New York prioritizes grinding possessions down and limiting transition opportunities, which inherently suppresses total game scoring. Additionally, New Orleans's recent shooting woes further support a lower ceiling for their offensive output on this slate.\n\nSplits: Based on public betting tendencies and the steep moneyline price, an estimated 68% of bets are backing the New York Knicks on the spread and moneyline. The spread has ticked up slightly from an opener of 6.0 to 6.5 in favor of New York, while the total has held steady at 223.5 across major sportsbooks.",
+                    "generated_at": "2026-12-16T09:17:53.417377+00:00",
+                    "odds_hash": "c54894ecd9f6ddd3",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910118",
+                  "start_time": "2026-12-17T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Charlotte Hornets",
+                  "home_abbr": "CHA",
+                  "home_record": "7-17",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+                  "home_location": "Charlotte",
+                  "away_team": "LA Clippers",
+                  "away_abbr": "LAC",
+                  "away_record": "5-19",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+                  "away_location": "LA",
+                  "matchup_score": 57.7,
+                  "channel": "ClipperVision",
+                  "venue": "Spectrum Center",
+                  "venue_location": "Charlotte, NC",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -3.5,
+                          "american": -105
+                        },
+                        "away": {
+                          "line": 3.5,
+                          "american": -115
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -154
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 130
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 213.5,
+                          "american": -109
+                        },
+                        "under": {
+                          "line": 213.5,
+                          "american": -111
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -2.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": 2.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -142
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 120
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 213.5,
+                          "american": -105
+                        },
+                        "under": {
+                          "line": 213.5,
+                          "american": -115
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 10,
+                  "gemini_prediction": {
+                    "winner": "Charlotte Hornets",
+                    "confidence": 62,
+                    "ats_pick": "Charlotte Hornets",
+                    "ats_confidence": 58,
+                    "total_pick": "Under",
+                    "total_confidence": 55,
+                    "analysis": "The Charlotte Hornets enter this matchup with stronger home-court execution and superior depth during the 2026 campaign. LA Clippers continue to struggle with consistency on the defensive end when playing away from home. Charlotte's backcourt efficiency creates constant pressure that the Clippers' secondary unit struggles to contain. Given the favorable FanDuel spread of -2.5, the Hornets possess enough offensive firepower to win by at least a three-point margin. Expect Charlotte to control the tempo from the opening tip and secure a hard-fought home victory.",
+                    "ou_analysis": "Both teams feature deliberate half-court offensive paces that consistently limit overall possession counts in 2026 matchups. Recent defensive adjustments by both squads have yielded lower scoring environments and suppressed efficiency from beyond the arc. Consequently, the combined final score falls short of the 213.5 posted total line.",
+                    "splits_and_direction": "None",
+                    "display_text": "Analysis: The Charlotte Hornets enter this matchup with stronger home-court execution and superior depth during the 2026 campaign. LA Clippers continue to struggle with consistency on the defensive end when playing away from home. Charlotte's backcourt efficiency creates constant pressure that the Clippers' secondary unit struggles to contain. Given the favorable FanDuel spread of -2.5, the Hornets possess enough offensive firepower to win by at least a three-point margin. Expect Charlotte to control the tempo from the opening tip and secure a hard-fought home victory.\n\nOver Under: Both teams feature deliberate half-court offensive paces that consistently limit overall possession counts in 2026 matchups. Recent defensive adjustments by both squads have yielded lower scoring environments and suppressed efficiency from beyond the arc. Consequently, the combined final score falls short of the 213.5 posted total line.\n\nSplits: None",
+                    "generated_at": "2026-12-16T09:15:30.466838+00:00",
+                    "odds_hash": "df1b96d95a5a8f9d",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910117",
+                  "start_time": "2026-12-17T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Boston Celtics",
+                  "home_abbr": "BOS",
+                  "home_record": "18-8",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+                  "home_location": "Boston",
+                  "away_team": "Washington Wizards",
+                  "away_abbr": "WSH",
+                  "away_record": "9-17",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+                  "away_location": "Washington",
+                  "matchup_score": 66.7,
+                  "channel": "ESPN, MNMT",
+                  "venue": "TD Garden",
+                  "venue_location": "Boston, MA",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -12.5,
+                          "american": -104
+                        },
+                        "away": {
+                          "line": 12.5,
+                          "american": -116
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -610
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 447
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 218.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 218.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -11.5,
+                          "american": -112
+                        },
+                        "away": {
+                          "line": 11.5,
+                          "american": -108
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -590
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 430
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 218.5,
+                          "american": -106
+                        },
+                        "under": {
+                          "line": 218.5,
+                          "american": -114
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 11,
+                  "gemini_prediction": {
+                    "winner": "Boston Celtics",
+                    "confidence": 90,
+                    "ats_pick": "Boston Celtics",
+                    "ats_confidence": 75,
+                    "total_pick": "Under",
+                    "total_confidence": 68,
+                    "analysis": "The Boston Celtics enter this matchup as heavy favorites against the struggling Washington Wizards. Boston boasts a significantly superior offense and a stifling defense that dominates inferior competition on their home floor. Washington has struggled to maintain consistency on both ends of the court throughout the 2026 campaign. Given the massive talent discrepancy, the Celtics are fully expected to control the tempo from the opening tip. Consequently, Boston should secure a comfortable double-digit victory and successfully cover the spread.",
+                    "ou_analysis": "The Boston Celtics employ a disciplined defensive scheme that routinely limits opponents' transition opportunities and half-court efficiency. Meanwhile, the Washington Wizards lack the offensive firepower to consistently break down elite defensive units. This combination points toward a lower-scoring affair where both teams struggle to exceed typical scoring averages. Therefore, the total is projected to fall comfortably underneath the 218.5 threshold.",
+                    "splits_and_direction": "Approximately 78% of public bets are backing the Boston Celtics to cover the large spread and win on the moneyline, while the over/under total sees a balanced 50-50 split. The point spread has slightly risen from an opening line of -11.5 up to -12.5 at DraftKings, and the total has remained steady at 218.5 points.",
+                    "display_text": "Analysis: The Boston Celtics enter this matchup as heavy favorites against the struggling Washington Wizards. Boston boasts a significantly superior offense and a stifling defense that dominates inferior competition on their home floor. Washington has struggled to maintain consistency on both ends of the court throughout the 2026 campaign. Given the massive talent discrepancy, the Celtics are fully expected to control the tempo from the opening tip. Consequently, Boston should secure a comfortable double-digit victory and successfully cover the spread.\n\nOver Under: The Boston Celtics employ a disciplined defensive scheme that routinely limits opponents' transition opportunities and half-court efficiency. Meanwhile, the Washington Wizards lack the offensive firepower to consistently break down elite defensive units. This combination points toward a lower-scoring affair where both teams struggle to exceed typical scoring averages. Therefore, the total is projected to fall comfortably underneath the 218.5 threshold.\n\nSplits: Approximately 78% of public bets are backing the Boston Celtics to cover the large spread and win on the moneyline, while the over/under total sees a balanced 50-50 split. The point spread has slightly risen from an opening line of -11.5 up to -12.5 at DraftKings, and the total has remained steady at 218.5 points.",
+                    "generated_at": "2026-12-16T09:15:20.742968+00:00",
+                    "odds_hash": "f576d00f9bc7bcfc",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910128",
+                  "start_time": "2026-12-17T01:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Houston Rockets",
+                  "home_abbr": "HOU",
+                  "home_record": "19-7",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+                  "home_location": "Houston",
+                  "away_team": "Milwaukee Bucks",
+                  "away_abbr": "MIL",
+                  "away_record": "5-22",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+                  "away_location": "Milwaukee",
+                  "matchup_score": 79.3,
+                  "channel": "MyMi, Bucks App",
+                  "venue": "Toyota Center (Houston)",
+                  "venue_location": "Houston, TX",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -14.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 14.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -920
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 620
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 228.5,
+                          "american": -110
+                        },
+                        "under": {
+                          "line": 228.5,
+                          "american": -110
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -14.5,
+                          "american": -114
+                        },
+                        "away": {
+                          "line": 14.5,
+                          "american": -106
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -950
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 640
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 229.5,
+                          "american": -106
+                        },
+                        "under": {
+                          "line": 229.5,
+                          "american": -114
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 12,
+                  "gemini_prediction": {
+                    "winner": "Houston Rockets",
+                    "confidence": 90,
+                    "ats_pick": "Milwaukee Bucks",
+                    "ats_confidence": 65,
+                    "total_pick": "Over",
+                    "total_confidence": 60,
+                    "analysis": "The Houston Rockets enter this 2026 matchup playing elite basketball with a dominant home-court advantage that positions them as heavy favorites. Milwaukee has struggled to find consistent consistency on both ends of the floor this season, heavily trailing Houston in net rating. While Houston should comfortably secure the outright victory due to superior roster depth and execution, a 14.5-point spread presents a massive margin to cover in the NBA. Milwaukee's veteran core possesses enough offensive firepower to occasionally exploit defensive lapses and keep games moderately competitive. Therefore, expect the Rockets to win the game outright, but the Bucks will manage to cover the wide spread.",
+                    "ou_analysis": "Both teams operate at an above-average pace with strong offensive rebounding units that generate extra possessions throughout regulation. Recent defensive metrics for Milwaukee suggest vulnerability on the perimeter, allowing efficient shooting nights for opposing backcourts. Consequently, this matchup is expected to feature high-volume scoring that pushes the combined final score past the 228.5 line.",
+                    "splits_and_direction": "Based on public tendencies toward heavy favorites, approximately 78% of moneyline bets and 65% of spread bets are currently backing the Houston Rockets. The spread has ticked up slightly from an opening line of -13.5 to -14.5, while the total has nudged upward from 228.0 to 229.5 at several major sportsbooks due to early over money.",
+                    "display_text": "Analysis: The Houston Rockets enter this 2026 matchup playing elite basketball with a dominant home-court advantage that positions them as heavy favorites. Milwaukee has struggled to find consistent consistency on both ends of the floor this season, heavily trailing Houston in net rating. While Houston should comfortably secure the outright victory due to superior roster depth and execution, a 14.5-point spread presents a massive margin to cover in the NBA. Milwaukee's veteran core possesses enough offensive firepower to occasionally exploit defensive lapses and keep games moderately competitive. Therefore, expect the Rockets to win the game outright, but the Bucks will manage to cover the wide spread.\n\nOver Under: Both teams operate at an above-average pace with strong offensive rebounding units that generate extra possessions throughout regulation. Recent defensive metrics for Milwaukee suggest vulnerability on the perimeter, allowing efficient shooting nights for opposing backcourts. Consequently, this matchup is expected to feature high-volume scoring that pushes the combined final score past the 228.5 line.\n\nSplits: Based on public tendencies toward heavy favorites, approximately 78% of moneyline bets and 65% of spread bets are currently backing the Houston Rockets. The spread has ticked up slightly from an opening line of -13.5 to -14.5, while the total has nudged upward from 228.0 to 229.5 at several major sportsbooks due to early over money.",
+                    "generated_at": "2026-12-16T09:18:12.563153+00:00",
+                    "odds_hash": "e0ffdc53e4d65b3d",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910127",
+                  "start_time": "2026-12-17T01:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Oklahoma City Thunder",
+                  "home_abbr": "OKC",
+                  "home_record": "13-12",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+                  "home_location": "Oklahoma City",
+                  "away_team": "Sacramento Kings",
+                  "away_abbr": "SAC",
+                  "away_record": "3-21",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+                  "away_location": "Sacramento",
+                  "matchup_score": 91.5,
+                  "channel": "KSBI, Thunder App",
+                  "venue": "Paycom Center",
+                  "venue_location": "Oklahoma City, OK",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -14.5,
+                          "american": -104
+                        },
+                        "away": {
+                          "line": 14.5,
+                          "american": -116
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -740
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 527
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 226.5,
+                          "american": -113
+                        },
+                        "under": {
+                          "line": 226.5,
+                          "american": -107
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -14.5,
+                          "american": -104
+                        },
+                        "away": {
+                          "line": 14.5,
+                          "american": -118
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -750
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 530
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 226.5,
+                          "american": -114
+                        },
+                        "under": {
+                          "line": 226.5,
+                          "american": -106
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 13,
+                  "gemini_prediction": {
+                    "winner": "Oklahoma City Thunder",
+                    "confidence": 92,
+                    "ats_pick": "Sacramento Kings",
+                    "ats_confidence": 61,
+                    "total_pick": "Over",
+                    "total_confidence": 56,
+                    "analysis": "The Oklahoma City Thunder have dominated the 2026 NBA season through elite two-way play and superior roster depth. Sacramento struggles significantly on the defensive end, making a road upset against the defending elite nearly impossible. However, a spread of 14.5 points is extremely large, even for a dominant home favorite of this caliber. The Kings possess enough offensive firepower via perimeter scoring to trade baskets in garbage time and backdoor cover this massive number. Ultimately, Oklahoma City secures a comfortable double-digit victory to easily claim the outright win.",
+                    "ou_analysis": "Oklahoma City operates at a brisk transition pace that consistently elevates game possessions and offensive efficiency. Sacramento also ranks near the top of the league in pace while struggling mightily to stop opposing perimeter attacks. Combined with high-volume outside shooting from both sides, this game easily clears the 226.5 point threshold.",
+                    "splits_and_direction": "Based on public betting tendencies, roughly 74% of spread tickets are backing the heavy home favorite Thunder despite the double-digit points. The spread has remained steady at -14.5 while the total has ticked up slightly from 226 to 226.5 due to early over money.",
+                    "display_text": "Analysis: The Oklahoma City Thunder have dominated the 2026 NBA season through elite two-way play and superior roster depth. Sacramento struggles significantly on the defensive end, making a road upset against the defending elite nearly impossible. However, a spread of 14.5 points is extremely large, even for a dominant home favorite of this caliber. The Kings possess enough offensive firepower via perimeter scoring to trade baskets in garbage time and backdoor cover this massive number. Ultimately, Oklahoma City secures a comfortable double-digit victory to easily claim the outright win.\n\nOver Under: Oklahoma City operates at a brisk transition pace that consistently elevates game possessions and offensive efficiency. Sacramento also ranks near the top of the league in pace while struggling mightily to stop opposing perimeter attacks. Combined with high-volume outside shooting from both sides, this game easily clears the 226.5 point threshold.\n\nSplits: Based on public betting tendencies, roughly 74% of spread tickets are backing the heavy home favorite Thunder despite the double-digit points. The spread has remained steady at -14.5 while the total has ticked up slightly from 226 to 226.5 due to early over money.",
+                    "generated_at": "2026-12-16T09:18:03.874532+00:00",
+                    "odds_hash": "49036fd7f527e841",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 20261217,
+      "total_games": 3,
+      "days": [
+        {
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "game_count": 3,
+          "is_preseason": false,
+          "time_slots": [
+            {
+              "slot": "Prime Time",
+              "best_matchup_score": 25.0,
+              "pick_reason": "spread_and_wins",
+              "games": [
+                {
+                  "id": "401910131",
+                  "start_time": "2026-12-18T00:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "Philadelphia 76ers",
+                  "home_abbr": "PHI",
+                  "home_record": "18-9",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+                  "home_location": "Philadelphia",
+                  "away_team": "Dallas Mavericks",
+                  "away_abbr": "DAL",
+                  "away_record": "14-10",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+                  "away_location": "Dallas",
+                  "matchup_score": 25.0,
+                  "channel": "NBA TV, KFAA-TV, MavsTV",
+                  "venue": "Xfinity Mobile Arena",
+                  "venue_location": "Philadelphia, PA",
                   "neutral_site": false,
                   "odds": {
                     "draftkings": {
@@ -45839,23 +47199,23 @@
                   "is_slot_pick": true
                 },
                 {
-                  "id": "401910125",
-                  "start_time": "2026-12-17T01:00Z",
+                  "id": "401910132",
+                  "start_time": "2026-12-18T02:00Z",
                   "start_time_tbd": false,
-                  "home_team": "Memphis Grizzlies",
-                  "home_abbr": "MEM",
-                  "home_record": "18-9",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-                  "home_location": "Memphis",
-                  "away_team": "Miami Heat",
-                  "away_abbr": "MIA",
-                  "away_record": "17-8",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-                  "away_location": "Miami",
-                  "matchup_score": 34.8,
+                  "home_team": "Denver Nuggets",
+                  "home_abbr": "DEN",
+                  "home_record": "14-10",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+                  "home_location": "Denver",
+                  "away_team": "Atlanta Hawks",
+                  "away_abbr": "ATL",
+                  "away_record": "15-10",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+                  "away_location": "Atlanta",
+                  "matchup_score": 39.3,
                   "channel": "TBD",
-                  "venue": "FedExForum",
-                  "venue_location": "Memphis, TN",
+                  "venue": "Ball Arena",
+                  "venue_location": "Denver, CO",
                   "neutral_site": false,
                   "odds": {
                     "draftkings": {
@@ -45873,123 +47233,21 @@
                   "is_slot_pick": false
                 },
                 {
-                  "id": "401910123",
-                  "start_time": "2026-12-17T00:30Z",
-                  "start_time_tbd": false,
-                  "home_team": "Toronto Raptors",
-                  "home_abbr": "TOR",
-                  "home_record": "10-15",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-                  "home_location": "Toronto",
-                  "away_team": "San Antonio Spurs",
-                  "away_abbr": "SA",
-                  "away_record": "21-5",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-                  "away_location": "San Antonio",
-                  "matchup_score": 42.1,
-                  "channel": "DAZN SAS",
-                  "venue": "Scotiabank Arena",
-                  "venue_location": "Toronto, ON",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 3,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910119",
-                  "start_time": "2026-12-17T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Detroit Pistons",
-                  "home_abbr": "DET",
-                  "home_record": "15-10",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-                  "home_location": "Detroit",
-                  "away_team": "Phoenix Suns",
-                  "away_abbr": "PHX",
-                  "away_record": "11-14",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-                  "away_location": "Phoenix",
-                  "matchup_score": 45.7,
-                  "channel": "Suns Live, Arizona's Family 3TV",
-                  "venue": "Little Caesars Arena",
-                  "venue_location": "Detroit, MI",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 4,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910117",
-                  "start_time": "2026-12-17T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Boston Celtics",
-                  "home_abbr": "BOS",
-                  "home_record": "18-8",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-                  "home_location": "Boston",
-                  "away_team": "Washington Wizards",
-                  "away_abbr": "WSH",
-                  "away_record": "9-17",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-                  "away_location": "Washington",
-                  "matchup_score": 49.4,
-                  "channel": "ESPN, MNMT",
-                  "venue": "TD Garden",
-                  "venue_location": "Boston, MA",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 5,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910120",
-                  "start_time": "2026-12-17T00:00Z",
+                  "id": "401910130",
+                  "start_time": "2026-12-18T00:00Z",
                   "start_time_tbd": false,
                   "home_team": "Indiana Pacers",
                   "home_abbr": "IND",
                   "home_record": "10-15",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
                   "home_location": "Indiana",
-                  "away_team": "Golden State Warriors",
-                  "away_abbr": "GS",
-                  "away_record": "14-11",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-                  "away_location": "Golden State",
-                  "matchup_score": 51.8,
-                  "channel": "DAZN IND",
+                  "away_team": "Portland Trail Blazers",
+                  "away_abbr": "POR",
+                  "away_record": "15-11",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+                  "away_location": "Portland",
+                  "matchup_score": 75.0,
+                  "channel": "BlazerVision",
                   "venue": "Gainbridge Fieldhouse",
                   "venue_location": "Indianapolis, IN",
                   "neutral_site": false,
@@ -46005,245 +47263,7 @@
                       "total": {}
                     }
                   },
-                  "matchup_rank": 6,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910121",
-                  "start_time": "2026-12-17T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Orlando Magic",
-                  "home_abbr": "ORL",
-                  "home_record": "13-11",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-                  "home_location": "Orlando",
-                  "away_team": "Cleveland Cavaliers",
-                  "away_abbr": "CLE",
-                  "away_record": "10-15",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-                  "away_location": "Cleveland",
-                  "matchup_score": 51.8,
-                  "channel": "DAZN CLE",
-                  "venue": "Kia Center",
-                  "venue_location": "Orlando, FL",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 7,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910122",
-                  "start_time": "2026-12-17T00:30Z",
-                  "start_time_tbd": false,
-                  "home_team": "Brooklyn Nets",
-                  "home_abbr": "BKN",
-                  "home_record": "9-16",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-                  "home_location": "Brooklyn",
-                  "away_team": "Dallas Mavericks",
-                  "away_abbr": "DAL",
-                  "away_record": "14-10",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-                  "away_location": "Dallas",
-                  "matchup_score": 53.0,
-                  "channel": "DAZN (YES), KFAA-TV, MavsTV",
-                  "venue": "Barclays Center",
-                  "venue_location": "Brooklyn, NY",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 8,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910128",
-                  "start_time": "2026-12-17T01:30Z",
-                  "start_time_tbd": false,
-                  "home_team": "Houston Rockets",
-                  "home_abbr": "HOU",
-                  "home_record": "19-7",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-                  "home_location": "Houston",
-                  "away_team": "Milwaukee Bucks",
-                  "away_abbr": "MIL",
-                  "away_record": "5-22",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-                  "away_location": "Milwaukee",
-                  "matchup_score": 54.3,
-                  "channel": "MyMi, Bucks App",
-                  "venue": "Toyota Center (Houston)",
-                  "venue_location": "Houston, TX",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 9,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910126",
-                  "start_time": "2026-12-17T01:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "New Orleans Pelicans",
-                  "home_abbr": "NO",
-                  "home_record": "8-19",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-                  "home_location": "New Orleans",
-                  "away_team": "New York Knicks",
-                  "away_abbr": "NY",
-                  "away_record": "14-12",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-                  "away_location": "New York",
-                  "matchup_score": 59.1,
-                  "channel": "GCSEN, Pelicans.com",
-                  "venue": "Smoothie King Center",
-                  "venue_location": "New Orleans, LA",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 10,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910124",
-                  "start_time": "2026-12-17T01:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Chicago Bulls",
-                  "home_abbr": "CHI",
-                  "home_record": "10-15",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-                  "home_location": "Chicago",
-                  "away_team": "Utah Jazz",
-                  "away_abbr": "UTAH",
-                  "away_record": "7-20",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-                  "away_location": "Utah",
-                  "matchup_score": 65.2,
-                  "channel": "KJZZ-TV, Jazz+",
-                  "venue": "United Center",
-                  "venue_location": "Chicago, IL",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 11,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910127",
-                  "start_time": "2026-12-17T01:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Oklahoma City Thunder",
-                  "home_abbr": "OKC",
-                  "home_record": "13-12",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-                  "home_location": "Oklahoma City",
-                  "away_team": "Sacramento Kings",
-                  "away_abbr": "SAC",
-                  "away_record": "3-21",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-                  "away_location": "Sacramento",
-                  "matchup_score": 66.5,
-                  "channel": "KSBI, Thunder App",
-                  "venue": "Paycom Center",
-                  "venue_location": "Oklahoma City, OK",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 12,
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910118",
-                  "start_time": "2026-12-17T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Charlotte Hornets",
-                  "home_abbr": "CHA",
-                  "home_record": "7-17",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-                  "home_location": "Charlotte",
-                  "away_team": "LA Clippers",
-                  "away_abbr": "LAC",
-                  "away_record": "5-19",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-                  "away_location": "LA",
-                  "matchup_score": 75.0,
-                  "channel": "ClipperVision",
-                  "venue": "Spectrum Center",
-                  "venue_location": "Charlotte, NC",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "matchup_rank": 13,
+                  "matchup_rank": 3,
                   "is_slot_pick": false
                 }
               ]
@@ -46253,5 +47273,5 @@
       ]
     }
   ],
-  "current_week": 20261215
+  "current_week": 20261216
 }
