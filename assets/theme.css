@@ -616,3 +616,26 @@ body:not(.row-view) .matchup .team:has(.team-pitcher) .team-record{grid-column:1
 .rank-empty, .score-empty{visibility:hidden;}
 .team-score{display:inline-block; min-width:2ch; text-align:right;}
 body[data-sport="nba"] .team-score, body[data-sport="ncaamb"] .team-score, body[data-sport="picks"] .team-score{min-width:3ch;}
+
+/* ---------- Score links: ESPN + the sport's own site, under the date / venue line ----------
+   Layout (.game-links) lives in each page's inline <style>; this is just the look. */
+.game-link{
+  display:inline-flex; align-items:center; gap:0.35rem; min-width:0;
+  font-family:var(--font-body); font-weight:600; font-size:0.72rem; line-height:1;
+  color:var(--dim); background:var(--bg-panel2);
+  border:1px solid var(--line); border-radius:8px; padding:0.34rem 0.55rem;
+  text-decoration:none; white-space:nowrap;
+  transition:border-color .12s ease, color .12s ease;
+}
+.game-link:hover{border-color:var(--turf); color:var(--chalk);}
+.game-link:focus-visible{outline:2px solid var(--turf-bright); outline-offset:2px;}
+.game-link-ico{width:0.9rem; height:0.9rem; flex:none; display:block; border-radius:3px;}
+.game-link-arrow{font-size:0.72rem; line-height:1; color:var(--turf-bright);}
+/* Rows: a little smaller, they sit in the free space under the teams */
+body.row-view .game-link{font-size:0.66rem; padding:0.24rem 0.45rem; border-radius:7px;}
+/* Phones (Tiles): bigger tap targets, same step-up as the odds and date lines */
+@media (max-width:600px){
+  body:not(.row-view) .game-link{font-size:0.82rem; padding:0.45rem 0.75rem;}
+  body:not(.row-view) .game-link-ico{width:1rem; height:1rem;}
+  body:not(.row-view) .game-link-arrow{font-size:0.82rem;}
+}
