@@ -617,25 +617,51 @@ body:not(.row-view) .matchup .team:has(.team-pitcher) .team-record{grid-column:1
 .team-score{display:inline-block; min-width:2ch; text-align:right;}
 body[data-sport="nba"] .team-score, body[data-sport="ncaamb"] .team-score, body[data-sport="picks"] .team-score{min-width:3ch;}
 
-/* ---------- Score links: ESPN + the sport's own site, under the date / venue line ----------
-   Layout (.game-links) lives in each page's inline <style>; this is just the look. */
+/* ---------- Links under the date / venue line: ESPN, the sport's own site, DraftKings, FanDuel ----------
+   Layout (.game-links: one line, and a size container) lives in each page's inline <style>; this is the look.
+   Two looks, both always on one line:
+   - Wide card on a bigger screen: icon + label. One font-size taken from the row's width (cqw) sizes everything in em,
+     about 12px on a wide card down to about 11.7px on a 320px one.
+   - Small screen (a phone, or a card under 320px wide): icon + arrow only, four equal buttons, the same way the other
+     tiles show their link icons. The label stays in the aria-label and the tooltip. */
 .game-link{
-  display:inline-flex; align-items:center; gap:0.35rem; min-width:0;
-  font-family:var(--font-body); font-weight:600; font-size:0.72rem; line-height:1;
+  display:inline-flex; align-items:center; justify-content:center; gap:0.3em; flex:0 1 auto; min-width:0;
+  font-family:var(--font-body); font-weight:600; line-height:1;
+  font-size:0.7rem; font-size:clamp(0.6rem, 3.65cqw, 0.75rem);
   color:var(--dim); background:var(--bg-panel2);
-  border:1px solid var(--line); border-radius:8px; padding:0.34rem 0.55rem;
+  border:1px solid var(--line); border-radius:0.65em; padding:0.4em 0.5em;
   text-decoration:none; white-space:nowrap;
   transition:border-color .12s ease, color .12s ease;
 }
 .game-link:hover{border-color:var(--turf); color:var(--chalk);}
 .game-link:focus-visible{outline:2px solid var(--turf-bright); outline-offset:2px;}
-.game-link-ico{width:0.9rem; height:0.9rem; flex:none; display:block; border-radius:3px;}
-.game-link-arrow{font-size:0.72rem; line-height:1; color:var(--turf-bright);}
-/* Rows: a little smaller, they sit in the free space under the teams */
-body.row-view .game-link{font-size:0.66rem; padding:0.24rem 0.45rem; border-radius:7px;}
-/* Phones (Tiles): bigger tap targets, same step-up as the odds and date lines */
-@media (max-width:600px){
-  body:not(.row-view) .game-link{font-size:0.82rem; padding:0.45rem 0.75rem;}
-  body:not(.row-view) .game-link-ico{width:1rem; height:1rem;}
-  body:not(.row-view) .game-link-arrow{font-size:0.82rem;}
+.game-link-ico{width:1.15em; height:1.15em; flex:none; display:block; border-radius:0.25em;}
+.game-link-name{min-width:0; overflow:hidden; text-overflow:ellipsis;}
+.game-link-arrow{display:none; line-height:1; font-weight:700; color:var(--turf-bright);}
+.game-link-dk .game-link-name, .game-link-dk .game-link-arrow{color:var(--dk-green);}
+.game-link-fd .game-link-name, .game-link-fd .game-link-arrow{color:var(--fd-blue);}
+.game-link-dk:hover{border-color:var(--dk-green);}
+.game-link-fd:hover{border-color:var(--fd-blue);}
+.game-link.no-ico .game-link-ico{display:none;}   /* an icon that fails to load: the label shows instead */
+/* Rows: smaller, they sit in the free space under the teams */
+body.row-view .game-link{font-size:clamp(0.56rem, 3.65cqw, 0.66rem); padding:0.3em 0.45em;}
+@container (max-width: 319px){
+  .game-link{flex:1 1 0; height:2.2rem; padding:0; gap:0.2rem; font-size:0.9rem; border-radius:8px;}
+  .game-link-ico{width:1.3rem; height:1.3rem; border-radius:0.2rem;}
+  .game-link-name{display:none;}
+  .game-link-arrow{display:inline;}
+  .game-link.no-ico .game-link-name{display:inline; font-size:0.66rem;}
+  .game-link.no-ico .game-link-arrow{display:none;}
+  body.row-view .game-link{height:1.7rem; padding:0; font-size:0.8rem;}
+  body.row-view .game-link-ico{width:1.05rem; height:1.05rem;}
+}
+@media (max-width: 600px){
+  .game-link{flex:1 1 0; height:2.2rem; padding:0; gap:0.2rem; font-size:0.9rem; border-radius:8px;}
+  .game-link-ico{width:1.3rem; height:1.3rem; border-radius:0.2rem;}
+  .game-link-name{display:none;}
+  .game-link-arrow{display:inline;}
+  .game-link.no-ico .game-link-name{display:inline; font-size:0.66rem;}
+  .game-link.no-ico .game-link-arrow{display:none;}
+  body.row-view .game-link{height:1.7rem; padding:0; font-size:0.8rem;}
+  body.row-view .game-link-ico{width:1.05rem; height:1.05rem;}
 }
