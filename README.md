@@ -25,11 +25,14 @@ Every page has:
 - A **Tiles/Rows toggle** — Tiles is the original card grid, Rows lays the
   same games out as a compact list. Defaults to Rows on desktop and Tiles
   on mobile, remembers whichever you pick after that (stored per device).
-- **Score links** on every game: the sport's ESPN scoreboard and the sport's own
-  site (NCAA.com, NFL.com, NBA.com, NHL.com, MLB.com), under the date and venue
-  in Tiles and under the teams in Rows. They are the generic current-games
-  pages, so no week or date has to be built into a URL. The list is
-  `GAME_LINKS` in `picks-store.js` (Trendslope keeps a copy of that file).
+- **Links** on every game, all on one line under the date and venue in Tiles
+  (under the teams in Rows): ESPN's scoreboard for the sport, the sport's own
+  site (NCAA, NFL, NBA, NHL, MLB), then DraftKings and FanDuel for that league
+  (colored like the DK / FD rows of the odds table). They are the generic
+  current-games / league pages, so no week or date has to be built into a URL.
+  On a wide card they show icon + label; on a phone or a card under 320px wide
+  they show just the icon and an arrow, like the link icons on Trendslope's other
+  tiles. The list is `GAME_LINKS` in `picks-store.js` (Trendslope keeps a copy).
 - A floating **Key** button (bottom-right, via `site-key.js`) that opens a
   glossary of every abbreviation on the site (ML, ATS, DK, FD, AP, and the
   sport names) plus a note on the cookie expiry policy.
@@ -283,6 +286,10 @@ this week, and how much would $10/pick have made me this week":
   actually picked, in whichever market (ML/ATS/Both) the filter bar has
   selected — percentage on top, `correct/total` underneath, with the
   active market shown under "Gemini"
+
+Only games you've picked appear here. Nebraska games are still always pulled
+onto the NCAAF and NCAAMB boards by the build scripts, whatever channel they're
+on, but they no longer show up on the Picks page unless you picked them.
 
 ### How picks store their line
 

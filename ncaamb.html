@@ -595,13 +595,14 @@
     justify-content:center; margin-bottom:0.9rem;
   }
 
-  /* Score links (ESPN + the sport's own site) under the date / venue line.
-     Colors, fonts and radius are in assets/theme.css. The negative top margin
-     tucks them up under the date line (the subline's bottom margin collapses
-     into it). */
+  /* Links under the date / venue line: ESPN, the sport's own site, DraftKings and FanDuel,
+     always on one line. The row is a size container, so the buttons shrink with the card
+     (sizes and colors are in assets/theme.css). The negative top margin tucks the row up
+     under the date line (the subline's bottom margin collapses into it). */
   .game-links{
-    display:flex; justify-content:center; flex-wrap:wrap; gap:0.4rem;
+    display:flex; justify-content:center; flex-wrap:nowrap; gap:0.3rem;
     margin:-0.45rem 0 0.9rem;
+    container-type:inline-size;
   }
 
   table.odds{

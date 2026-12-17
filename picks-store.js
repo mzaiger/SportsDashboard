@@ -2012,44 +2012,62 @@ function renderLiveStatusLine(scoreEntry) {
   return `<div class="score-status-line"><span class="live-dot"></span>Live${scoreEntry.status_detail ? ' \u2013 ' + scoreEntry.status_detail : ''}</div>`;
 }
 
-// Score links shown under the date / venue line of every game: ESPN's
-// scoreboard for the sport and the sport's own site. Both are the generic
-// "current games" pages, so no week or date has to be worked into a URL.
-// Keys match the SPORT value each page uses (cfb = college football).
-// Each entry: [label, favicon domain, URL, tooltip].
+// Links shown under the date / venue line of every game, all on one line: the
+// sport's ESPN scoreboard, the sport's own site, then the DraftKings and FanDuel
+// pages for that league. They are the generic "current games" pages, so no week
+// or date has to be worked into a URL. Keys match the SPORT value each page
+// uses (cfb = college football, ncaamb = men's college basketball).
+// Each entry: [label, favicon domain, URL, tooltip, kind]; kind is '' for the
+// score links and 'dk' / 'fd' for the sportsbooks (they get the same green /
+// blue as the DK / FD rows of the odds table).
+// On a phone or a narrow card the label is hidden and each link is just its icon
+// plus an arrow, like the link icons on the other tiles (see the CSS); if an icon
+// can't load, the label comes back for that link (class no-ico).
 const GAME_LINKS = {
   cfb: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/college-football/scoreboard', 'ESPN college football scoreboard'],
-    ['NCAA.com', 'ncaa.com', 'https://www.ncaa.com/scoreboard/football/fbs', 'NCAA.com FBS scoreboard']
+    ['ESPN', 'espn.com', 'https://www.espn.com/college-football/scoreboard', 'ESPN college football scoreboard', ''],
+    ['NCAA', 'ncaa.com', 'https://www.ncaa.com/scoreboard/football/fbs', 'NCAA.com FBS scoreboard', ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/football/ncaaf', 'DraftKings college football odds', 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/ncaaf', 'FanDuel college football odds', 'fd']
   ],
   ncaamb: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/mens-college-basketball/scoreboard', "ESPN men's college basketball scoreboard"],
-    ['NCAA.com', 'ncaa.com', 'https://www.ncaa.com/scoreboard/basketball-men/d1', "NCAA.com Division I men's basketball scoreboard"]
+    ['ESPN', 'espn.com', 'https://www.espn.com/mens-college-basketball/scoreboard', "ESPN men's college basketball scoreboard", ''],
+    ['NCAA', 'ncaa.com', 'https://www.ncaa.com/scoreboard/basketball-men/d1', "NCAA.com Division I men's basketball scoreboard", ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/basketball/ncaab', "DraftKings men's college basketball odds", 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/ncaab', "FanDuel men's college basketball odds", 'fd']
   ],
   nfl: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/nfl/scoreboard', 'ESPN NFL scoreboard'],
-    ['NFL.com', 'nfl.com', 'https://www.nfl.com/scores', 'NFL.com scores']
+    ['ESPN', 'espn.com', 'https://www.espn.com/nfl/scoreboard', 'ESPN NFL scoreboard', ''],
+    ['NFL', 'nfl.com', 'https://www.nfl.com/scores', 'NFL.com scores', ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/football/nfl', 'DraftKings NFL odds', 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/nfl', 'FanDuel NFL odds', 'fd']
   ],
   nba: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/nba/scoreboard', 'ESPN NBA scoreboard'],
-    ['NBA.com', 'nba.com', 'https://www.nba.com/games', 'NBA.com games']
+    ['ESPN', 'espn.com', 'https://www.espn.com/nba/scoreboard', 'ESPN NBA scoreboard', ''],
+    ['NBA', 'nba.com', 'https://www.nba.com/games', 'NBA.com games', ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/basketball/nba', 'DraftKings NBA odds', 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/nba', 'FanDuel NBA odds', 'fd']
   ],
   nhl: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/nhl/scoreboard', 'ESPN NHL scoreboard'],
-    ['NHL.com', 'nhl.com', 'https://www.nhl.com/scores', 'NHL.com scores']
+    ['ESPN', 'espn.com', 'https://www.espn.com/nhl/scoreboard', 'ESPN NHL scoreboard', ''],
+    ['NHL', 'nhl.com', 'https://www.nhl.com/scores', 'NHL.com scores', ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/hockey/nhl', 'DraftKings NHL odds', 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/nhl', 'FanDuel NHL odds', 'fd']
   ],
   mlb: [
-    ['ESPN', 'espn.com', 'https://www.espn.com/mlb/scoreboard', 'ESPN MLB scoreboard'],
-    ['MLB.com', 'mlb.com', 'https://www.mlb.com/scores', 'MLB.com scores']
+    ['ESPN', 'espn.com', 'https://www.espn.com/mlb/scoreboard', 'ESPN MLB scoreboard', ''],
+    ['MLB', 'mlb.com', 'https://www.mlb.com/scores', 'MLB.com scores', ''],
+    ['DraftKings', 'draftkings.com', 'https://sportsbook.draftkings.com/leagues/baseball/mlb', 'DraftKings MLB odds', 'dk'],
+    ['FanDuel', 'fanduel.com', 'https://sportsbook.fanduel.com/navigation/mlb', 'FanDuel MLB odds', 'fd']
   ]
 };
 
 function renderGameLinks(sport) {
   const links = GAME_LINKS[sport];
   if (!links) return '';
-  return '<div class="game-links">' + links.map(([name, domain, url, title]) =>
-    `<a class="game-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}" aria-label="${title} (opens in a new tab)">` +
-    `<img class="game-link-ico" src="https://www.google.com/s2/favicons?domain=${domain}&sz=64" alt="" width="14" height="14" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">` +
+  return '<div class="game-links">' + links.map(([name, domain, url, title, kind]) =>
+    `<a class="game-link${kind ? ' game-link-' + kind : ''}" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}" aria-label="${title} (opens in a new tab)">` +
+    `<img class="game-link-ico" src="https://www.google.com/s2/favicons?domain=${domain}&sz=64" alt="" width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('a').classList.add('no-ico')">` +
     `<span class="game-link-name">${name}</span><span class="game-link-arrow" aria-hidden="true">\u2197</span></a>`
   ).join('') + '</div>';
 }

@@ -1065,20 +1065,11 @@ const SLOT_ICON = {
   'Time TBD': '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>'
 };
 
-// Keep a game on the Picks board if the person has picked it, or (CFB and
-// NCAAMB) if it's Nebraska's game -- Nebraska always shows up here whether
-// or not it's been picked. NCAAMB falls back to the team names for games
-// built before the is_nebraska flag existed in the JSON.
-function isNebraskaGame(g) {
-  if (g.is_nebraska) return true;
-  const n = v => (v || '').trim();
-  const isNeb = (loc, name) => n(loc) === 'Nebraska' || n(name).startsWith('Nebraska ');
-  return isNeb(g.home_location, g.home_team) || isNeb(g.away_location, g.away_team);
-}
+// The Picks board only shows games the person has picked. (Nebraska games are
+// still always pulled onto the CFB / NCAAMB boards by the build scripts, no
+// matter what channel they're on -- they just don't show up here unless picked.)
 function keepGame(sport, g) {
-  if (hasAnyPick(sport, g.id)) return true;
-  if ((sport === 'cfb' || sport === 'ncaamb') && isNebraskaGame(g)) return true;
-  return false;
+  return hasAnyPick(sport, g.id);
 }
 
 function filterDataset(sport, data) {
