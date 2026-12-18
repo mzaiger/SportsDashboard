@@ -36,6 +36,12 @@ Every page has:
 - A floating **Key** button (bottom-right, via `site-key.js`) that opens a
   glossary of every abbreviation on the site (ML, ATS, DK, FD, AP, and the
   sport names) plus a note on the cookie expiry policy.
+  Inside Trendslope's viewer that corner belongs to Trendslope's Top button, so
+  the Key rides just above it, all the time: Trendslope measures the spot (in
+  the frame's own pixels, since a phone's frame is scaled) and sends it as a
+  `lift` message, which `site-key.js` applies. The Key stays hidden for a moment
+  until that arrives (and shows itself after 2 seconds if nothing does). Opened
+  on its own, the Key sits in the corner as before.
 
 ### Export page
 

@@ -19,7 +19,7 @@
 (function () {
   const STYLE = `
     #keyFabBtn{
-      position:fixed; right:1rem; bottom:1rem; z-index:400;
+      position:fixed; right:var(--ts-key-right,1rem); bottom:var(--ts-key-bottom,1rem); z-index:400;
       font-family:var(--font-body,system-ui,sans-serif); font-weight:600; font-size:0.78rem;
       color:var(--chalk,#eaeef8); background:var(--bg-panel,#141b2e); border:1px solid var(--line,#263150);
       border-radius:999px; padding:0.4rem 0.8rem; cursor:pointer;
@@ -28,6 +28,7 @@
     }
     #keyFabBtn:hover{border-color:var(--turf-bright,var(--gold,#f4b942)); color:var(--turf-bright,var(--gold,#f4b942));}
     #keyFabBtn svg{width:0.95rem; height:0.95rem; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round;}
+    html.ts-wait #keyFabBtn{visibility:hidden;}
     #keyModalOverlay{
       display:none; position:fixed; inset:0; z-index:500;
       background:rgba(6,9,20,0.7);
@@ -128,11 +129,37 @@
     document.body.appendChild(btn);
   }
 
+  /* Inside Trendslope's viewer, Trendslope's Top button sits in this same bottom-right corner (it is drawn over the frame),
+   * so the Key rides just above it, all the time -- even while Top is faded out, so the Key never jumps when Top appears.
+   * Trendslope measures where that is, in this frame's own pixels (the frame is scaled on phones), and sends it as
+   * { tsEmbed:1, type:'lift', px, right } (see sendLift() in Trendslope's index.html). The Key stays hidden for a moment
+   * until that arrives so it never shows in the wrong spot, and shows itself anyway after 2 seconds if nothing comes.
+   * Outside Trendslope nothing changes: the Key sits in the corner as before. */
+  const TS_ORIGINS = ['https://www.trendslope.com', 'https://trendslope.com', 'https://marcitech.is-a.dev'];
+  function followTrendslopeTop() {
+    if (window.parent === window) return;
+    const root = document.documentElement;
+    const show = () => root.classList.remove('ts-wait');
+    root.classList.add('ts-wait');
+    setTimeout(show, 2000);
+    window.addEventListener('message', (e) => {
+      const m = e.data;
+      if (e.source !== window.parent || TS_ORIGINS.indexOf(e.origin) < 0) return;
+      if (!m || m.tsEmbed !== 1 || m.type !== 'lift') return;
+      const b = Number(m.px), r = Number(m.right);
+      if (b >= 0 && b <= 300) root.style.setProperty('--ts-key-bottom', b + 'px');
+      if (r >= 0 && r <= 100) root.style.setProperty('--ts-key-right', r + 'px');
+      show();
+    });
+  }
+
   function init() {
     injectStyle();
     buildModal();
     buildButton();
   }
+
+  followTrendslopeTop();
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
