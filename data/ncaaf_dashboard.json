@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:36:09.154020+00:00",
+  "generated_at": "2026-12-18T23:25:31.899233+00:00",
   "season": 2026,
   "season_type": 3,
   "main_channels": [
@@ -21,7 +21,7 @@
   "weeks": [
     {
       "week": 1,
-      "total_games": 47,
+      "total_games": 46,
       "days": [
         {
           "date": "2026-12-15",
@@ -30,7 +30,7 @@
           "time_slots": [
             {
               "slot": "Afternoon",
-              "best_matchup_score": 77.4,
+              "best_matchup_score": 76.6,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -47,7 +47,7 @@
                   "away_record": "6-7",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
                   "away_location": "Kennesaw State",
-                  "matchup_score": 77.4,
+                  "matchup_score": 76.6,
                   "channel": "ESPN",
                   "venue": "Cramton Bowl",
                   "venue_location": "Montgomery, AL",
@@ -134,14 +134,14 @@
                     "odds_hash": "54a702b1d01199e6",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 38,
+                  "matchup_rank": 37,
                   "is_slot_pick": true
                 }
               ]
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 83.1,
+              "best_matchup_score": 82.7,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -158,7 +158,7 @@
                   "away_record": "9-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
                   "away_location": "Buffalo",
-                  "matchup_score": 83.1,
+                  "matchup_score": 82.7,
                   "channel": "ESPN",
                   "venue": "Ford Center At The Star",
                   "venue_location": "Frisco, TX",
@@ -245,7 +245,7 @@
                     "odds_hash": "e443ab17277383be",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "matchup_rank": 42,
+                  "matchup_rank": 41,
                   "is_slot_pick": true
                 }
               ]
@@ -259,7 +259,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 99.0,
+              "best_matchup_score": 98.3,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -276,7 +276,7 @@
                   "away_record": "7-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
                   "away_location": "South Alabama",
-                  "matchup_score": 99.0,
+                  "matchup_score": 98.3,
                   "channel": "CBSSN",
                   "venue": "Hiram Bithorn Stadium",
                   "venue_location": "San Juan, Puerto Rico",
@@ -294,7 +294,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 44,
+                  "matchup_rank": 43,
                   "is_slot_pick": true
                 }
               ]
@@ -304,95 +304,11 @@
         {
           "date": "2026-12-18",
           "weekday": "Friday",
-          "game_count": 3,
+          "game_count": 2,
           "time_slots": [
             {
-              "slot": "Morning",
-              "best_matchup_score": 63.2,
-              "pick_reason": "matchup_score",
-              "games": [
-                {
-                  "id": "401874405",
-                  "start_time": "2026-12-18T16:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Florida Atlantic Owls",
-                  "home_rank": null,
-                  "home_record": "8-4",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
-                  "home_location": "Florida Atlantic",
-                  "away_team": "UConn Huskies",
-                  "away_rank": null,
-                  "away_record": "7-5",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-                  "away_location": "UConn",
-                  "matchup_score": 63.2,
-                  "channel": "ESPN",
-                  "venue": "Flagler Credit Union Stadium",
-                  "venue_location": "Boca Raton, FL",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": 1.5,
-                          "american": -108
-                        },
-                        "away": {
-                          "line": -1.5,
-                          "american": -112
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": 105
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -125
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 68.5,
-                          "american": -108
-                        },
-                        "under": {
-                          "line": 68.5,
-                          "american": -112
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {},
-                      "moneyline": {},
-                      "total": {}
-                    }
-                  },
-                  "is_nebraska": false,
-                  "gemini_prediction": {
-                    "winner": "UConn Huskies",
-                    "confidence": 60,
-                    "ats_pick": "UConn Huskies",
-                    "ats_confidence": 58,
-                    "total_pick": "Over",
-                    "total_confidence": 62,
-                    "analysis": "The UConn Huskies enter this early-season matchup with a slight edge in roster continuity and offensive execution over Florida Atlantic. Florida Atlantic holds home-field advantage in Boca Raton, but their defensive lapses have proven problematic against disciplined rushing attacks. UConn's ability to control the line of scrimmage should allow them to sustain drives and milk crucial clock time. The narrow spread indicates a tightly contested game where special teams could ultimately decide the outright victor. Ultimately, the Huskies possess just enough firepower on the perimeter to secure a narrow road victory.",
-                    "ou_analysis": "Both teams feature fast-paced offensive schemes that frequently exploit soft zones and leverage quick-hitting perimeter plays. Defensively, neither squad has shown the secondary depth required to consistently stop explosive plays in high-scoring environments. Consequently, the game script projects a back-and-forth affair that pushes the combined score past the lofty 68.5-point total.",
-                    "splits_and_direction": "Based on early public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the visiting UConn Huskies as small favorites. The spread has remained relatively stable since opening at 1.5, while the total has ticked up slightly from 67.5 to 68.5 due to early over money.",
-                    "display_text": "Analysis: The UConn Huskies enter this early-season matchup with a slight edge in roster continuity and offensive execution over Florida Atlantic. Florida Atlantic holds home-field advantage in Boca Raton, but their defensive lapses have proven problematic against disciplined rushing attacks. UConn's ability to control the line of scrimmage should allow them to sustain drives and milk crucial clock time. The narrow spread indicates a tightly contested game where special teams could ultimately decide the outright victor. Ultimately, the Huskies possess just enough firepower on the perimeter to secure a narrow road victory.\n\nOver Under: Both teams feature fast-paced offensive schemes that frequently exploit soft zones and leverage quick-hitting perimeter plays. Defensively, neither squad has shown the secondary depth required to consistently stop explosive plays in high-scoring environments. Consequently, the game script projects a back-and-forth affair that pushes the combined score past the lofty 68.5-point total.\n\nSplits: Based on early public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the visiting UConn Huskies as small favorites. The spread has remained relatively stable since opening at 1.5, while the total has ticked up slightly from 67.5 to 68.5 due to early over money.",
-                    "generated_at": "2026-12-18T10:20:16.059294+00:00",
-                    "odds_hash": "1ad6dcb53bf20eec",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "matchup_rank": 17,
-                  "is_slot_pick": true
-                }
-              ]
-            },
-            {
               "slot": "Noon",
-              "best_matchup_score": 63.1,
+              "best_matchup_score": 64.4,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -401,15 +317,15 @@
                   "start_time_tbd": false,
                   "home_team": "Alabama Crimson Tide",
                   "home_rank": 13,
-                  "home_record": "9-3",
+                  "home_record": "10-3",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
                   "home_location": "Alabama",
                   "away_team": "Cincinnati Bearcats",
                   "away_rank": null,
-                  "away_record": "6-6",
+                  "away_record": "6-7",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
                   "away_location": "Cincinnati",
-                  "matchup_score": 63.1,
+                  "matchup_score": 64.4,
                   "channel": "ESPN",
                   "venue": "Raymond James Stadium",
                   "venue_location": "Tampa, FL",
@@ -481,7 +397,6 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 16,
                   "gemini_prediction": {
                     "winner": "Alabama Crimson Tide",
                     "confidence": 88,
@@ -497,6 +412,7 @@
                     "odds_hash": "19a1c139e0a2bc40",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 16,
                   "is_slot_pick": true
                 }
               ]
@@ -529,64 +445,64 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": 1.5,
-                          "american": -118
+                          "line": -1.5,
+                          "american": -108
                         },
                         "away": {
-                          "line": -1.5,
-                          "american": -102
+                          "line": 1.5,
+                          "american": -112
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -102
+                          "american": -115
                         },
                         "away": {
                           "line": null,
-                          "american": -118
+                          "american": -105
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 44.5,
-                          "american": -115
+                          "line": 43.5,
+                          "american": -105
                         },
                         "under": {
-                          "line": 44.5,
-                          "american": -105
+                          "line": 43.5,
+                          "american": -115
                         }
                       }
                     },
                     "fanduel": {
                       "spread": {
                         "home": {
-                          "line": 1.5,
-                          "american": -110
+                          "line": -1.5,
+                          "american": -108
                         },
                         "away": {
-                          "line": -1.5,
-                          "american": -110
+                          "line": 1.5,
+                          "american": -112
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -102
+                          "american": -120
                         },
                         "away": {
                           "line": null,
-                          "american": -118
+                          "american": 100
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 44.5,
-                          "american": -115
+                          "line": 43.5,
+                          "american": -110
                         },
                         "under": {
-                          "line": 44.5,
-                          "american": -105
+                          "line": 43.5,
+                          "american": -110
                         }
                       }
                     }
@@ -595,18 +511,18 @@
                   "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Indiana Hoosiers",
-                    "confidence": 55,
-                    "ats_pick": "BYU Cougars",
-                    "ats_confidence": 54,
+                    "confidence": 58,
+                    "ats_pick": "Indiana Hoosiers",
+                    "ats_confidence": 55,
                     "total_pick": "Under",
-                    "total_confidence": 56,
-                    "analysis": "This opening week matchup features two evenly matched squads looking to establish early-season momentum in 2026. Indiana enters with a slightly more efficient offensive scheme that should generate just enough points to edge out a victory. BYU will heavily rely on its home-field advantage in Provo to keep the contest within a single possession throughout. The Cougars' disciplined defensive front will limit explosive plays, forcing the Hoosiers into long third-down conversions. Ultimately, Indiana escapes with a narrow win on the road, but BYU easily covers the 1.5-point spread.",
-                    "ou_analysis": "Both teams are expected to employ methodical offensive paces that prioritize ball control over quick strikes. The altitude and defensive adjustments in Provo will further suppress high-volume scoring environments for both units. Consequently, the game script points toward a lower-scoring affair that comfortably stays under the 44.5 total.",
-                    "splits_and_direction": "Based on public tendencies, approximately 58 percent of spread bets are currently backing the road favorite Indiana Hoosiers. Both the spread and total have remained completely stagnant at +1.5 and 44.5 since opening at DraftKings and FanDuel.",
-                    "display_text": "Analysis: This opening week matchup features two evenly matched squads looking to establish early-season momentum in 2026. Indiana enters with a slightly more efficient offensive scheme that should generate just enough points to edge out a victory. BYU will heavily rely on its home-field advantage in Provo to keep the contest within a single possession throughout. The Cougars' disciplined defensive front will limit explosive plays, forcing the Hoosiers into long third-down conversions. Ultimately, Indiana escapes with a narrow win on the road, but BYU easily covers the 1.5-point spread.\n\nOver Under: Both teams are expected to employ methodical offensive paces that prioritize ball control over quick strikes. The altitude and defensive adjustments in Provo will further suppress high-volume scoring environments for both units. Consequently, the game script points toward a lower-scoring affair that comfortably stays under the 44.5 total.\n\nSplits: Based on public tendencies, approximately 58 percent of spread bets are currently backing the road favorite Indiana Hoosiers. Both the spread and total have remained completely stagnant at +1.5 and 44.5 since opening at DraftKings and FanDuel.",
-                    "generated_at": "2026-12-18T17:28:45.043421+00:00",
-                    "odds_hash": "667501f8f95512e9",
-                    "model": "gemini-3.5-flash-lite"
+                    "total_confidence": 62,
+                    "analysis": "Indiana enters this matchup with a highly efficient offensive scheme that has proven difficult for early-season opponents to diagnose. While BYU benefits from a strong home-field advantage, their defensive secondary has shown vulnerability against high-tempo passing attacks. The Hoosiers' front seven has demonstrated superior pressure rates, which will likely disrupt the Cougars' rhythm throughout the contest. Indiana's ability to sustain drives on third down gives them a slight edge in time of possession. Consequently, the Hoosiers are expected to secure a narrow victory that covers the current narrow spread.",
+                    "ou_analysis": "Both teams are utilizing conservative play-calling in this early-season environment to minimize turnovers and field position errors. The defensive units are prioritizing zone coverage to prevent explosive plays, which will naturally slow the game's overall pace. These factors combined suggest that the final score will struggle to surpass the modest total of 43.5 points.",
+                    "splits_and_direction": "Approximately 54% of the public is backing BYU on the spread, while moneyline action is evenly split at 50% for each side. The spread has remained steady at -1.5, but the total has seen slight downward pressure from the opening number of 44.0 to the current 43.5.",
+                    "display_text": "Analysis: Indiana enters this matchup with a highly efficient offensive scheme that has proven difficult for early-season opponents to diagnose. While BYU benefits from a strong home-field advantage, their defensive secondary has shown vulnerability against high-tempo passing attacks. The Hoosiers' front seven has demonstrated superior pressure rates, which will likely disrupt the Cougars' rhythm throughout the contest. Indiana's ability to sustain drives on third down gives them a slight edge in time of possession. Consequently, the Hoosiers are expected to secure a narrow victory that covers the current narrow spread.\n\nOver Under: Both teams are utilizing conservative play-calling in this early-season environment to minimize turnovers and field position errors. The defensive units are prioritizing zone coverage to prevent explosive plays, which will naturally slow the game's overall pace. These factors combined suggest that the final score will struggle to surpass the modest total of 43.5 points.\n\nSplits: Approximately 54% of the public is backing BYU on the spread, while moneyline action is evenly split at 50% for each side. The spread has remained steady at -1.5, but the total has seen slight downward pressure from the opening number of 44.0 to the current 43.5.",
+                    "generated_at": "2026-12-18T23:22:20.938254+00:00",
+                    "odds_hash": "cf6d35903857ef5a",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -710,7 +626,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 3,
+                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Tennessee Volunteers",
                     "confidence": 76,
@@ -791,21 +707,21 @@
                       "spread": {
                         "home": {
                           "line": -17.5,
-                          "american": -114
+                          "american": -110
                         },
                         "away": {
                           "line": 17.5,
-                          "american": -106
+                          "american": -110
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -1200
+                          "american": -1100
                         },
                         "away": {
                           "line": null,
-                          "american": 720
+                          "american": 680
                         }
                       },
                       "total": {
@@ -829,12 +745,12 @@
                     "ats_confidence": 62,
                     "total_pick": "Under",
                     "total_confidence": 55,
-                    "analysis": "The Texas Longhorns enter this week 1 matchup boasting superior overall depth and elite returning talent across the roster. Boise State fights hard and brings a dangerous offensive scheme capable of creating early splash plays against standard coverages. However, the sheer athletic advantage on the defensive front for Texas will eventually stifle the Broncos ground attack. Longhorns quarterback play remains highly efficient, orchestrating long scoring drives that slowly bleed the clock. Boise State will cover the sizable seventeen-point spread simply by manufacturing late-game garbage time points against prevent defenses.",
-                    "ou_analysis": "Both coaching staffs plan to utilize methodical pacing and heavy rushing personnel to limit high-variance turnovers during the season opener. The defensive front seven units for both programs are significantly ahead of their respective offensive line units in current development. Consequently, this matchup stays under the posted total of fifty-one and a half points due to stalled drives settling for field goals.",
-                    "splits_and_direction": "Based on public tendencies, approximately seventy-eight percent of spread bets and eighty-five percent of moneyline wagers are currently backing the Texas Longhorns. The spread has remained stable at seventeen and a half points while the total has ticked down slightly from an opening number of fifty-two points.",
-                    "display_text": "Analysis: The Texas Longhorns enter this week 1 matchup boasting superior overall depth and elite returning talent across the roster. Boise State fights hard and brings a dangerous offensive scheme capable of creating early splash plays against standard coverages. However, the sheer athletic advantage on the defensive front for Texas will eventually stifle the Broncos ground attack. Longhorns quarterback play remains highly efficient, orchestrating long scoring drives that slowly bleed the clock. Boise State will cover the sizable seventeen-point spread simply by manufacturing late-game garbage time points against prevent defenses.\n\nOver Under: Both coaching staffs plan to utilize methodical pacing and heavy rushing personnel to limit high-variance turnovers during the season opener. The defensive front seven units for both programs are significantly ahead of their respective offensive line units in current development. Consequently, this matchup stays under the posted total of fifty-one and a half points due to stalled drives settling for field goals.\n\nSplits: Based on public tendencies, approximately seventy-eight percent of spread bets and eighty-five percent of moneyline wagers are currently backing the Texas Longhorns. The spread has remained stable at seventeen and a half points while the total has ticked down slightly from an opening number of fifty-two points.",
-                    "generated_at": "2026-12-18T17:32:10.110577+00:00",
-                    "odds_hash": "33d77883f504316e",
+                    "analysis": "The Texas Longhorns enter this opening week matchup with superior roster depth and elite talent across all positions. Boise State is fully capable of putting up points, but matching Texas stride for stride over four quarters will prove too difficult. Texas boasts an explosive offensive scheme that will eventually wear down the Broncos' defensive front. However, laying 17.5 points on the road in a season opener is a substantial margin against a disciplined program. Boise State's offensive execution should keep the final deficit within two touchdowns, securing the cover for the underdogs.",
+                    "ou_analysis": "Both teams are expected to run methodical offensive schemes that prioritize clock management and ball control in their season openers. The defensive units for both squads feature strong front sevens that will limit explosive plays and force long sustained drives. Consequently, the game pace will stay subdued enough to push the final combined score just below the 51.5 line.",
+                    "splits_and_direction": "Public betting splits heavily favor the Texas Longhorns on the moneyline and spread, with approximately 78% of tickets backing the home favorites. The point spread has remained steady at -17.5 since opening, while the total has ticked down slightly from 52.0 to 51.5 due to early sharp action on the under.",
+                    "display_text": "Analysis: The Texas Longhorns enter this opening week matchup with superior roster depth and elite talent across all positions. Boise State is fully capable of putting up points, but matching Texas stride for stride over four quarters will prove too difficult. Texas boasts an explosive offensive scheme that will eventually wear down the Broncos' defensive front. However, laying 17.5 points on the road in a season opener is a substantial margin against a disciplined program. Boise State's offensive execution should keep the final deficit within two touchdowns, securing the cover for the underdogs.\n\nOver Under: Both teams are expected to run methodical offensive schemes that prioritize clock management and ball control in their season openers. The defensive units for both squads feature strong front sevens that will limit explosive plays and force long sustained drives. Consequently, the game pace will stay subdued enough to push the final combined score just below the 51.5 line.\n\nSplits: Public betting splits heavily favor the Texas Longhorns on the moneyline and spread, with approximately 78% of tickets backing the home favorites. The point spread has remained steady at -17.5 since opening, while the total has ticked down slightly from 52.0 to 51.5 due to early sharp action on the under.",
+                    "generated_at": "2026-12-18T10:20:36.846600+00:00",
+                    "odds_hash": "d6de5aa89c2d92e8",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -843,7 +759,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 8.6,
+              "best_matchup_score": 9.4,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -860,7 +776,7 @@
                   "away_record": "11-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
                   "away_location": "Texas Tech",
-                  "matchup_score": 8.6,
+                  "matchup_score": 9.4,
                   "channel": "TNT",
                   "venue": "Hard Rock Stadium",
                   "venue_location": "Miami Gardens, FL",
@@ -869,32 +785,32 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -7.0,
+                          "line": -7.5,
                           "american": -115
                         },
                         "away": {
-                          "line": 7.0,
+                          "line": 7.5,
                           "american": -105
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -278
+                          "american": -305
                         },
                         "away": {
                           "line": null,
-                          "american": 225
+                          "american": 245
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 64.5,
-                          "american": -108
+                          "line": 63.5,
+                          "american": -110
                         },
                         "under": {
-                          "line": 64.5,
-                          "american": -112
+                          "line": 63.5,
+                          "american": -110
                         }
                       }
                     },
@@ -902,51 +818,51 @@
                       "spread": {
                         "home": {
                           "line": -7.5,
-                          "american": 100
+                          "american": -114
                         },
                         "away": {
                           "line": 7.5,
-                          "american": -120
+                          "american": -106
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -275
+                          "american": -315
                         },
                         "away": {
                           "line": null,
-                          "american": 220
+                          "american": 250
                         }
                       },
                       "total": {
                         "over": {
                           "line": 63.5,
-                          "american": -115
+                          "american": -112
                         },
                         "under": {
                           "line": 63.5,
-                          "american": -105
+                          "american": -108
                         }
                       }
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 2,
+                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Miami Hurricanes",
-                    "confidence": 76,
-                    "ats_pick": "Texas Tech Red Raiders",
-                    "ats_confidence": 62,
+                    "confidence": 78,
+                    "ats_pick": "Miami Hurricanes",
+                    "ats_confidence": 65,
                     "total_pick": "Over",
-                    "total_confidence": 65,
-                    "analysis": "The Miami Hurricanes enter this week 1 matchup with superior roster depth and home-field advantage to secure the outright victory. Texas Tech Red Raiders boasts an explosive offensive attack that will consistently exploit defensive gaps throughout the contest. While Miami's talent level ultimately tilts the scoreboard in their favor, Texas Tech keeps the final margin well inside the touchdown-plus spread. Expect a hard-fought battle where the Red Raiders successfully execute their game plan to stay competitive until the final whistle. Ultimately, the Hurricanes do just enough to pull away late, sealing the win but failing to cover the demanding number.",
-                    "ou_analysis": "Both squads feature high-tempo offensive schemes designed to push the pace and maximize total possessions in open space. The favorable early-season weather conditions and dynamic playmakers on both sides point toward an extremely high-scoring environment. Consequently, these combined offensive capabilities will comfortably push the final score over the posted line.",
-                    "splits_and_direction": "Public betting splits estimate that roughly 62% of spread wagers are backing the Miami Hurricanes while the moneyline sees heavy home action at 75%, and the total leans 58% toward the over based on public tendencies. The spread has ticked up slightly from an opening of -7 to -7.5 at FanDuel, and the total has dipped marginally from 64.5 down to 63.5.",
-                    "display_text": "Analysis: The Miami Hurricanes enter this week 1 matchup with superior roster depth and home-field advantage to secure the outright victory. Texas Tech Red Raiders boasts an explosive offensive attack that will consistently exploit defensive gaps throughout the contest. While Miami's talent level ultimately tilts the scoreboard in their favor, Texas Tech keeps the final margin well inside the touchdown-plus spread. Expect a hard-fought battle where the Red Raiders successfully execute their game plan to stay competitive until the final whistle. Ultimately, the Hurricanes do just enough to pull away late, sealing the win but failing to cover the demanding number.\n\nOver Under: Both squads feature high-tempo offensive schemes designed to push the pace and maximize total possessions in open space. The favorable early-season weather conditions and dynamic playmakers on both sides point toward an extremely high-scoring environment. Consequently, these combined offensive capabilities will comfortably push the final score over the posted line.\n\nSplits: Public betting splits estimate that roughly 62% of spread wagers are backing the Miami Hurricanes while the moneyline sees heavy home action at 75%, and the total leans 58% toward the over based on public tendencies. The spread has ticked up slightly from an opening of -7 to -7.5 at FanDuel, and the total has dipped marginally from 64.5 down to 63.5.",
-                    "generated_at": "2026-12-18T17:33:27.433027+00:00",
-                    "odds_hash": "0d9e8c8958277dbb",
-                    "model": "gemini-3.5-flash-lite"
+                    "total_confidence": 70,
+                    "analysis": "Miami enters this matchup with a highly efficient offensive scheme that has consistently exploited defensive lapses in early-season play. Texas Tech struggles to maintain defensive discipline against high-tempo passing attacks, which plays directly into Miami's primary strength. While the Red Raiders possess a capable quarterback, their inability to sustain long drives against elite defensive fronts will limit their scoring potential. Miami's home-field advantage provides the necessary momentum to pull away in the second half of this contest. Consequently, the Hurricanes are well-positioned to win by double digits and comfortably cover the 7.5-point spread.",
+                    "ou_analysis": "Both teams currently operate at a high pace of play that prioritizes quick offensive snaps over clock management. The defensive units have shown vulnerability to explosive plays, suggesting that points will be scored in bunches throughout the game. Given these factors, the high-scoring nature of both programs makes the over the statistically sound selection.",
+                    "splits_and_direction": "Public betting splits currently favor Miami at 62% on the spread and 70% on the moneyline, with the total seeing 55% of handle on the over. The spread has remained steady at 7.5, while the moneyline has shifted slightly toward Miami and the total has seen minor fluctuations in juice across major books.",
+                    "display_text": "Analysis: Miami enters this matchup with a highly efficient offensive scheme that has consistently exploited defensive lapses in early-season play. Texas Tech struggles to maintain defensive discipline against high-tempo passing attacks, which plays directly into Miami's primary strength. While the Red Raiders possess a capable quarterback, their inability to sustain long drives against elite defensive fronts will limit their scoring potential. Miami's home-field advantage provides the necessary momentum to pull away in the second half of this contest. Consequently, the Hurricanes are well-positioned to win by double digits and comfortably cover the 7.5-point spread.\n\nOver Under: Both teams currently operate at a high pace of play that prioritizes quick offensive snaps over clock management. The defensive units have shown vulnerability to explosive plays, suggesting that points will be scored in bunches throughout the game. Given these factors, the high-scoring nature of both programs makes the over the statistically sound selection.\n\nSplits: Public betting splits currently favor Miami at 62% on the spread and 70% on the moneyline, with the total seeing 55% of handle on the over. The spread has remained steady at 7.5, while the moneyline has shifted slightly toward Miami and the total has seen minor fluctuations in juice across major books.",
+                    "generated_at": "2026-12-18T23:22:40.837361+00:00",
+                    "odds_hash": "5d49f89d6e7c3300",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -961,7 +877,7 @@
           "time_slots": [
             {
               "slot": "Morning",
-              "best_matchup_score": 74.9,
+              "best_matchup_score": 75.3,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -978,7 +894,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
                   "away_location": "App State",
-                  "matchup_score": 74.9,
+                  "matchup_score": 75.3,
                   "channel": "ESPN",
                   "venue": "Brooks Stadium (SC)",
                   "venue_location": "Conway, SC",
@@ -987,22 +903,22 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": 6.5,
-                          "american": -105
+                          "line": 7.0,
+                          "american": -112
                         },
                         "away": {
-                          "line": -6.5,
-                          "american": -115
+                          "line": -7.0,
+                          "american": -108
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 200
+                          "american": 210
                         },
                         "away": {
                           "line": null,
-                          "american": -245
+                          "american": -258
                         }
                       },
                       "total": {
@@ -1050,21 +966,21 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 36,
+                  "matchup_rank": 35,
                   "gemini_prediction": {
                     "winner": "App State Mountaineers",
                     "confidence": 78,
                     "ats_pick": "App State Mountaineers",
-                    "ats_confidence": 70,
+                    "ats_confidence": 65,
                     "total_pick": "Over",
-                    "total_confidence": 65,
-                    "analysis": "App State Mountaineers enter this Week 1 matchup with superior offensive efficiency and a more battle-tested roster for the 2026 season. Middle Tennessee Blue Raiders will struggle to contain the high-powered passing attack of the visitors throughout four quarters. The Mountaineers' offensive line has shown incredible cohesion in early 2026 practices, allowing them to control the line of scrimmage against a weaker Blue Raiders front seven. Defensively, App State is equipped to generate crucial stops and force turnovers that will widen the final margin. Ultimately, the road favorites have too many explosive playmakers and will comfortably cover the 6.5-point spread by the final whistle.",
-                    "ou_analysis": "Both teams feature up-tempo offensive philosophies designed to maximize possessions and push the pace early and often. The scoring environment should benefit from favorable early-season weather conditions and two suspect secondary units that allow plenty of explosive plays. Consequently, these combined offensive outputs will easily surpass the posted 51.5 total.",
-                    "splits_and_direction": "Based on public tendencies, approximately 68 percent of the spread bets are backing the favorite App State, while 60 percent of moneyline action has also flowed toward the Mountaineers. The spread has moved half a point upward from an opening of 6 to 6.5, and the total has ticked down slightly from an opener of 52 to 51.5 due to sharp early action on the under.",
-                    "display_text": "Analysis: App State Mountaineers enter this Week 1 matchup with superior offensive efficiency and a more battle-tested roster for the 2026 season. Middle Tennessee Blue Raiders will struggle to contain the high-powered passing attack of the visitors throughout four quarters. The Mountaineers' offensive line has shown incredible cohesion in early 2026 practices, allowing them to control the line of scrimmage against a weaker Blue Raiders front seven. Defensively, App State is equipped to generate crucial stops and force turnovers that will widen the final margin. Ultimately, the road favorites have too many explosive playmakers and will comfortably cover the 6.5-point spread by the final whistle.\n\nOver Under: Both teams feature up-tempo offensive philosophies designed to maximize possessions and push the pace early and often. The scoring environment should benefit from favorable early-season weather conditions and two suspect secondary units that allow plenty of explosive plays. Consequently, these combined offensive outputs will easily surpass the posted 51.5 total.\n\nSplits: Based on public tendencies, approximately 68 percent of the spread bets are backing the favorite App State, while 60 percent of moneyline action has also flowed toward the Mountaineers. The spread has moved half a point upward from an opening of 6 to 6.5, and the total has ticked down slightly from an opener of 52 to 51.5 due to sharp early action on the under.",
-                    "generated_at": "2026-12-17T20:20:21.215108+00:00",
-                    "odds_hash": "cf9fbdd21e88f3e7",
-                    "model": "gemini-3.5-flash-lite"
+                    "total_confidence": 60,
+                    "analysis": "The App State Mountaineers enter this matchup with a more cohesive offensive scheme that has proven effective in early 2026 game film. Middle Tennessee struggles to contain mobile quarterbacks, which will be a significant liability against the Mountaineers' balanced attack. While the Blue Raiders have home-field advantage, their defensive secondary has shown clear lapses in coverage during their season opener. App State's ability to sustain long drives will likely wear down the Middle Tennessee front seven as the game progresses into the fourth quarter. Consequently, the Mountaineers are positioned to win by double digits, comfortably covering the 6.5-point spread.",
+                    "ou_analysis": "Both teams have demonstrated a propensity for high-tempo offensive play calling that prioritizes quick snaps over clock management. The defensive units have struggled with tackling in space, which suggests that explosive plays will be a recurring theme throughout the contest. Given these factors, the game is expected to exceed the 51.5-point threshold as both offenses capitalize on defensive breakdowns.",
+                    "splits_and_direction": "Public betting volume currently favors the App State Mountaineers at approximately 68% for the spread and 75% for the moneyline, while the total is split nearly evenly at 52% for the Over. The spread has moved from 7 to 6.5 in favor of the home team, while the total has remained stagnant at 51.5 with minor adjustments to the juice.",
+                    "display_text": "Analysis: The App State Mountaineers enter this matchup with a more cohesive offensive scheme that has proven effective in early 2026 game film. Middle Tennessee struggles to contain mobile quarterbacks, which will be a significant liability against the Mountaineers' balanced attack. While the Blue Raiders have home-field advantage, their defensive secondary has shown clear lapses in coverage during their season opener. App State's ability to sustain long drives will likely wear down the Middle Tennessee front seven as the game progresses into the fourth quarter. Consequently, the Mountaineers are positioned to win by double digits, comfortably covering the 6.5-point spread.\n\nOver Under: Both teams have demonstrated a propensity for high-tempo offensive play calling that prioritizes quick snaps over clock management. The defensive units have struggled with tackling in space, which suggests that explosive plays will be a recurring theme throughout the contest. Given these factors, the game is expected to exceed the 51.5-point threshold as both offenses capitalize on defensive breakdowns.\n\nSplits: Public betting volume currently favors the App State Mountaineers at approximately 68% for the spread and 75% for the moneyline, while the total is split nearly evenly at 52% for the Over. The spread has moved from 7 to 6.5 in favor of the home team, while the total has remained stagnant at 51.5 with minor adjustments to the juice.",
+                    "generated_at": "2026-12-18T23:23:01.139579+00:00",
+                    "odds_hash": "600fcf9625000583",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -1072,7 +988,7 @@
             },
             {
               "slot": "Noon",
-              "best_matchup_score": 81.9,
+              "best_matchup_score": 81.7,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1089,7 +1005,7 @@
                   "away_record": "8-4",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
                   "away_location": "Western Michigan",
-                  "matchup_score": 81.9,
+                  "matchup_score": 81.7,
                   "channel": "ESPN",
                   "venue": "Albertsons Stadium",
                   "venue_location": "Boise, ID",
@@ -1109,21 +1025,21 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -470
+                          "american": -500
                         },
                         "away": {
                           "line": null,
-                          "american": 360
+                          "american": 380
                         }
                       },
                       "total": {
                         "over": {
                           "line": 56.5,
-                          "american": -108
+                          "american": -112
                         },
                         "under": {
                           "line": 56.5,
-                          "american": -112
+                          "american": -108
                         }
                       }
                     },
@@ -1161,20 +1077,20 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 40,
+                  "matchup_rank": 39,
                   "gemini_prediction": {
                     "winner": "Texas State Bobcats",
-                    "confidence": 82,
+                    "confidence": 78,
                     "ats_pick": "Western Michigan Broncos",
-                    "ats_confidence": 65,
+                    "ats_confidence": 62,
                     "total_pick": "Over",
-                    "total_confidence": 70,
-                    "analysis": "Texas State enters this matchup with a more explosive offensive scheme that has proven difficult for mid-major defenses to contain early in the season. Western Michigan possesses a resilient secondary that should limit the frequency of deep explosive plays throughout the contest. While the Bobcats remain the superior team in terms of raw efficiency, the 13.5-point spread is inflated by early-season public perception. The Broncos will likely maintain enough offensive rhythm to keep the final margin within single digits. Ultimately, Texas State secures the victory, but Western Michigan successfully covers the double-digit spread.",
-                    "ou_analysis": "Both teams feature high-tempo, no-huddle offensive styles that prioritize maximizing the total number of possessions per game. The defensive units for both squads have shown vulnerabilities in the red zone during the opening weeks of the 2026 season. These factors combine to create a high-scoring environment that comfortably pushes the final score past the posted total of 56.5.",
-                    "splits_and_direction": "Public betting splits currently favor Texas State at 68% on the spread and 75% on the moneyline, with the total seeing 60% of wagers on the Over. The spread has remained stable at 13.5 while the moneyline has shifted in favor of the Bobcats and the total has seen minor volatility between 55.5 and 56.5 across major books.",
-                    "display_text": "Analysis: Texas State enters this matchup with a more explosive offensive scheme that has proven difficult for mid-major defenses to contain early in the season. Western Michigan possesses a resilient secondary that should limit the frequency of deep explosive plays throughout the contest. While the Bobcats remain the superior team in terms of raw efficiency, the 13.5-point spread is inflated by early-season public perception. The Broncos will likely maintain enough offensive rhythm to keep the final margin within single digits. Ultimately, Texas State secures the victory, but Western Michigan successfully covers the double-digit spread.\n\nOver Under: Both teams feature high-tempo, no-huddle offensive styles that prioritize maximizing the total number of possessions per game. The defensive units for both squads have shown vulnerabilities in the red zone during the opening weeks of the 2026 season. These factors combine to create a high-scoring environment that comfortably pushes the final score past the posted total of 56.5.\n\nSplits: Public betting splits currently favor Texas State at 68% on the spread and 75% on the moneyline, with the total seeing 60% of wagers on the Over. The spread has remained stable at 13.5 while the moneyline has shifted in favor of the Bobcats and the total has seen minor volatility between 55.5 and 56.5 across major books.",
-                    "generated_at": "2026-12-18T03:50:06.623143+00:00",
-                    "odds_hash": "b76c94824c29d77a",
+                    "total_confidence": 55,
+                    "analysis": "Texas State enters this matchup with a more explosive offensive scheme that has proven difficult for mid-major defenses to contain early in the season. Western Michigan has shown resilience in its secondary, which should help prevent the Bobcats from pulling away by a wide margin. While Texas State is the superior team on paper, the 13.5-point spread is inflated based on early-season volatility. The Broncos will likely utilize a ball-control offense to keep the game within single digits for the majority of the contest. Ultimately, Texas State secures the victory, but Western Michigan does enough to cover the double-digit spread.",
+                    "ou_analysis": "The high-tempo offensive systems employed by both coaching staffs suggest a significant number of possessions throughout the game. Both teams have demonstrated defensive lapses in the red zone during their opening games, which typically leads to higher scoring outputs. Given the projected pace of play and the aggressive play-calling expected, the total should comfortably exceed the 55.5 to 56.5 range.",
+                    "splits_and_direction": "Approximately 65% of the public is backing Texas State to cover, while 70% of moneyline wagers are placed on the home favorite. The spread has remained steady at 13.5, the moneyline has shifted slightly toward Texas State, and the total has seen a minor downward adjustment from 56.5 to 55.5 at FanDuel.",
+                    "display_text": "Analysis: Texas State enters this matchup with a more explosive offensive scheme that has proven difficult for mid-major defenses to contain early in the season. Western Michigan has shown resilience in its secondary, which should help prevent the Bobcats from pulling away by a wide margin. While Texas State is the superior team on paper, the 13.5-point spread is inflated based on early-season volatility. The Broncos will likely utilize a ball-control offense to keep the game within single digits for the majority of the contest. Ultimately, Texas State secures the victory, but Western Michigan does enough to cover the double-digit spread.\n\nOver Under: The high-tempo offensive systems employed by both coaching staffs suggest a significant number of possessions throughout the game. Both teams have demonstrated defensive lapses in the red zone during their opening games, which typically leads to higher scoring outputs. Given the projected pace of play and the aggressive play-calling expected, the total should comfortably exceed the 55.5 to 56.5 range.\n\nSplits: Approximately 65% of the public is backing Texas State to cover, while 70% of moneyline wagers are placed on the home favorite. The spread has remained steady at 13.5, the moneyline has shifted slightly toward Texas State, and the total has seen a minor downward adjustment from 56.5 to 55.5 at FanDuel.",
+                    "generated_at": "2026-12-18T23:23:20.860436+00:00",
+                    "odds_hash": "2cc3d33c0a82f4ce",
                     "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
@@ -1190,7 +1106,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 69.4,
+              "best_matchup_score": 69.0,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1207,7 +1123,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
                   "away_location": "Delaware",
-                  "matchup_score": 69.4,
+                  "matchup_score": 69.0,
                   "channel": "ESPN",
                   "venue": "Juan Ramón Loubriel Stadium",
                   "venue_location": "Bayamon, Puerto Rico",
@@ -1217,11 +1133,11 @@
                       "spread": {
                         "home": {
                           "line": 3.0,
-                          "american": -115
+                          "american": -118
                         },
                         "away": {
                           "line": -3.0,
-                          "american": -105
+                          "american": -102
                         }
                       },
                       "moneyline": {
@@ -1249,21 +1165,21 @@
                       "spread": {
                         "home": {
                           "line": 3.5,
-                          "american": -120
+                          "american": -134
                         },
                         "away": {
                           "line": -3.5,
-                          "american": 100
+                          "american": 110
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 126
+                          "american": 116
                         },
                         "away": {
                           "line": null,
-                          "american": -152
+                          "american": -140
                         }
                       },
                       "total": {
@@ -1279,21 +1195,21 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 24,
+                  "matchup_rank": 23,
                   "gemini_prediction": {
-                    "winner": "Miami (OH) RedHawks",
-                    "confidence": 55,
-                    "ats_pick": "Miami (OH) RedHawks",
-                    "ats_confidence": 58,
+                    "winner": "Delaware Blue Hens",
+                    "confidence": 65,
+                    "ats_pick": "Delaware Blue Hens",
+                    "ats_confidence": 60,
                     "total_pick": "Over",
-                    "total_confidence": 52,
-                    "analysis": "This week one matchup features two competitive programs looking to start the 2026 campaign on a strong note. Delaware enters with an aggressive offensive scheme, but stepping up in class creates challenges on the road. Miami (OH) boasts a balanced roster that performs exceptionally well in home openers under their current coaching staff. The RedHawks have the edge in trench play, which should dictate the tempo and field position throughout the afternoon. Expect Miami (OH) to secure a hard-fought victory and cover the modest home spread.",
-                    "ou_analysis": "Both teams feature fast-paced offensive units that prefer to run an elevated number of plays per quarter. The scoring environment should benefit from favorable early-season weather conditions and potential secondary miscues typical of week one. Consequently, these combined offensive outputs will push the final tally just past the posted line of 55.5 points.",
-                    "splits_and_direction": "Based on early public tendencies, roughly 58 percent of spread bets are backing Delaware as the road underdog, while the moneyline has seen steady action on both sides. The spread has ticked up slightly from an opener of 3 to 3.5 at FanDuel, and the total has remained stable at 55.5.",
-                    "display_text": "Analysis: This week one matchup features two competitive programs looking to start the 2026 campaign on a strong note. Delaware enters with an aggressive offensive scheme, but stepping up in class creates challenges on the road. Miami (OH) boasts a balanced roster that performs exceptionally well in home openers under their current coaching staff. The RedHawks have the edge in trench play, which should dictate the tempo and field position throughout the afternoon. Expect Miami (OH) to secure a hard-fought victory and cover the modest home spread.\n\nOver Under: Both teams feature fast-paced offensive units that prefer to run an elevated number of plays per quarter. The scoring environment should benefit from favorable early-season weather conditions and potential secondary miscues typical of week one. Consequently, these combined offensive outputs will push the final tally just past the posted line of 55.5 points.\n\nSplits: Based on early public tendencies, roughly 58 percent of spread bets are backing Delaware as the road underdog, while the moneyline has seen steady action on both sides. The spread has ticked up slightly from an opener of 3 to 3.5 at FanDuel, and the total has remained stable at 55.5.",
-                    "generated_at": "2026-12-17T20:21:45.533586+00:00",
-                    "odds_hash": "c0980272860b96e6",
-                    "model": "gemini-3.5-flash-lite"
+                    "total_confidence": 55,
+                    "analysis": "Delaware enters this matchup with a more cohesive offensive unit that has shown superior efficiency in early 2026 red-zone opportunities. Miami (OH) has struggled to establish a consistent pass rush, which will allow the Blue Hens' quarterback to extend plays and find open receivers downfield. While the RedHawks benefit from home-field advantage, their secondary has been prone to giving up explosive plays against mobile signal callers. Delaware's defensive front has proven capable of stopping the run, forcing Miami (OH) into predictable passing situations. Consequently, the Blue Hens are positioned to control the tempo and secure a narrow victory that covers the current spread.",
+                    "ou_analysis": "Both teams have demonstrated a propensity for high-scoring affairs due to defensive lapses in the secondary and quick-strike offensive schemes. The projected pace of play is elevated, as both coaching staffs have prioritized aggressive play-calling in the opening weeks of the season. Given the lack of elite pass-rushing talent on either roster, the total is likely to exceed the posted 55.5 mark.",
+                    "splits_and_direction": "Public betting splits currently favor the home underdog Miami (OH) at approximately 58% on the spread, while moneyline action is split evenly between the two sides. The spread has moved from 3 to 3.5 at FanDuel, the moneyline has shifted slightly in favor of the Blue Hens, and the total has remained stagnant at 55.5.",
+                    "display_text": "Analysis: Delaware enters this matchup with a more cohesive offensive unit that has shown superior efficiency in early 2026 red-zone opportunities. Miami (OH) has struggled to establish a consistent pass rush, which will allow the Blue Hens' quarterback to extend plays and find open receivers downfield. While the RedHawks benefit from home-field advantage, their secondary has been prone to giving up explosive plays against mobile signal callers. Delaware's defensive front has proven capable of stopping the run, forcing Miami (OH) into predictable passing situations. Consequently, the Blue Hens are positioned to control the tempo and secure a narrow victory that covers the current spread.\n\nOver Under: Both teams have demonstrated a propensity for high-scoring affairs due to defensive lapses in the secondary and quick-strike offensive schemes. The projected pace of play is elevated, as both coaching staffs have prioritized aggressive play-calling in the opening weeks of the season. Given the lack of elite pass-rushing talent on either roster, the total is likely to exceed the posted 55.5 mark.\n\nSplits: Public betting splits currently favor the home underdog Miami (OH) at approximately 58% on the spread, while moneyline action is split evenly between the two sides. The spread has moved from 3 to 3.5 at FanDuel, the moneyline has shifted slightly in favor of the Blue Hens, and the total has remained stagnant at 55.5.",
+                    "generated_at": "2026-12-18T23:23:41.053194+00:00",
+                    "odds_hash": "19f761142e9d7c25",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -1412,7 +1328,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 59.8,
+              "best_matchup_score": 60.9,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1429,7 +1345,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
                   "away_location": "Arizona State",
-                  "matchup_score": 59.8,
+                  "matchup_score": 60.9,
                   "channel": "ESPN",
                   "venue": "Independence Stadium",
                   "venue_location": "Shreveport, LA",
@@ -1438,22 +1354,22 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -8.5,
-                          "american": -110
+                          "line": -9.5,
+                          "american": -108
                         },
                         "away": {
-                          "line": 8.5,
-                          "american": -110
+                          "line": 9.5,
+                          "american": -112
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -305
+                          "american": -325
                         },
                         "away": {
                           "line": null,
-                          "american": 245
+                          "american": 260
                         }
                       },
                       "total": {
@@ -1504,18 +1420,18 @@
                   "matchup_rank": 14,
                   "gemini_prediction": {
                     "winner": "Washington Huskies",
-                    "confidence": 68,
+                    "confidence": 78,
                     "ats_pick": "Arizona State Sun Devils",
-                    "ats_confidence": 62,
+                    "ats_confidence": 65,
                     "total_pick": "Under",
-                    "total_confidence": 55,
-                    "analysis": "Washington enters this matchup with a more cohesive offensive scheme that has proven effective in early 2026 play. Arizona State has shown flashes of defensive brilliance but struggles to maintain consistency against high-tempo passing attacks. While the Huskies are the superior team, the spread of 8.5 points at DraftKings is inflated given the Sun Devils' ability to control the clock. Arizona State will keep the game within a touchdown by utilizing their strong ground game to limit Washington's possessions. Consequently, the Huskies win a close contest, but the Sun Devils provide enough resistance to cover the spread.",
-                    "ou_analysis": "Both teams are currently prioritizing ball control and methodical drives over explosive, high-risk play-calling. The early season defensive metrics for both squads suggest a reluctance to surrender big plays, which will keep the scoring drives sustained but capped. We expect a grind-it-out game that falls just short of the 50.5-point threshold set by FanDuel.",
-                    "splits_and_direction": "Public betting is currently split 65% on Washington to cover and 70% on the Over, based on general market tendencies for home favorites. The spread has moved from 7.5 to 8.5 at DraftKings, while the total has shifted slightly downward from 50.5 to 49.5 as sharp money has trickled in on the Under.",
-                    "display_text": "Analysis: Washington enters this matchup with a more cohesive offensive scheme that has proven effective in early 2026 play. Arizona State has shown flashes of defensive brilliance but struggles to maintain consistency against high-tempo passing attacks. While the Huskies are the superior team, the spread of 8.5 points at DraftKings is inflated given the Sun Devils' ability to control the clock. Arizona State will keep the game within a touchdown by utilizing their strong ground game to limit Washington's possessions. Consequently, the Huskies win a close contest, but the Sun Devils provide enough resistance to cover the spread.\n\nOver Under: Both teams are currently prioritizing ball control and methodical drives over explosive, high-risk play-calling. The early season defensive metrics for both squads suggest a reluctance to surrender big plays, which will keep the scoring drives sustained but capped. We expect a grind-it-out game that falls just short of the 50.5-point threshold set by FanDuel.\n\nSplits: Public betting is currently split 65% on Washington to cover and 70% on the Over, based on general market tendencies for home favorites. The spread has moved from 7.5 to 8.5 at DraftKings, while the total has shifted slightly downward from 50.5 to 49.5 as sharp money has trickled in on the Under.",
-                    "generated_at": "2026-12-18T03:52:08.616055+00:00",
-                    "odds_hash": "4be43cf2c16874b9",
-                    "model": "gemini-3.1-flash-lite"
+                    "total_confidence": 60,
+                    "analysis": "The Washington Huskies enter this opening week matchup with significant home-field advantage and a more complete returning roster from the 2026 spring evaluations. Arizona State Sun Devils show flashes of explosive playmaking on the perimeter, but questions remain about their consistency in the trenches. Washington's defense should stifle the visiting ground game early, allowing the Huskies to build a steady lead. However, the generous spread ranging up to 9.5 points on DraftKings gives the visitors enough cushion to stay within single digits. Expect a hard-fought contest where Washington secures the victory outright, but Arizona State does enough late to cover the spread.",
+                    "ou_analysis": "Both teams feature methodical offensive pacing that limits overall possession counts in early-season matchups. Defensive adjustments are expected to dominate the flow, keeping explosive plays to a minimum in a tightly contested environment. Consequently, the game total should fall short of the consensus 49.5 to 50.5 range as both defenses dictate the tempo.",
+                    "splits_and_direction": "Based on public tendencies for opening week favorites, approximately 68 percent of spread bets and 75 percent of moneyline wagers are backing the home side. The spread has moved up from an open of -7.0 to sit between -7.5 and -9.5, while the total has ticked down slightly from an opening number of 51.5.",
+                    "display_text": "Analysis: The Washington Huskies enter this opening week matchup with significant home-field advantage and a more complete returning roster from the 2026 spring evaluations. Arizona State Sun Devils show flashes of explosive playmaking on the perimeter, but questions remain about their consistency in the trenches. Washington's defense should stifle the visiting ground game early, allowing the Huskies to build a steady lead. However, the generous spread ranging up to 9.5 points on DraftKings gives the visitors enough cushion to stay within single digits. Expect a hard-fought contest where Washington secures the victory outright, but Arizona State does enough late to cover the spread.\n\nOver Under: Both teams feature methodical offensive pacing that limits overall possession counts in early-season matchups. Defensive adjustments are expected to dominate the flow, keeping explosive plays to a minimum in a tightly contested environment. Consequently, the game total should fall short of the consensus 49.5 to 50.5 range as both defenses dictate the tempo.\n\nSplits: Based on public tendencies for opening week favorites, approximately 68 percent of spread bets and 75 percent of moneyline wagers are backing the home side. The spread has moved up from an open of -7.0 to sit between -7.5 and -9.5, while the total has ticked down slightly from an opening number of 51.5.",
+                    "generated_at": "2026-12-18T23:23:51.379214+00:00",
+                    "odds_hash": "8a31453ba2b42d78",
+                    "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -1530,7 +1446,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 57.4,
+              "best_matchup_score": 57.6,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1547,7 +1463,7 @@
                   "away_record": "9-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
                   "away_location": "Louisiana",
-                  "matchup_score": 57.4,
+                  "matchup_score": 57.6,
                   "channel": "ESPN",
                   "venue": "Caesars Superdome",
                   "venue_location": "New Orleans, LA",
@@ -1577,11 +1493,11 @@
                       "total": {
                         "over": {
                           "line": 49.5,
-                          "american": -108
+                          "american": -105
                         },
                         "under": {
                           "line": 49.5,
-                          "american": -112
+                          "american": -115
                         }
                       }
                     },
@@ -1622,18 +1538,18 @@
                   "matchup_rank": 13,
                   "gemini_prediction": {
                     "winner": "Louisiana Ragin' Cajuns",
-                    "confidence": 62,
-                    "ats_pick": "Jacksonville State Gamecocks",
-                    "ats_confidence": 58,
-                    "total_pick": "Over",
+                    "confidence": 68,
+                    "ats_pick": "Louisiana Ragin' Cajuns",
+                    "ats_confidence": 62,
+                    "total_pick": "Under",
                     "total_confidence": 55,
-                    "analysis": "The Louisiana Ragin' Cajuns enter this matchup with a more balanced roster early in the 2026 season. Jacksonville State presents a tough environment for a road opener, keeping the score remarkably close throughout four quarters. Louisiana's offensive efficiency ultimately paves the way for a narrow victory in the final minutes. However, the home underdogs possess enough offensive firepower to keep the final margin well within a single possession. Consequently, Jacksonville State covers the 3-point spread despite falling just short of the outright win.",
-                    "ou_analysis": "Both teams feature up-tempo offensive schemes that prioritize fast-paced play and limited huddles to exploit defensive mismatches. Early-season defensive adjustments and missed tackles should allow both quarterbacks to generate consistent big plays down the field. Given these scoring environments and porous early-season secondaries, the combined score comfortably surpasses the 48.5-point threshold.",
-                    "splits_and_direction": "Based on public tendencies, approximately 62% of spread and moneyline bets are backing the favorite Louisiana, while 58% of total wagers are currently leaning toward the Over. The spread has moved downward from an opening of 3 to 2.5 at FanDuel, and the total has ticked down slightly from 49.5 to 48.5 due to early sharp action on the under.",
-                    "display_text": "Analysis: The Louisiana Ragin' Cajuns enter this matchup with a more balanced roster early in the 2026 season. Jacksonville State presents a tough environment for a road opener, keeping the score remarkably close throughout four quarters. Louisiana's offensive efficiency ultimately paves the way for a narrow victory in the final minutes. However, the home underdogs possess enough offensive firepower to keep the final margin well within a single possession. Consequently, Jacksonville State covers the 3-point spread despite falling just short of the outright win.\n\nOver Under: Both teams feature up-tempo offensive schemes that prioritize fast-paced play and limited huddles to exploit defensive mismatches. Early-season defensive adjustments and missed tackles should allow both quarterbacks to generate consistent big plays down the field. Given these scoring environments and porous early-season secondaries, the combined score comfortably surpasses the 48.5-point threshold.\n\nSplits: Based on public tendencies, approximately 62% of spread and moneyline bets are backing the favorite Louisiana, while 58% of total wagers are currently leaning toward the Over. The spread has moved downward from an opening of 3 to 2.5 at FanDuel, and the total has ticked down slightly from 49.5 to 48.5 due to early sharp action on the under.",
-                    "generated_at": "2026-12-18T17:34:32.700445+00:00",
-                    "odds_hash": "0ca886c378129332",
-                    "model": "gemini-3.5-flash-lite"
+                    "analysis": "Louisiana enters this matchup with a more balanced offensive scheme that has proven effective in early 2026 game scripts. Jacksonville State has struggled with defensive consistency in their secondary, allowing high completion percentages to mobile quarterbacks. The Ragin' Cajuns possess a superior defensive front that should limit the Gamecocks' ability to establish a rhythm on the ground. While Jacksonville State benefits from home-field advantage, their lack of explosive playmakers makes it difficult to keep pace with Louisiana's scoring output. Louisiana should control the clock and secure a victory that covers the narrow spread offered by the books.",
+                    "ou_analysis": "Both teams have shown a preference for methodical, run-heavy offensive drives that bleed the clock throughout the first half. The defensive schemes deployed by both coordinators emphasize preventing big plays, which will likely lead to several stalled drives in the red zone. Consequently, the game is expected to fall short of the 49.5-point total as both offenses struggle to sustain high-tempo scoring drives.",
+                    "splits_and_direction": "Public betting splits are estimated at 58% on Louisiana for the spread and 65% on the moneyline, with the total seeing 55% of the handle on the Under. The spread has moved in favor of the Ragin' Cajuns, while the total has trended downward across major sportsbooks since the initial opening numbers were released.",
+                    "display_text": "Analysis: Louisiana enters this matchup with a more balanced offensive scheme that has proven effective in early 2026 game scripts. Jacksonville State has struggled with defensive consistency in their secondary, allowing high completion percentages to mobile quarterbacks. The Ragin' Cajuns possess a superior defensive front that should limit the Gamecocks' ability to establish a rhythm on the ground. While Jacksonville State benefits from home-field advantage, their lack of explosive playmakers makes it difficult to keep pace with Louisiana's scoring output. Louisiana should control the clock and secure a victory that covers the narrow spread offered by the books.\n\nOver Under: Both teams have shown a preference for methodical, run-heavy offensive drives that bleed the clock throughout the first half. The defensive schemes deployed by both coordinators emphasize preventing big plays, which will likely lead to several stalled drives in the red zone. Consequently, the game is expected to fall short of the 49.5-point total as both offenses struggle to sustain high-tempo scoring drives.\n\nSplits: Public betting splits are estimated at 58% on Louisiana for the spread and 65% on the moneyline, with the total seeing 55% of the handle on the Under. The spread has moved in favor of the Ragin' Cajuns, while the total has trended downward across major sportsbooks since the initial opening numbers were released.",
+                    "generated_at": "2026-12-18T23:24:11.615373+00:00",
+                    "odds_hash": "a42fd5e03cab54f5",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -1641,7 +1557,7 @@
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 65.4,
+              "best_matchup_score": 65.6,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1658,7 +1574,7 @@
                   "away_record": "11-2",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
                   "away_location": "UTSA",
-                  "matchup_score": 65.4,
+                  "matchup_score": 65.6,
                   "channel": "ESPN",
                   "venue": "Amon G. Carter Stadium",
                   "venue_location": "Fort Worth, TX",
@@ -1730,7 +1646,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 19,
+                  "matchup_rank": 18,
                   "gemini_prediction": {
                     "winner": "Air Force Falcons",
                     "confidence": 75,
@@ -1873,7 +1789,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
                   "away_location": "Stanford",
-                  "matchup_score": 68.6,
+                  "matchup_score": 68.2,
                   "channel": "CW",
                   "venue": "Snapdragon Stadium",
                   "venue_location": "San Diego, CA",
@@ -1883,11 +1799,11 @@
                       "spread": {
                         "home": {
                           "line": -2.5,
-                          "american": -105
+                          "american": -110
                         },
                         "away": {
                           "line": 2.5,
-                          "american": -115
+                          "american": -110
                         }
                       },
                       "moneyline": {
@@ -1945,7 +1861,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 23,
+                  "matchup_rank": 19,
                   "gemini_prediction": {
                     "winner": "Oregon State Beavers",
                     "confidence": 61,
@@ -1974,7 +1890,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 72.5,
+              "best_matchup_score": 71.9,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -1991,7 +1907,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
                   "away_location": "Wyoming",
-                  "matchup_score": 72.5,
+                  "matchup_score": 71.9,
                   "channel": "ESPN",
                   "venue": "University Stadium (NM)",
                   "venue_location": "Albuquerque, NM",
@@ -2063,7 +1979,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 31,
+                  "matchup_rank": 29,
                   "gemini_prediction": {
                     "winner": "Wyoming Cowboys",
                     "confidence": 60,
@@ -2085,7 +2001,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 71.3,
+              "best_matchup_score": 70.7,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2102,7 +2018,7 @@
                   "away_record": "6-7",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
                   "away_location": "San Diego State",
-                  "matchup_score": 71.3,
+                  "matchup_score": 70.7,
                   "channel": "ESPN",
                   "venue": "Clarence T.C. Ching Athletics Complex",
                   "venue_location": "Honolulu, HI",
@@ -2174,7 +2090,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 28,
+                  "matchup_rank": 24,
                   "gemini_prediction": {
                     "winner": "UNLV Rebels",
                     "confidence": 68,
@@ -2203,7 +2119,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 67.1,
+              "best_matchup_score": 68.2,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2220,7 +2136,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
                   "away_location": "Virginia",
-                  "matchup_score": 67.1,
+                  "matchup_score": 68.2,
                   "channel": "ABC",
                   "venue": "Yankee Stadium",
                   "venue_location": "Bronx, NY",
@@ -2229,54 +2145,54 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -1.5,
-                          "american": -112
+                          "line": -2.5,
+                          "american": -110
                         },
                         "away": {
-                          "line": 1.5,
-                          "american": -108
+                          "line": 2.5,
+                          "american": -110
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -125
+                          "american": -135
                         },
                         "away": {
                           "line": null,
-                          "american": 105
+                          "american": 114
                         }
                       },
                       "total": {
                         "over": {
                           "line": 43.5,
-                          "american": -105
+                          "american": -102
                         },
                         "under": {
                           "line": 43.5,
-                          "american": -115
+                          "american": -118
                         }
                       }
                     },
                     "fanduel": {
                       "spread": {
                         "home": {
-                          "line": -1.5,
-                          "american": -116
+                          "line": -2.5,
+                          "american": -110
                         },
                         "away": {
-                          "line": 1.5,
-                          "american": -104
+                          "line": 2.5,
+                          "american": -110
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -128
+                          "american": -137
                         },
                         "away": {
                           "line": null,
-                          "american": 106
+                          "american": 114
                         }
                       },
                       "total": {
@@ -2295,17 +2211,17 @@
                   "matchup_rank": 20,
                   "gemini_prediction": {
                     "winner": "Northwestern Wildcats",
-                    "confidence": 58,
+                    "confidence": 62,
                     "ats_pick": "Northwestern Wildcats",
-                    "ats_confidence": 52,
+                    "ats_confidence": 55,
                     "total_pick": "Under",
                     "total_confidence": 60,
-                    "analysis": "Northwestern enters the 2026 season opener with a more cohesive defensive unit that excels at limiting explosive plays in the secondary. Virginia's offense remains in a state of transition as they integrate new personnel into their offensive line rotation. The Wildcats' home-field advantage provides the necessary edge to control the line of scrimmage during critical third-down situations. While the Cavaliers possess a dynamic quarterback, their inability to sustain long drives will likely prove costly against a disciplined Northwestern front. Consequently, the Wildcats are positioned to secure a narrow victory that clears the slim 1.5-point spread.",
-                    "ou_analysis": "Both teams are expected to prioritize ball control and methodical offensive schemes to minimize early-season turnover risks. The defensive-minded nature of both coaching staffs suggests a low-possession game that will struggle to reach the 43.5-point threshold. Expect a grind-it-out atmosphere where red-zone efficiency becomes the primary factor in keeping the final score well below the projected total.",
-                    "splits_and_direction": "Public betting splits are estimated at 55% on Northwestern to cover the spread and 60% on the Under, reflecting a cautious approach to the season opener. The spread has remained stable at -1.5, while the moneyline has shifted slightly toward Northwestern and the total has seen minor downward pressure from the opening 43.5 line.",
-                    "display_text": "Analysis: Northwestern enters the 2026 season opener with a more cohesive defensive unit that excels at limiting explosive plays in the secondary. Virginia's offense remains in a state of transition as they integrate new personnel into their offensive line rotation. The Wildcats' home-field advantage provides the necessary edge to control the line of scrimmage during critical third-down situations. While the Cavaliers possess a dynamic quarterback, their inability to sustain long drives will likely prove costly against a disciplined Northwestern front. Consequently, the Wildcats are positioned to secure a narrow victory that clears the slim 1.5-point spread.\n\nOver Under: Both teams are expected to prioritize ball control and methodical offensive schemes to minimize early-season turnover risks. The defensive-minded nature of both coaching staffs suggests a low-possession game that will struggle to reach the 43.5-point threshold. Expect a grind-it-out atmosphere where red-zone efficiency becomes the primary factor in keeping the final score well below the projected total.\n\nSplits: Public betting splits are estimated at 55% on Northwestern to cover the spread and 60% on the Under, reflecting a cautious approach to the season opener. The spread has remained stable at -1.5, while the moneyline has shifted slightly toward Northwestern and the total has seen minor downward pressure from the opening 43.5 line.",
-                    "generated_at": "2026-12-18T03:53:38.373651+00:00",
-                    "odds_hash": "61ba001855ad5812",
+                    "analysis": "Northwestern enters this matchup with a more disciplined defensive front that has stifled early-season rushing attacks. Virginia has struggled with offensive consistency and turnover issues during their opening games of the 2026 campaign. The Wildcats' home-field advantage provides a crucial boost in a game expected to be decided by a single possession. While the Cavaliers possess a talented receiving corps, their inability to sustain drives against high-pressure schemes will limit their scoring potential. Consequently, Northwestern is positioned to secure a narrow victory that covers the current 2.5-point spread.",
+                    "ou_analysis": "Both teams have demonstrated a preference for methodical, run-heavy offensive sets that significantly reduce the total number of possessions in the game. The defensive units have prioritized limiting explosive plays, which forces opponents to execute long, time-consuming drives that rarely result in quick points. Given these tactical approaches and the early-season rust, the game is projected to fall comfortably below the 43.5-point threshold.",
+                    "splits_and_direction": "Approximately 58% of the public is backing Northwestern on the spread and moneyline, while 55% of the total handle is leaning toward the Under. The spread has remained steady at -2.5, though the moneyline has seen slight movement toward the Wildcats and the total has remained stagnant at 43.5.",
+                    "display_text": "Analysis: Northwestern enters this matchup with a more disciplined defensive front that has stifled early-season rushing attacks. Virginia has struggled with offensive consistency and turnover issues during their opening games of the 2026 campaign. The Wildcats' home-field advantage provides a crucial boost in a game expected to be decided by a single possession. While the Cavaliers possess a talented receiving corps, their inability to sustain drives against high-pressure schemes will limit their scoring potential. Consequently, Northwestern is positioned to secure a narrow victory that covers the current 2.5-point spread.\n\nOver Under: Both teams have demonstrated a preference for methodical, run-heavy offensive sets that significantly reduce the total number of possessions in the game. The defensive units have prioritized limiting explosive plays, which forces opponents to execute long, time-consuming drives that rarely result in quick points. Given these tactical approaches and the early-season rust, the game is projected to fall comfortably below the 43.5-point threshold.\n\nSplits: Approximately 58% of the public is backing Northwestern on the spread and moneyline, while 55% of the total handle is leaning toward the Under. The spread has remained steady at -2.5, though the moneyline has seen slight movement toward the Wildcats and the total has remained stagnant at 43.5.",
+                    "generated_at": "2026-12-18T23:24:30.852128+00:00",
+                    "odds_hash": "4269f3c312bf26e6",
                     "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
@@ -2324,7 +2240,7 @@
                   "away_record": "9-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
                   "away_location": "James Madison",
-                  "matchup_score": 71.6,
+                  "matchup_score": 71.4,
                   "channel": "ESPN",
                   "venue": "Fenway Park",
                   "venue_location": "Boston, MA",
@@ -2396,7 +2312,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 29,
+                  "matchup_rank": 28,
                   "gemini_prediction": {
                     "winner": "James Madison Dukes",
                     "confidence": 65,
@@ -2418,7 +2334,7 @@
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 74.1,
+              "best_matchup_score": 73.5,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2435,7 +2351,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
                   "away_location": "Marshall",
-                  "matchup_score": 74.1,
+                  "matchup_score": 73.5,
                   "channel": "ESPN",
                   "venue": "Hancock Whitney Stadium",
                   "venue_location": "Mobile, AL",
@@ -2507,7 +2423,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 35,
+                  "matchup_rank": 34,
                   "gemini_prediction": {
                     "winner": "Marshall Thundering Herd",
                     "confidence": 68,
@@ -2539,7 +2455,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
                   "away_location": "Illinois",
-                  "matchup_score": 82.6,
+                  "matchup_score": 81.8,
                   "channel": "ABC",
                   "venue": "Bank of America Stadium",
                   "venue_location": "Charlotte, NC",
@@ -2611,7 +2527,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 41,
+                  "matchup_rank": 40,
                   "gemini_prediction": {
                     "winner": "North Carolina Tar Heels",
                     "confidence": 65,
@@ -2633,7 +2549,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 77.1,
+              "best_matchup_score": 76.4,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2650,7 +2566,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
                   "away_location": "Minnesota",
-                  "matchup_score": 77.1,
+                  "matchup_score": 76.4,
                   "channel": "ABC",
                   "venue": "Mountain America Stadium",
                   "venue_location": "Tempe, AZ",
@@ -2722,7 +2638,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 37,
+                  "matchup_rank": 36,
                   "gemini_prediction": {
                     "winner": "UCF Knights",
                     "confidence": 68,
@@ -2751,7 +2667,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 72.5,
+              "best_matchup_score": 71.9,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2768,7 +2684,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
                   "away_location": "Army",
-                  "matchup_score": 72.5,
+                  "matchup_score": 71.9,
                   "channel": "ESPN",
                   "venue": "Navy-Marine Corps Memorial Stadium",
                   "venue_location": "Annapolis, MD",
@@ -2788,11 +2704,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -155
+                          "american": -148
                         },
                         "away": {
                           "line": null,
-                          "american": 130
+                          "american": 124
                         }
                       },
                       "total": {
@@ -2840,21 +2756,21 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 32,
+                  "matchup_rank": 30,
                   "gemini_prediction": {
                     "winner": "Virginia Tech Hokies",
-                    "confidence": 65,
+                    "confidence": 68,
                     "ats_pick": "Virginia Tech Hokies",
-                    "ats_confidence": 60,
-                    "total_pick": "Over",
+                    "ats_confidence": 62,
+                    "total_pick": "Under",
                     "total_confidence": 55,
-                    "analysis": "Virginia Tech enters this early-season matchup with superior roster depth and home-field advantage against the triple-option attack of Army. The Hokies' defensive front has shown strong preparation in stopping run-heavy schemes during the current campaign. Army will undoubtedly control stretches of the clock with its methodical ground game, but sustaining long drives against a disciplined ACC defense proves difficult. Virginia Tech's offensive playmakers should generate enough explosive plays through the air to establish a lead. Ultimately, the Hokies manage to cover the 2.5-point spread by executing efficiently in critical red-zone opportunities.",
-                    "ou_analysis": "While Army's deliberate offensive pace usually suppresses overall game possessions, the scoring environment features enough efficiency to push past the number. Virginia Tech's quick-strike capability on the perimeter complements Army's clock-draining drives to accumulate points at a steady rate. Consequently, both teams surpass expectations in converting crucial third downs, pushing the combined score just over the 49.5 total.",
-                    "splits_and_direction": "Based on current public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the underdog Army Black Knights due to their reliable rushing identity. The spread has ticked down slightly from -3 to -2.5 in favor of Virginia Tech, while the total has remained steady at 49.5 since opening.",
-                    "display_text": "Analysis: Virginia Tech enters this early-season matchup with superior roster depth and home-field advantage against the triple-option attack of Army. The Hokies' defensive front has shown strong preparation in stopping run-heavy schemes during the current campaign. Army will undoubtedly control stretches of the clock with its methodical ground game, but sustaining long drives against a disciplined ACC defense proves difficult. Virginia Tech's offensive playmakers should generate enough explosive plays through the air to establish a lead. Ultimately, the Hokies manage to cover the 2.5-point spread by executing efficiently in critical red-zone opportunities.\n\nOver Under: While Army's deliberate offensive pace usually suppresses overall game possessions, the scoring environment features enough efficiency to push past the number. Virginia Tech's quick-strike capability on the perimeter complements Army's clock-draining drives to accumulate points at a steady rate. Consequently, both teams surpass expectations in converting crucial third downs, pushing the combined score just over the 49.5 total.\n\nSplits: Based on current public tendencies, roughly 58 percent of spread bets and 62 percent of moneyline wagers are backing the underdog Army Black Knights due to their reliable rushing identity. The spread has ticked down slightly from -3 to -2.5 in favor of Virginia Tech, while the total has remained steady at 49.5 since opening.",
-                    "generated_at": "2026-12-17T20:25:43.766018+00:00",
-                    "odds_hash": "9b054a7278e22495",
-                    "model": "gemini-3.5-flash-lite"
+                    "analysis": "Virginia Tech enters this matchup with a more balanced offensive scheme that should effectively neutralize Army's defensive front. While Army's triple-option variant remains disciplined, the Hokies' defensive speed is better equipped to handle perimeter threats than in previous years. Virginia Tech's home-field advantage provides a critical boost in early-season execution and communication. The Hokies' ability to sustain drives will keep the Army offense on the sideline for extended periods. Consequently, Virginia Tech should cover the narrow 2.5-point spread by maintaining possession and scoring consistently throughout the game.",
+                    "ou_analysis": "Army's methodical, run-heavy approach naturally limits the total number of possessions available for both teams. Virginia Tech will likely prioritize a conservative game plan to avoid turnovers against a disciplined service academy defense. These factors combine to create a low-scoring environment that makes the under a high-probability outcome.",
+                    "splits_and_direction": "Public betting currently favors Virginia Tech on the moneyline at approximately 65%, while the spread action is split nearly 50/50. The spread has remained steady at -2.5, though the moneyline has seen slight movement in favor of the Hokies as the kickoff approaches.",
+                    "display_text": "Analysis: Virginia Tech enters this matchup with a more balanced offensive scheme that should effectively neutralize Army's defensive front. While Army's triple-option variant remains disciplined, the Hokies' defensive speed is better equipped to handle perimeter threats than in previous years. Virginia Tech's home-field advantage provides a critical boost in early-season execution and communication. The Hokies' ability to sustain drives will keep the Army offense on the sideline for extended periods. Consequently, Virginia Tech should cover the narrow 2.5-point spread by maintaining possession and scoring consistently throughout the game.\n\nOver Under: Army's methodical, run-heavy approach naturally limits the total number of possessions available for both teams. Virginia Tech will likely prioritize a conservative game plan to avoid turnovers against a disciplined service academy defense. These factors combine to create a low-scoring environment that makes the under a high-probability outcome.\n\nSplits: Public betting currently favors Virginia Tech on the moneyline at approximately 65%, while the spread action is split nearly 50/50. The spread has remained steady at -2.5, though the moneyline has seen slight movement in favor of the Hokies as the kickoff approaches.",
+                    "generated_at": "2026-12-18T23:24:51.145064+00:00",
+                    "odds_hash": "b29132e21f2b62c3",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -2980,7 +2896,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 91.2,
+              "best_matchup_score": 90.7,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -2997,7 +2913,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
                   "away_location": "East Carolina",
-                  "matchup_score": 91.2,
+                  "matchup_score": 90.7,
                   "channel": "ESPN",
                   "venue": "Protective Stadium",
                   "venue_location": "Birmingham, AL",
@@ -3069,7 +2985,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 43,
+                  "matchup_rank": 42,
                   "gemini_prediction": {
                     "winner": "South Carolina Gamecocks",
                     "confidence": 88,
@@ -3202,7 +3118,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 23.0,
+              "best_matchup_score": 23.2,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -3219,7 +3135,7 @@
                   "away_record": "9-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
                   "away_location": "Houston",
-                  "matchup_score": 23.0,
+                  "matchup_score": 23.2,
                   "channel": "ESPN",
                   "venue": "Alamodome",
                   "venue_location": "San Antonio, TX",
@@ -3431,7 +3347,7 @@
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 64.7,
+              "best_matchup_score": 64.5,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -3448,7 +3364,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
                   "away_location": "Penn State",
-                  "matchup_score": 64.7,
+                  "matchup_score": 64.5,
                   "channel": "ESPN",
                   "venue": "Nissan Stadium",
                   "venue_location": "Nashville, TN",
@@ -3520,7 +3436,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 18,
+                  "matchup_rank": 17,
                   "gemini_prediction": {
                     "winner": "Kentucky Wildcats",
                     "confidence": 56,
@@ -3591,7 +3507,7 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 44.8,
+              "best_matchup_score": 44.6,
               "pick_reason": "nebraska",
               "games": [
                 {
@@ -3608,7 +3524,7 @@
                   "away_record": "7-5",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
                   "away_location": "SMU",
-                  "matchup_score": 44.8,
+                  "matchup_score": 44.6,
                   "channel": "CBS",
                   "venue": "Sun Bowl",
                   "venue_location": "El Paso, TX",
@@ -3712,7 +3628,7 @@
                   "away_record": "8-4",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
                   "away_location": "Florida",
-                  "matchup_score": 45.9,
+                  "matchup_score": 45.7,
                   "channel": "ESPN",
                   "venue": "Raymond James Stadium",
                   "venue_location": "Tampa, FL",
@@ -3806,7 +3722,7 @@
             },
             {
               "slot": "Afternoon",
-              "best_matchup_score": 19.9,
+              "best_matchup_score": 20.1,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -3823,7 +3739,7 @@
                   "away_record": "9-3",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
                   "away_location": "USC",
-                  "matchup_score": 19.9,
+                  "matchup_score": 20.1,
                   "channel": "ESPN",
                   "venue": "Allegiant Stadium",
                   "venue_location": "Las Vegas, NV",
@@ -3917,7 +3833,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 73.3,
+              "best_matchup_score": 72.7,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -3934,7 +3850,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
                   "away_location": "Baylor",
-                  "matchup_score": 73.3,
+                  "matchup_score": 72.7,
                   "channel": "ESPN",
                   "venue": "Reliant Stadium",
                   "venue_location": "Houston, TX",
@@ -4006,7 +3922,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 34,
+                  "matchup_rank": 33,
                   "gemini_prediction": {
                     "winner": "Missouri Tigers",
                     "confidence": 68,
@@ -4105,7 +4021,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 30,
+                  "matchup_rank": 31,
                   "is_slot_pick": false
                 },
                 {
@@ -4140,7 +4056,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 33,
+                  "matchup_rank": 32,
                   "is_slot_pick": false
                 }
               ]
@@ -4181,21 +4097,21 @@
                       "spread": {
                         "home": {
                           "line": 3.0,
-                          "american": -105
+                          "american": -108
                         },
                         "away": {
                           "line": -3.0,
-                          "american": -115
+                          "american": -112
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 145
+                          "american": 140
                         },
                         "away": {
                           "line": null,
-                          "american": -175
+                          "american": -166
                         }
                       },
                       "total": {
@@ -4247,17 +4163,17 @@
                   "gemini_prediction": {
                     "winner": "Oklahoma Sooners",
                     "confidence": 68,
-                    "ats_pick": "Wisconsin Badgers",
+                    "ats_pick": "Oklahoma Sooners",
                     "ats_confidence": 62,
                     "total_pick": "Under",
-                    "total_confidence": 65,
-                    "analysis": "The Oklahoma Sooners enter this early-season contest boasting a more explosive offensive attack that should ultimately secure an outright victory on the road. However, the Wisconsin Badgers feature a disciplined, physical brand of football that will keep them within a field goal throughout the afternoon. Playing in Madison presents a notoriously hostile environment that will neutralize some of Oklahoma's typical offensive rhythm. Wisconsin's defense is stout enough to stifle the Sooners' red-zone opportunities and keep the game uncomfortably close. Consequently, while Oklahoma does enough to win outright, the Badgers comfortably cover the 3.5-point spread at home.",
-                    "ou_analysis": "Both teams display conservative offensive pacing and rely heavily on establishing the run game, which naturally bleeds significant clock. The defensive units for both Oklahoma and Wisconsin have shown exceptional strength in the early weeks of the 2026 campaign, limiting big plays in the secondary. Given these factors and the low posted total of 37.5, the game projects to be a defensive struggle that comfortably falls under the number.",
-                    "splits_and_direction": "Based on public tendencies, approximately 65% of spread and moneyline bets are backing the favored Oklahoma Sooners on the road. Meanwhile, the point spread has ticked up slightly from an opening number of 3 to 3.5 at FanDuel, while the total has remained stagnant at 37.5.",
-                    "display_text": "Analysis: The Oklahoma Sooners enter this early-season contest boasting a more explosive offensive attack that should ultimately secure an outright victory on the road. However, the Wisconsin Badgers feature a disciplined, physical brand of football that will keep them within a field goal throughout the afternoon. Playing in Madison presents a notoriously hostile environment that will neutralize some of Oklahoma's typical offensive rhythm. Wisconsin's defense is stout enough to stifle the Sooners' red-zone opportunities and keep the game uncomfortably close. Consequently, while Oklahoma does enough to win outright, the Badgers comfortably cover the 3.5-point spread at home.\n\nOver Under: Both teams display conservative offensive pacing and rely heavily on establishing the run game, which naturally bleeds significant clock. The defensive units for both Oklahoma and Wisconsin have shown exceptional strength in the early weeks of the 2026 campaign, limiting big plays in the secondary. Given these factors and the low posted total of 37.5, the game projects to be a defensive struggle that comfortably falls under the number.\n\nSplits: Based on public tendencies, approximately 65% of spread and moneyline bets are backing the favored Oklahoma Sooners on the road. Meanwhile, the point spread has ticked up slightly from an opening number of 3 to 3.5 at FanDuel, while the total has remained stagnant at 37.5.",
-                    "generated_at": "2026-12-18T17:36:08.165327+00:00",
-                    "odds_hash": "8ea3b43fb51e2838",
-                    "model": "gemini-3.5-flash-lite"
+                    "total_confidence": 75,
+                    "analysis": "The Oklahoma Sooners enter this matchup with a more explosive offensive scheme that has proven difficult for early-season defenses to contain. Wisconsin struggles to generate consistent pressure on the quarterback, which will allow the Sooners to methodically move the chains throughout the game. While Wisconsin plays a disciplined brand of football, their lack of dynamic playmakers limits their ability to keep pace with a high-scoring opponent. Oklahoma's defensive front has shown significant improvement in stopping the run, forcing the Badgers into predictable passing situations. Consequently, the Sooners should secure a victory that exceeds the narrow margin set by the oddsmakers.",
+                    "ou_analysis": "Both teams prioritize ball control and clock management, which significantly limits the total number of possessions in the game. The defensive schemes for both programs focus on preventing explosive plays, leading to long, grinding drives that rarely result in quick touchdowns. Given the conservative nature of the play-calling expected from both coaching staffs, the final score is unlikely to threaten the low total of 37.5.",
+                    "splits_and_direction": "Public betting splits currently favor the Oklahoma Sooners with approximately 65 percent of the moneyline handle and 60 percent of the spread action. The spread has moved from an opening of 3 to 3.5 at some books, while the total has remained stagnant at 37.5 as sharp money remains split on the low number.",
+                    "display_text": "Analysis: The Oklahoma Sooners enter this matchup with a more explosive offensive scheme that has proven difficult for early-season defenses to contain. Wisconsin struggles to generate consistent pressure on the quarterback, which will allow the Sooners to methodically move the chains throughout the game. While Wisconsin plays a disciplined brand of football, their lack of dynamic playmakers limits their ability to keep pace with a high-scoring opponent. Oklahoma's defensive front has shown significant improvement in stopping the run, forcing the Badgers into predictable passing situations. Consequently, the Sooners should secure a victory that exceeds the narrow margin set by the oddsmakers.\n\nOver Under: Both teams prioritize ball control and clock management, which significantly limits the total number of possessions in the game. The defensive schemes for both programs focus on preventing explosive plays, leading to long, grinding drives that rarely result in quick touchdowns. Given the conservative nature of the play-calling expected from both coaching staffs, the final score is unlikely to threaten the low total of 37.5.\n\nSplits: Public betting splits currently favor the Oklahoma Sooners with approximately 65 percent of the moneyline handle and 60 percent of the spread action. The spread has moved from an opening of 3 to 3.5 at some books, while the total has remained stagnant at 37.5 as sharp money remains split on the low number.",
+                    "generated_at": "2026-12-18T23:25:11.710562+00:00",
+                    "odds_hash": "7f7c61f293fe3c16",
+                    "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
                 }
@@ -4480,7 +4396,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 79.5,
+              "best_matchup_score": 78.9,
               "pick_reason": "matchup_score",
               "games": [
                 {
@@ -4497,7 +4413,7 @@
                   "away_record": "6-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
                   "away_location": "Iowa State",
-                  "matchup_score": 79.5,
+                  "matchup_score": 78.9,
                   "channel": "ABC",
                   "venue": "Simmons Bank Liberty Stadium",
                   "venue_location": "Memphis, TN",
@@ -4507,31 +4423,31 @@
                       "spread": {
                         "home": {
                           "line": -7.0,
-                          "american": -110
+                          "american": -112
                         },
                         "away": {
                           "line": 7.0,
-                          "american": -110
+                          "american": -108
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -258
+                          "american": -270
                         },
                         "away": {
                           "line": null,
-                          "american": 210
+                          "american": 220
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 51.5,
-                          "american": -115
+                          "line": 52.5,
+                          "american": -108
                         },
                         "under": {
-                          "line": 51.5,
-                          "american": -105
+                          "line": 52.5,
+                          "american": -112
                         }
                       }
                     },
@@ -4569,20 +4485,20 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 39,
+                  "matchup_rank": 38,
                   "gemini_prediction": {
                     "winner": "LSU Tigers",
                     "confidence": 78,
                     "ats_pick": "LSU Tigers",
-                    "ats_confidence": 62,
-                    "total_pick": "Over",
-                    "total_confidence": 55,
-                    "analysis": "LSU Tigers utilize a high-octane passing attack that consistently exploits defensive secondary gaps during the early 2026 season. Iowa State Cyclones struggle to maintain offensive rhythm against elite SEC defensive fronts, leading to significant turnover risks in hostile environments. While the Cyclones possess a disciplined coaching staff, the talent disparity in the trenches heavily favors the home team. LSU Tigers maintain superior depth across both lines of scrimmage, ensuring they control the clock and field position throughout the contest. Consequently, the Tigers are positioned to win by a margin that exceeds the current 6.5-point spread.",
-                    "ou_analysis": "The game features two offenses that prioritize tempo, which should lead to a high number of total possessions. Both teams have shown vulnerabilities in their secondary coverage during the opening weeks of the 2026 campaign. Expect a high-scoring affair as both quarterbacks capitalize on quick-strike opportunities to push the final score past the 52.5-point threshold.",
-                    "splits_and_direction": "Public betting splits are estimated at 65% on LSU Tigers for the spread and 70% on the Over, reflecting strong confidence in the home favorite. The spread has moved from 7 to 6.5, the moneyline has shifted toward the Tigers, and the total has climbed from 51.5 to 52.5 due to heavy early action on the Over.",
-                    "display_text": "Analysis: LSU Tigers utilize a high-octane passing attack that consistently exploits defensive secondary gaps during the early 2026 season. Iowa State Cyclones struggle to maintain offensive rhythm against elite SEC defensive fronts, leading to significant turnover risks in hostile environments. While the Cyclones possess a disciplined coaching staff, the talent disparity in the trenches heavily favors the home team. LSU Tigers maintain superior depth across both lines of scrimmage, ensuring they control the clock and field position throughout the contest. Consequently, the Tigers are positioned to win by a margin that exceeds the current 6.5-point spread.\n\nOver Under: The game features two offenses that prioritize tempo, which should lead to a high number of total possessions. Both teams have shown vulnerabilities in their secondary coverage during the opening weeks of the 2026 campaign. Expect a high-scoring affair as both quarterbacks capitalize on quick-strike opportunities to push the final score past the 52.5-point threshold.\n\nSplits: Public betting splits are estimated at 65% on LSU Tigers for the spread and 70% on the Over, reflecting strong confidence in the home favorite. The spread has moved from 7 to 6.5, the moneyline has shifted toward the Tigers, and the total has climbed from 51.5 to 52.5 due to heavy early action on the Over.",
-                    "generated_at": "2026-12-18T03:57:42.820966+00:00",
-                    "odds_hash": "0c3b4527af2a3044",
+                    "ats_confidence": 65,
+                    "total_pick": "Under",
+                    "total_confidence": 60,
+                    "analysis": "LSU Tigers enter this matchup with a significantly more explosive offensive scheme that has proven difficult for early-season opponents to contain. Iowa State Cyclones rely heavily on a methodical, clock-draining approach that struggles to keep pace when facing high-caliber SEC defensive fronts. While the Cyclones possess a disciplined secondary, the sheer athleticism of the LSU receiving corps creates mismatches that will inevitably lead to scoring drives. The home-field advantage in Baton Rouge provides a distinct psychological edge that often forces visiting teams into critical early-game errors. Consequently, LSU is positioned to win by double digits, comfortably covering the 6.5-point spread.",
+                    "ou_analysis": "The game features a clash between LSU's high-tempo attack and Iowa State's preference for a slow, possession-based style of play. Defensive adjustments in the first week of the 2026 season have prioritized limiting explosive plays, which will likely suppress the total score. Given the expected efficiency of both defenses in the red zone, the game will fall short of the 52.5-point threshold.",
+                    "splits_and_direction": "Public betting data suggests 62% of wagers are backing LSU on the spread and 70% are on the LSU moneyline, with the total seeing 55% of the handle on the under. The spread has shifted from 7 to 6.5, the moneyline has tightened slightly toward the favorite, and the total has remained stagnant at 52.5 despite minor fluctuations in juice.",
+                    "display_text": "Analysis: LSU Tigers enter this matchup with a significantly more explosive offensive scheme that has proven difficult for early-season opponents to contain. Iowa State Cyclones rely heavily on a methodical, clock-draining approach that struggles to keep pace when facing high-caliber SEC defensive fronts. While the Cyclones possess a disciplined secondary, the sheer athleticism of the LSU receiving corps creates mismatches that will inevitably lead to scoring drives. The home-field advantage in Baton Rouge provides a distinct psychological edge that often forces visiting teams into critical early-game errors. Consequently, LSU is positioned to win by double digits, comfortably covering the 6.5-point spread.\n\nOver Under: The game features a clash between LSU's high-tempo attack and Iowa State's preference for a slow, possession-based style of play. Defensive adjustments in the first week of the 2026 season have prioritized limiting explosive plays, which will likely suppress the total score. Given the expected efficiency of both defenses in the red zone, the game will fall short of the 52.5-point threshold.\n\nSplits: Public betting data suggests 62% of wagers are backing LSU on the spread and 70% are on the LSU moneyline, with the total seeing 55% of the handle on the under. The spread has shifted from 7 to 6.5, the moneyline has tightened slightly toward the favorite, and the total has remained stagnant at 52.5 despite minor fluctuations in juice.",
+                    "generated_at": "2026-12-18T23:25:31.053771+00:00",
+                    "odds_hash": "a2d29866ca802a0d",
                     "model": "gemini-3.1-flash-lite"
                   },
                   "is_slot_pick": true
@@ -4633,7 +4549,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 45,
+                  "matchup_rank": 44,
                   "is_slot_pick": true
                 }
               ]
@@ -4682,7 +4598,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 46,
+                  "matchup_rank": 45,
                   "is_slot_pick": true
                 }
               ]
@@ -4731,7 +4647,7 @@
                     }
                   },
                   "is_nebraska": false,
-                  "matchup_rank": 47,
+                  "matchup_rank": 46,
                   "is_slot_pick": true
                 }
               ]
