@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:16:04.499135+00:00",
+  "generated_at": "2026-12-24T05:18:22.349610+00:00",
   "season": 2026,
   "display_timezone": "America/Chicago",
   "weeks": [
@@ -51503,7 +51503,7 @@
           "time_slots": [
             {
               "slot": "Prime Time",
-              "best_matchup_score": 14.1,
+              "best_matchup_score": 12.5,
               "pick_reason": "spread_and_wins",
               "games": [
                 {
@@ -51512,15 +51512,15 @@
                   "start_time_tbd": false,
                   "home_team": "Atlanta Hawks",
                   "home_abbr": "ATL",
-                  "home_record": "17-11",
+                  "home_record": "18-11",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
                   "home_location": "Atlanta",
                   "away_team": "Detroit Pistons",
                   "away_abbr": "DET",
-                  "away_record": "17-12",
+                  "away_record": "17-13",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
                   "away_location": "Detroit",
-                  "matchup_score": 14.1,
+                  "matchup_score": 12.5,
                   "channel": "NBA League Pass",
                   "venue": "State Farm Arena",
                   "venue_location": "Atlanta, GA",
@@ -51591,7 +51591,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 2,
                   "gemini_prediction": {
                     "winner": "Atlanta Hawks",
                     "confidence": 62,
@@ -51607,6 +51606,7 @@
                     "odds_hash": "1db9716f6ffde54f",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 2,
                   "is_slot_pick": true
                 },
                 {
@@ -51615,12 +51615,12 @@
                   "start_time_tbd": false,
                   "home_team": "Philadelphia 76ers",
                   "home_abbr": "PHI",
-                  "home_record": "19-10",
+                  "home_record": "19-11",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
                   "home_location": "Philadelphia",
                   "away_team": "Houston Rockets",
                   "away_abbr": "HOU",
-                  "away_record": "21-8",
+                  "away_record": "22-8",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
                   "away_location": "Houston",
                   "matchup_score": 16.7,
@@ -51694,7 +51694,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 3,
                   "gemini_prediction": {
                     "winner": "Houston Rockets",
                     "confidence": 74,
@@ -51710,6 +51709,7 @@
                     "odds_hash": "1999e546cd431016",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 3,
                   "is_slot_pick": false
                 },
                 {
@@ -51718,15 +51718,15 @@
                   "start_time_tbd": false,
                   "home_team": "Phoenix Suns",
                   "home_abbr": "PHX",
-                  "home_record": "15-14",
+                  "home_record": "15-15",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
                   "home_location": "Phoenix",
                   "away_team": "Indiana Pacers",
                   "away_abbr": "IND",
-                  "away_record": "12-17",
+                  "away_record": "13-17",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
                   "away_location": "Indiana",
-                  "matchup_score": 43.8,
+                  "matchup_score": 42.2,
                   "channel": "NBA League Pass, DAZN IND, Suns Live, Arizona's Family CBS5, KPHE, KPHO, Arizona's Family 3TV",
                   "venue": "Mortgage Matchup Center",
                   "venue_location": "Phoenix, AZ",
@@ -51797,7 +51797,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 4,
                   "gemini_prediction": {
                     "winner": "Phoenix Suns",
                     "confidence": 62,
@@ -51813,109 +51812,7 @@
                     "odds_hash": "252836779faa85a9",
                     "model": "gemini-3.5-flash-lite"
                   },
-                  "is_slot_pick": false
-                },
-                {
-                  "id": "401910173",
-                  "start_time": "2026-12-24T00:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "Orlando Magic",
-                  "home_abbr": "ORL",
-                  "home_record": "15-13",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-                  "home_location": "Orlando",
-                  "away_team": "Charlotte Hornets",
-                  "away_abbr": "CHA",
-                  "away_record": "10-18",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-                  "away_location": "Charlotte",
-                  "matchup_score": 49.3,
-                  "channel": "NBA League Pass",
-                  "venue": "Kia Center",
-                  "venue_location": "Orlando, FL",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": -3.5,
-                          "american": -117
-                        },
-                        "away": {
-                          "line": 3.5,
-                          "american": -104
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -166
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 140
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 208.5,
-                          "american": -115
-                        },
-                        "under": {
-                          "line": 208.5,
-                          "american": -105
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -3.5,
-                          "american": -114
-                        },
-                        "away": {
-                          "line": 3.5,
-                          "american": -106
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -166
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 140
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 208.5,
-                          "american": -106
-                        },
-                        "under": {
-                          "line": 208.5,
-                          "american": -114
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 5,
-                  "gemini_prediction": {
-                    "winner": "Orlando Magic",
-                    "confidence": 68,
-                    "ats_pick": "Orlando Magic",
-                    "ats_confidence": 65,
-                    "total_pick": "Under",
-                    "total_confidence": 62,
-                    "analysis": "The Orlando Magic return to their home court holding a distinct defensive advantage over the Charlotte Hornets this season. Charlotte continues to struggle with consistency on the road, particularly when facing disciplined perimeter containment. Orlando's half-court execution has steadily improved, allowing them to dictate the tempo against weaker defensive units. While the Hornets have occasional scoring bursts from their backcourt, turnovers often derail their offensive momentum. Consequently, the Magic should control the glass and do enough down the stretch to cover the modest 3.5-point spread.",
-                    "ou_analysis": "Both teams operate at a measured half-court pace that suppresses overall possession counts and limits transition opportunities. Orlando's elite defensive rating heavily contributes to lower-scoring affairs, frequently locking down opponents inside the arc. Considering these stylistic traits, the combined final score is expected to fall short of the 208.5 total.",
-                    "splits_and_direction": "Approximately 61 percent of public bets are backing the Orlando Magic to cover the home spread and win on the moneyline, while 55 percent of action leans toward the Under. The home spread has held steady at -3.5 and the total has remained at 208.5 across both major sportsbooks since opening.",
-                    "display_text": "Analysis: The Orlando Magic return to their home court holding a distinct defensive advantage over the Charlotte Hornets this season. Charlotte continues to struggle with consistency on the road, particularly when facing disciplined perimeter containment. Orlando's half-court execution has steadily improved, allowing them to dictate the tempo against weaker defensive units. While the Hornets have occasional scoring bursts from their backcourt, turnovers often derail their offensive momentum. Consequently, the Magic should control the glass and do enough down the stretch to cover the modest 3.5-point spread.\n\nOver Under: Both teams operate at a measured half-court pace that suppresses overall possession counts and limits transition opportunities. Orlando's elite defensive rating heavily contributes to lower-scoring affairs, frequently locking down opponents inside the arc. Considering these stylistic traits, the combined final score is expected to fall short of the 208.5 total.\n\nSplits: Approximately 61 percent of public bets are backing the Orlando Magic to cover the home spread and win on the moneyline, while 55 percent of action leans toward the Under. The home spread has held steady at -3.5 and the total has remained at 208.5 across both major sportsbooks since opening.",
-                    "generated_at": "2026-12-23T21:10:50.367462+00:00",
-                    "odds_hash": "372f6745e91b1a9d",
-                    "model": "gemini-3.5-flash-lite"
-                  },
+                  "matchup_rank": 4,
                   "is_slot_pick": false
                 },
                 {
@@ -51924,15 +51821,15 @@
                   "start_time_tbd": false,
                   "home_team": "New Orleans Pelicans",
                   "home_abbr": "NO",
-                  "home_record": "8-23",
+                  "home_record": "8-24",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
                   "home_location": "New Orleans",
                   "away_team": "Oklahoma City Thunder",
                   "away_abbr": "OKC",
-                  "away_record": "15-14",
+                  "away_record": "16-14",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
                   "away_location": "Oklahoma City",
-                  "matchup_score": 50.0,
+                  "matchup_score": 45.3,
                   "channel": "NBA League Pass, KSBI, Thunder App, GCSEN, Pelicans.com",
                   "venue": "Smoothie King Center",
                   "venue_location": "New Orleans, LA",
@@ -52003,7 +51900,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 6,
                   "gemini_prediction": {
                     "winner": "Oklahoma City Thunder",
                     "confidence": 78,
@@ -52019,109 +51915,110 @@
                     "odds_hash": "cf11dbb9af44de32",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 5,
                   "is_slot_pick": false
                 },
                 {
-                  "id": "401910175",
-                  "start_time": "2026-12-24T00:30Z",
+                  "id": "401910173",
+                  "start_time": "2026-12-24T00:00Z",
                   "start_time_tbd": false,
-                  "home_team": "Boston Celtics",
-                  "home_abbr": "BOS",
-                  "home_record": "21-8",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-                  "home_location": "Boston",
-                  "away_team": "Portland Trail Blazers",
-                  "away_abbr": "POR",
-                  "away_record": "17-12",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-                  "away_location": "Portland",
-                  "matchup_score": 50.7,
-                  "channel": "NBA League Pass, BlazerVision",
-                  "venue": "TD Garden",
-                  "venue_location": "Boston, MA",
+                  "home_team": "Orlando Magic",
+                  "home_abbr": "ORL",
+                  "home_record": "15-14",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+                  "home_location": "Orlando",
+                  "away_team": "Charlotte Hornets",
+                  "away_abbr": "CHA",
+                  "away_record": "11-18",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+                  "away_location": "Charlotte",
+                  "matchup_score": 47.7,
+                  "channel": "NBA League Pass",
+                  "venue": "Kia Center",
+                  "venue_location": "Orlando, FL",
                   "neutral_site": false,
                   "odds": {
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -10.5,
-                          "american": -104
+                          "line": -3.5,
+                          "american": -117
                         },
                         "away": {
-                          "line": 10.5,
-                          "american": -116
+                          "line": 3.5,
+                          "american": -104
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -463
+                          "american": -166
                         },
                         "away": {
                           "line": null,
-                          "american": 358
+                          "american": 140
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 215.5,
-                          "american": -114
+                          "line": 208.5,
+                          "american": -115
                         },
                         "under": {
-                          "line": 215.5,
-                          "american": -106
+                          "line": 208.5,
+                          "american": -105
                         }
                       }
                     },
                     "fanduel": {
                       "spread": {
                         "home": {
-                          "line": -9.5,
-                          "american": -115
+                          "line": -3.5,
+                          "american": -114
                         },
                         "away": {
-                          "line": 9.5,
-                          "american": -105
+                          "line": 3.5,
+                          "american": -106
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -460
+                          "american": -166
                         },
                         "away": {
                           "line": null,
-                          "american": 360
+                          "american": 140
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 216.5,
-                          "american": -114
+                          "line": 208.5,
+                          "american": -106
                         },
                         "under": {
-                          "line": 216.5,
-                          "american": -106
+                          "line": 208.5,
+                          "american": -114
                         }
                       }
                     }
                   },
-                  "matchup_rank": 7,
                   "gemini_prediction": {
-                    "winner": "Boston Celtics",
-                    "confidence": 88,
-                    "ats_pick": "Portland Trail Blazers",
-                    "ats_confidence": 62,
+                    "winner": "Orlando Magic",
+                    "confidence": 68,
+                    "ats_pick": "Orlando Magic",
+                    "ats_confidence": 65,
                     "total_pick": "Under",
-                    "total_confidence": 57,
-                    "analysis": "The Boston Celtics enter this matchup as heavy home favorites backed by superior overall efficiency on both ends of the floor. Portland has shown resilience during the current campaign, though their offensive execution often falters against elite defensive units. Boston's depth and home-court advantage should secure them an outright victory without much late-game drama. However, the double-digit spread set by DraftKings at 10.5 points asks a bit too much of the hosts against a gritty Trail Blazers squad. Portland has consistently managed to keep games within striking distance by crashing the boards and limiting opponent transition opportunities. Consequently, the Celtics win the game, but the Trail Blazers cover the generous double-digit spread.",
-                    "ou_analysis": "Both teams feature defensive schemes that prioritize half-court containment and limiting second-chance points, which naturally suppresses overall possession counts. Boston's deliberate offensive pacing combined with Portland's propensity for long scoring droughts creates an optimal environment for a low-scoring affair. Therefore, the combined final score falls comfortably below the posted total of 215.5 points.",
-                    "splits_and_direction": "Approximately 78 percent of public bets are backing the Boston Celtics to cover the spread and win on the moneyline, while 65 percent of wagers lean toward the Under on the total. The point spread has moved upward slightly from an opening line of 9.5 to 10.5 at DraftKings, and the total has ticked down from an opening number of 217.5 to 215.5.",
-                    "display_text": "Analysis: The Boston Celtics enter this matchup as heavy home favorites backed by superior overall efficiency on both ends of the floor. Portland has shown resilience during the current campaign, though their offensive execution often falters against elite defensive units. Boston's depth and home-court advantage should secure them an outright victory without much late-game drama. However, the double-digit spread set by DraftKings at 10.5 points asks a bit too much of the hosts against a gritty Trail Blazers squad. Portland has consistently managed to keep games within striking distance by crashing the boards and limiting opponent transition opportunities. Consequently, the Celtics win the game, but the Trail Blazers cover the generous double-digit spread.\n\nOver Under: Both teams feature defensive schemes that prioritize half-court containment and limiting second-chance points, which naturally suppresses overall possession counts. Boston's deliberate offensive pacing combined with Portland's propensity for long scoring droughts creates an optimal environment for a low-scoring affair. Therefore, the combined final score falls comfortably below the posted total of 215.5 points.\n\nSplits: Approximately 78 percent of public bets are backing the Boston Celtics to cover the spread and win on the moneyline, while 65 percent of wagers lean toward the Under on the total. The point spread has moved upward slightly from an opening line of 9.5 to 10.5 at DraftKings, and the total has ticked down from an opening number of 217.5 to 215.5.",
-                    "generated_at": "2026-12-23T21:11:12.209253+00:00",
-                    "odds_hash": "f6f8859e259937ba",
+                    "total_confidence": 62,
+                    "analysis": "The Orlando Magic return to their home court holding a distinct defensive advantage over the Charlotte Hornets this season. Charlotte continues to struggle with consistency on the road, particularly when facing disciplined perimeter containment. Orlando's half-court execution has steadily improved, allowing them to dictate the tempo against weaker defensive units. While the Hornets have occasional scoring bursts from their backcourt, turnovers often derail their offensive momentum. Consequently, the Magic should control the glass and do enough down the stretch to cover the modest 3.5-point spread.",
+                    "ou_analysis": "Both teams operate at a measured half-court pace that suppresses overall possession counts and limits transition opportunities. Orlando's elite defensive rating heavily contributes to lower-scoring affairs, frequently locking down opponents inside the arc. Considering these stylistic traits, the combined final score is expected to fall short of the 208.5 total.",
+                    "splits_and_direction": "Approximately 61 percent of public bets are backing the Orlando Magic to cover the home spread and win on the moneyline, while 55 percent of action leans toward the Under. The home spread has held steady at -3.5 and the total has remained at 208.5 across both major sportsbooks since opening.",
+                    "display_text": "Analysis: The Orlando Magic return to their home court holding a distinct defensive advantage over the Charlotte Hornets this season. Charlotte continues to struggle with consistency on the road, particularly when facing disciplined perimeter containment. Orlando's half-court execution has steadily improved, allowing them to dictate the tempo against weaker defensive units. While the Hornets have occasional scoring bursts from their backcourt, turnovers often derail their offensive momentum. Consequently, the Magic should control the glass and do enough down the stretch to cover the modest 3.5-point spread.\n\nOver Under: Both teams operate at a measured half-court pace that suppresses overall possession counts and limits transition opportunities. Orlando's elite defensive rating heavily contributes to lower-scoring affairs, frequently locking down opponents inside the arc. Considering these stylistic traits, the combined final score is expected to fall short of the 208.5 total.\n\nSplits: Approximately 61 percent of public bets are backing the Orlando Magic to cover the home spread and win on the moneyline, while 55 percent of action leans toward the Under. The home spread has held steady at -3.5 and the total has remained at 208.5 across both major sportsbooks since opening.",
+                    "generated_at": "2026-12-23T21:10:50.367462+00:00",
+                    "odds_hash": "372f6745e91b1a9d",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 6,
                   "is_slot_pick": false
                 },
                 {
@@ -52130,15 +52027,15 @@
                   "start_time_tbd": false,
                   "home_team": "Memphis Grizzlies",
                   "home_abbr": "MEM",
-                  "home_record": "20-11",
+                  "home_record": "21-11",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
                   "home_location": "Memphis",
                   "away_team": "Toronto Raptors",
                   "away_abbr": "TOR",
-                  "away_record": "12-17",
+                  "away_record": "12-18",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
                   "away_location": "Toronto",
-                  "matchup_score": 51.9,
+                  "matchup_score": 48.8,
                   "channel": "NBA League Pass",
                   "venue": "FedExForum",
                   "venue_location": "Memphis, TN",
@@ -52209,7 +52106,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 8,
                   "gemini_prediction": {
                     "winner": "Memphis Grizzlies",
                     "confidence": 74,
@@ -52225,6 +52121,110 @@
                     "odds_hash": "09b3e74a622beae9",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 7,
+                  "is_slot_pick": false
+                },
+                {
+                  "id": "401910175",
+                  "start_time": "2026-12-24T00:30Z",
+                  "start_time_tbd": false,
+                  "home_team": "Boston Celtics",
+                  "home_abbr": "BOS",
+                  "home_record": "22-8",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+                  "home_location": "Boston",
+                  "away_team": "Portland Trail Blazers",
+                  "away_abbr": "POR",
+                  "away_record": "17-13",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+                  "away_location": "Portland",
+                  "matchup_score": 49.1,
+                  "channel": "NBA League Pass, BlazerVision",
+                  "venue": "TD Garden",
+                  "venue_location": "Boston, MA",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": -10.5,
+                          "american": -104
+                        },
+                        "away": {
+                          "line": 10.5,
+                          "american": -116
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -463
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 358
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 215.5,
+                          "american": -114
+                        },
+                        "under": {
+                          "line": 215.5,
+                          "american": -106
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -9.5,
+                          "american": -115
+                        },
+                        "away": {
+                          "line": 9.5,
+                          "american": -105
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -460
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 360
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 216.5,
+                          "american": -114
+                        },
+                        "under": {
+                          "line": 216.5,
+                          "american": -106
+                        }
+                      }
+                    }
+                  },
+                  "gemini_prediction": {
+                    "winner": "Boston Celtics",
+                    "confidence": 88,
+                    "ats_pick": "Portland Trail Blazers",
+                    "ats_confidence": 62,
+                    "total_pick": "Under",
+                    "total_confidence": 57,
+                    "analysis": "The Boston Celtics enter this matchup as heavy home favorites backed by superior overall efficiency on both ends of the floor. Portland has shown resilience during the current campaign, though their offensive execution often falters against elite defensive units. Boston's depth and home-court advantage should secure them an outright victory without much late-game drama. However, the double-digit spread set by DraftKings at 10.5 points asks a bit too much of the hosts against a gritty Trail Blazers squad. Portland has consistently managed to keep games within striking distance by crashing the boards and limiting opponent transition opportunities. Consequently, the Celtics win the game, but the Trail Blazers cover the generous double-digit spread.",
+                    "ou_analysis": "Both teams feature defensive schemes that prioritize half-court containment and limiting second-chance points, which naturally suppresses overall possession counts. Boston's deliberate offensive pacing combined with Portland's propensity for long scoring droughts creates an optimal environment for a low-scoring affair. Therefore, the combined final score falls comfortably below the posted total of 215.5 points.",
+                    "splits_and_direction": "Approximately 78 percent of public bets are backing the Boston Celtics to cover the spread and win on the moneyline, while 65 percent of wagers lean toward the Under on the total. The point spread has moved upward slightly from an opening line of 9.5 to 10.5 at DraftKings, and the total has ticked down from an opening number of 217.5 to 215.5.",
+                    "display_text": "Analysis: The Boston Celtics enter this matchup as heavy home favorites backed by superior overall efficiency on both ends of the floor. Portland has shown resilience during the current campaign, though their offensive execution often falters against elite defensive units. Boston's depth and home-court advantage should secure them an outright victory without much late-game drama. However, the double-digit spread set by DraftKings at 10.5 points asks a bit too much of the hosts against a gritty Trail Blazers squad. Portland has consistently managed to keep games within striking distance by crashing the boards and limiting opponent transition opportunities. Consequently, the Celtics win the game, but the Trail Blazers cover the generous double-digit spread.\n\nOver Under: Both teams feature defensive schemes that prioritize half-court containment and limiting second-chance points, which naturally suppresses overall possession counts. Boston's deliberate offensive pacing combined with Portland's propensity for long scoring droughts creates an optimal environment for a low-scoring affair. Therefore, the combined final score falls comfortably below the posted total of 215.5 points.\n\nSplits: Approximately 78 percent of public bets are backing the Boston Celtics to cover the spread and win on the moneyline, while 65 percent of wagers lean toward the Under on the total. The point spread has moved upward slightly from an opening line of 9.5 to 10.5 at DraftKings, and the total has ticked down from an opening number of 217.5 to 215.5.",
+                    "generated_at": "2026-12-23T21:11:12.209253+00:00",
+                    "odds_hash": "f6f8859e259937ba",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "matchup_rank": 8,
                   "is_slot_pick": false
                 },
                 {
@@ -52233,12 +52233,12 @@
                   "start_time_tbd": false,
                   "home_team": "Miami Heat",
                   "home_abbr": "MIA",
-                  "home_record": "20-9",
+                  "home_record": "20-10",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
                   "home_location": "Miami",
                   "away_team": "Chicago Bulls",
                   "away_abbr": "CHI",
-                  "away_record": "12-17",
+                  "away_record": "13-17",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
                   "away_location": "Chicago",
                   "matchup_score": 55.2,
@@ -52312,7 +52312,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 9,
                   "gemini_prediction": {
                     "winner": "Miami Heat",
                     "confidence": 82,
@@ -52328,6 +52327,7 @@
                     "odds_hash": "d493aed1f03d6516",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 9,
                   "is_slot_pick": false
                 },
                 {
@@ -52336,12 +52336,12 @@
                   "start_time_tbd": false,
                   "home_team": "Brooklyn Nets",
                   "home_abbr": "BKN",
-                  "home_record": "11-18",
+                  "home_record": "11-19",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
                   "home_location": "Brooklyn",
                   "away_team": "San Antonio Spurs",
                   "away_abbr": "SA",
-                  "away_record": "25-6",
+                  "away_record": "26-6",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
                   "away_location": "San Antonio",
                   "matchup_score": 70.3,
@@ -52415,7 +52415,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 11,
                   "gemini_prediction": {
                     "winner": "San Antonio Spurs",
                     "confidence": 88,
@@ -52431,6 +52430,7 @@
                     "odds_hash": "9bf1222f931368ea",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 11,
                   "is_slot_pick": false
                 },
                 {
@@ -52439,15 +52439,15 @@
                   "start_time_tbd": false,
                   "home_team": "New York Knicks",
                   "home_abbr": "NY",
-                  "home_record": "15-14",
+                  "home_record": "15-15",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
                   "home_location": "New York",
                   "away_team": "Utah Jazz",
                   "away_abbr": "UTAH",
-                  "away_record": "7-23",
+                  "away_record": "8-23",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
                   "away_location": "Utah",
-                  "matchup_score": 72.2,
+                  "matchup_score": 70.7,
                   "channel": "NBA League Pass, KJZZ-TV, Jazz+",
                   "venue": "Madison Square Garden",
                   "venue_location": "New York, NY",
@@ -52518,7 +52518,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 12,
                   "gemini_prediction": {
                     "winner": "New York Knicks",
                     "confidence": 78,
@@ -52534,6 +52533,7 @@
                     "odds_hash": "a9eecdf81e34d2ef",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 12,
                   "is_slot_pick": false
                 },
                 {
@@ -52542,12 +52542,12 @@
                   "start_time_tbd": false,
                   "home_team": "Washington Wizards",
                   "home_abbr": "WSH",
-                  "home_record": "11-19",
+                  "home_record": "11-20",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
                   "home_location": "Washington",
                   "away_team": "Cleveland Cavaliers",
                   "away_abbr": "CLE",
-                  "away_record": "13-17",
+                  "away_record": "14-17",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
                   "away_location": "Cleveland",
                   "matchup_score": 83.3,
@@ -52621,7 +52621,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 14,
                   "gemini_prediction": {
                     "winner": "Cleveland Cavaliers",
                     "confidence": 84,
@@ -52637,6 +52636,7 @@
                     "odds_hash": "9d712d38b7ab2755",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 14,
                   "is_slot_pick": false
                 },
                 {
@@ -52645,15 +52645,15 @@
                   "start_time_tbd": false,
                   "home_team": "Milwaukee Bucks",
                   "home_abbr": "MIL",
-                  "home_record": "5-26",
+                  "home_record": "5-27",
                   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
                   "home_location": "Milwaukee",
                   "away_team": "Minnesota Timberwolves",
                   "away_abbr": "MIN",
-                  "away_record": "20-10",
+                  "away_record": "21-10",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
                   "away_location": "Minnesota",
-                  "matchup_score": 87.5,
+                  "matchup_score": 84.4,
                   "channel": "NBA League Pass, DAZN MIN, MyMi, Bucks App",
                   "venue": "Fiserv Forum",
                   "venue_location": "Milwaukee, WI",
@@ -52724,7 +52724,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 15,
                   "gemini_prediction": {
                     "winner": "Minnesota Timberwolves",
                     "confidence": 88,
@@ -52740,13 +52739,14 @@
                     "odds_hash": "cc044827a3f9e94d",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 15,
                   "is_slot_pick": false
                 }
               ]
             },
             {
               "slot": "Late Night",
-              "best_matchup_score": 11.8,
+              "best_matchup_score": 10.2,
               "pick_reason": "spread_and_wins",
               "games": [
                 {
@@ -52763,7 +52763,7 @@
                   "away_record": "15-12",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
                   "away_location": "Denver",
-                  "matchup_score": 11.8,
+                  "matchup_score": 10.2,
                   "channel": "Prime Video, Spectrum Sports Net, Spectrum Sports Net +",
                   "venue": "crypto.com Arena",
                   "venue_location": "Los Angeles, CA",
@@ -52834,7 +52834,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Los Angeles Lakers",
                     "confidence": 62,
@@ -52850,6 +52849,7 @@
                     "odds_hash": "190f469466c30ce9",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 1,
                   "is_slot_pick": true
                 },
                 {
@@ -52866,7 +52866,7 @@
                   "away_record": "15-14",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
                   "away_location": "Golden State",
-                  "matchup_score": 61.1,
+                  "matchup_score": 59.5,
                   "channel": "NBA League Pass, ClipperVision",
                   "venue": "Intuit Dome",
                   "venue_location": "Inglewood, CA",
@@ -52937,7 +52937,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 10,
                   "gemini_prediction": {
                     "winner": "Golden State Warriors",
                     "confidence": 68,
@@ -52953,6 +52952,7 @@
                     "odds_hash": "c8c93c9c4150c399",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 10,
                   "is_slot_pick": false
                 },
                 {
@@ -52969,7 +52969,7 @@
                   "away_record": "17-11",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
                   "away_location": "Dallas",
-                  "matchup_score": 73.1,
+                  "matchup_score": 71.5,
                   "channel": "NBA League Pass, KFAA-TV, MavsTV",
                   "venue": "Golden 1 Center",
                   "venue_location": "Sacramento, CA",
@@ -53040,7 +53040,6 @@
                       }
                     }
                   },
-                  "matchup_rank": 13,
                   "gemini_prediction": {
                     "winner": "Dallas Mavericks",
                     "confidence": 78,
@@ -53056,6 +53055,7 @@
                     "odds_hash": "ece1da40716dbb9a",
                     "model": "gemini-3.5-flash-lite"
                   },
+                  "matchup_rank": 13,
                   "is_slot_pick": false
                 }
               ]
