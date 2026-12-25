@@ -1008,7 +1008,7 @@ function renderSlot(slot) {
   <div class="slot-block">
     <div class="slot-heading">
       <span class="slot-icon">${SLOT_ICON[slot.slot] || ''}</span>
-      <span class="slot-name">${slot.slot}</span>
+      <span class="slot-name">${slot.slot}${slot.slot === 'Time TBD' ? '' : ' ET'}</span>
       <span class="slot-count">${slot.games.length} game${slot.games.length === 1 ? '' : 's'}</span>
     </div>
     <div class="grid">
@@ -1024,7 +1024,7 @@ function renderDay(day) {
   <section class="day-block">
     <div class="day-heading">
       <span class="weekday">${day.weekday}</span>
-      <span class="date">${dateStr}</span>
+      <span class="date">${dateStr} ET</span>
       <span class="count">${day.game_count} game${day.game_count === 1 ? '' : 's'}</span>
     </div>
     ${day.time_slots.map(renderSlot).join('')}

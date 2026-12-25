@@ -1229,7 +1229,7 @@ function renderUnifiedSlot(slotGroup) {
   <div class="slot-block">
     <div class="slot-heading">
       <span class="slot-icon">${SLOT_ICON[slotGroup.slot] || ''}</span>
-      <span class="slot-name">${slotGroup.slot}</span>
+      <span class="slot-name">${slotGroup.slot}${slotGroup.slot === 'Time TBD' ? '' : ' ET'}</span>
       <span class="slot-count">${total} pick${total === 1 ? '' : 's'}</span>
     </div>
     ${slotGroup.sports.map(renderUnifiedSportGroup).join('')}
@@ -1244,7 +1244,7 @@ function renderUnifiedDay(dayGroup) {
   <section class="day-block">
     <div class="day-heading">
       <span class="weekday">${dayGroup.weekday}</span>
-      <span class="date">${dateStr}</span>
+      <span class="date">${dateStr} ET</span>
       <span class="count">${total} pick${total === 1 ? '' : 's'}</span>
     </div>
     ${dayGroup.slots.map(renderUnifiedSlot).join('')}

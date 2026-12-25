@@ -1001,7 +1001,7 @@ function renderSlot(slot, weekNum) {
   <div class="slot-block">
     <div class="slot-heading">
       <span class="slot-icon">${SLOT_ICON[slot.slot] || ''}</span>
-      <span class="slot-name">${slot.slot}</span>
+      <span class="slot-name">${slot.slot}${slot.slot === 'Time TBD' ? '' : ' ET'}</span>
       <span class="slot-count">${slot.games.length} game${slot.games.length === 1 ? '' : 's'}</span>
       ${REGIONAL_MAP_SLOTS.has(slot.slot) ? regionalMapLink(weekNum) : ''}
     </div>
@@ -1018,7 +1018,7 @@ function renderDay(day, weekNum) {
   <section class="day-block">
     <div class="day-heading">
       <span class="weekday">${day.weekday}</span>
-      <span class="date">${dateStr}</span>
+      <span class="date">${dateStr} ET</span>
       <span class="count">${day.game_count} game${day.game_count === 1 ? '' : 's'}</span>
     </div>
     ${day.time_slots.map(slot => renderSlot(slot, weekNum)).join('')}
