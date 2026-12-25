@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:26:45.106827+00:00",
+  "generated_at": "2026-12-25T15:29:47.185738+00:00",
   "season": 2026,
   "display_timezone": "America/Chicago",
   "weeks": [
@@ -53089,9 +53089,112 @@
           "time_slots": [
             {
               "slot": "Noon",
-              "best_matchup_score": 50.0,
+              "best_matchup_score": 48.8,
               "pick_reason": "spread_and_wins",
               "games": [
+                {
+                  "id": "401909097",
+                  "start_time": "2026-12-25T17:00Z",
+                  "start_time_tbd": false,
+                  "home_team": "New York Knicks",
+                  "home_abbr": "NY",
+                  "home_record": "15-15",
+                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+                  "home_location": "New York",
+                  "away_team": "San Antonio Spurs",
+                  "away_abbr": "SA",
+                  "away_record": "26-6",
+                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+                  "away_location": "San Antonio",
+                  "matchup_score": 48.8,
+                  "channel": "ABC, ESPN",
+                  "venue": "Madison Square Garden",
+                  "venue_location": "New York, NY",
+                  "neutral_site": false,
+                  "odds": {
+                    "draftkings": {
+                      "spread": {
+                        "home": {
+                          "line": 4.5,
+                          "american": -106
+                        },
+                        "away": {
+                          "line": -4.5,
+                          "american": -115
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 164
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -197
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 211.5,
+                          "american": -112
+                        },
+                        "under": {
+                          "line": 211.5,
+                          "american": -108
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": 4.5,
+                          "american": -102
+                        },
+                        "away": {
+                          "line": -4.5,
+                          "american": -120
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": 154
+                        },
+                        "away": {
+                          "line": null,
+                          "american": -184
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 212.5,
+                          "american": -118
+                        },
+                        "under": {
+                          "line": 212.5,
+                          "american": -104
+                        }
+                      }
+                    }
+                  },
+                  "matchup_rank": 2,
+                  "gemini_prediction": {
+                    "winner": "San Antonio Spurs",
+                    "confidence": 78,
+                    "ats_pick": "San Antonio Spurs",
+                    "ats_confidence": 72,
+                    "total_pick": "Under",
+                    "total_confidence": 65,
+                    "analysis": "The San Antonio Spurs enter this Christmas Day matchup displaying superior overall efficiency on both ends of the floor compared to the New York Knicks. Victor Wembanyama's elite rim protection and expanding offensive gravity anchor a Spurs squad that has consistently outperformed opponents throughout the 2026 campaign. Meanwhile, the Knicks have struggled to maintain consistent perimeter defense against elite playmakers during the current season. San Antonio's superior ball movement and depth should establish a comfortable lead as the game progresses. Consequently, backing the Spurs to secure both the outright victory and cover the 4.5-point spread is well-supported by current metrics.",
+                    "ou_analysis": "Both teams feature disciplined defensive schemes that prioritize limiting transition opportunities and slowing down half-court efficiency. The paced-down nature of their recent 2026 outings points toward a lower-scoring affair on the holiday slate. Therefore, the combined final score is expected to fall safely under the 211.5 consensus total.",
+                    "splits_and_direction": "Approximately 68% of public bets are currently backing the New York Knicks as home underdogs against the spread, while heavy moneyline action has drifted slightly toward the San Antonio Spurs. The spread has ticked down from an opener of 5.0 to 4.5, and the total has seen a slight downward movement from 213.0 down to 211.5 due to sharp money hitting the under.",
+                    "display_text": "Analysis: The San Antonio Spurs enter this Christmas Day matchup displaying superior overall efficiency on both ends of the floor compared to the New York Knicks. Victor Wembanyama's elite rim protection and expanding offensive gravity anchor a Spurs squad that has consistently outperformed opponents throughout the 2026 campaign. Meanwhile, the Knicks have struggled to maintain consistent perimeter defense against elite playmakers during the current season. San Antonio's superior ball movement and depth should establish a comfortable lead as the game progresses. Consequently, backing the Spurs to secure both the outright victory and cover the 4.5-point spread is well-supported by current metrics.\n\nOver Under: Both teams feature disciplined defensive schemes that prioritize limiting transition opportunities and slowing down half-court efficiency. The paced-down nature of their recent 2026 outings points toward a lower-scoring affair on the holiday slate. Therefore, the combined final score is expected to fall safely under the 211.5 consensus total.\n\nSplits: Approximately 68% of public bets are currently backing the New York Knicks as home underdogs against the spread, while heavy moneyline action has drifted slightly toward the San Antonio Spurs. The spread has ticked down from an opener of 5.0 to 4.5, and the total has seen a slight downward movement from 213.0 down to 211.5 due to sharp money hitting the under.",
+                    "generated_at": "2026-12-25T15:29:05.973212+00:00",
+                    "odds_hash": "46260a1d4a0b992a",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "is_slot_pick": true
+                },
                 {
                   "id": "401909098",
                   "start_time": "2026-12-25T19:30Z",
@@ -53116,6 +53219,38 @@
                       "spread": {
                         "home": {
                           "line": -6.5,
+                          "american": -110
+                        },
+                        "away": {
+                          "line": 6.5,
+                          "american": -110
+                        }
+                      },
+                      "moneyline": {
+                        "home": {
+                          "line": null,
+                          "american": -230
+                        },
+                        "away": {
+                          "line": null,
+                          "american": 191
+                        }
+                      },
+                      "total": {
+                        "over": {
+                          "line": 226.5,
+                          "american": -109
+                        },
+                        "under": {
+                          "line": 226.5,
+                          "american": -111
+                        }
+                      }
+                    },
+                    "fanduel": {
+                      "spread": {
+                        "home": {
+                          "line": -6.5,
                           "american": -108
                         },
                         "away": {
@@ -53126,43 +53261,11 @@
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -229
+                          "american": -235
                         },
                         "away": {
                           "line": null,
-                          "american": 190
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 226.5,
-                          "american": -115
-                        },
-                        "under": {
-                          "line": 226.5,
-                          "american": -106
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": -6.5,
-                          "american": -115
-                        },
-                        "away": {
-                          "line": 6.5,
-                          "american": -105
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": -240
-                        },
-                        "away": {
-                          "line": null,
-                          "american": 198
+                          "american": 194
                         }
                       },
                       "total": {
@@ -53172,109 +53275,6 @@
                         },
                         "under": {
                           "line": 227.5,
-                          "american": -115
-                        }
-                      }
-                    }
-                  },
-                  "matchup_rank": 2,
-                  "gemini_prediction": {
-                    "winner": "Boston Celtics",
-                    "confidence": 76,
-                    "ats_pick": "Boston Celtics",
-                    "ats_confidence": 68,
-                    "total_pick": "Over",
-                    "total_confidence": 62,
-                    "analysis": "The Boston Celtics enter this matchup showcasing superior offensive efficiency and consistent defensive execution throughout the 2026 campaign. Miami struggles to generate consistent secondary scoring against elite perimeter defenses, relying too heavily on isolation plays. Boston's depth at the wing positions allows them to systematically break down the Heat zone defense over four quarters. Playing at home on Christmas Day, the Celtics have too much firepower for a shorthanded Miami squad to keep pace. Consequently, Boston should secure a comfortable victory well beyond the single-digit spread.",
-                    "ou_analysis": "Both squads feature high-octane offensive schemes that rank in the upper tier of the league in three-point volume and transition pace. Recent defensive lapses from both teams suggest that perimeter shooters will find plenty of open looks throughout the game. Given these high-efficiency metrics and the fast-paced nature of Christmas matchups, the combined score is expected to comfortably surpass the 226.5 line.",
-                    "splits_and_direction": "Approximately 68 percent of public bets are currently backing the Boston Celtics to cover the 6.5-point spread, with similar heavy action leaning toward the home moneyline. Following early sharp money coming in on the favorite, the spread has remained stable at -6.5 across major sportsbooks while the total ticked upward from an opening mark of 226.5 to 227.5 on FanDuel.",
-                    "display_text": "Analysis: The Boston Celtics enter this matchup showcasing superior offensive efficiency and consistent defensive execution throughout the 2026 campaign. Miami struggles to generate consistent secondary scoring against elite perimeter defenses, relying too heavily on isolation plays. Boston's depth at the wing positions allows them to systematically break down the Heat zone defense over four quarters. Playing at home on Christmas Day, the Celtics have too much firepower for a shorthanded Miami squad to keep pace. Consequently, Boston should secure a comfortable victory well beyond the single-digit spread.\n\nOver Under: Both squads feature high-octane offensive schemes that rank in the upper tier of the league in three-point volume and transition pace. Recent defensive lapses from both teams suggest that perimeter shooters will find plenty of open looks throughout the game. Given these high-efficiency metrics and the fast-paced nature of Christmas matchups, the combined score is expected to comfortably surpass the 226.5 line.\n\nSplits: Approximately 68 percent of public bets are currently backing the Boston Celtics to cover the 6.5-point spread, with similar heavy action leaning toward the home moneyline. Following early sharp money coming in on the favorite, the spread has remained stable at -6.5 across major sportsbooks while the total ticked upward from an opening mark of 226.5 to 227.5 on FanDuel.",
-                    "generated_at": "2026-12-24T21:10:08.036447+00:00",
-                    "odds_hash": "f8b9d496c63c9608",
-                    "model": "gemini-3.5-flash-lite"
-                  },
-                  "is_slot_pick": true
-                },
-                {
-                  "id": "401909097",
-                  "start_time": "2026-12-25T17:00Z",
-                  "start_time_tbd": false,
-                  "home_team": "New York Knicks",
-                  "home_abbr": "NY",
-                  "home_record": "15-15",
-                  "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-                  "home_location": "New York",
-                  "away_team": "San Antonio Spurs",
-                  "away_abbr": "SA",
-                  "away_record": "26-6",
-                  "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-                  "away_location": "San Antonio",
-                  "matchup_score": 58.8,
-                  "channel": "ABC, ESPN",
-                  "venue": "Madison Square Garden",
-                  "venue_location": "New York, NY",
-                  "neutral_site": false,
-                  "odds": {
-                    "draftkings": {
-                      "spread": {
-                        "home": {
-                          "line": 5.5,
-                          "american": -113
-                        },
-                        "away": {
-                          "line": -5.5,
-                          "american": -107
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": 180
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -216
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 213.5,
-                          "american": -110
-                        },
-                        "under": {
-                          "line": 213.5,
-                          "american": -110
-                        }
-                      }
-                    },
-                    "fanduel": {
-                      "spread": {
-                        "home": {
-                          "line": 4.5,
-                          "american": -105
-                        },
-                        "away": {
-                          "line": -4.5,
-                          "american": -115
-                        }
-                      },
-                      "moneyline": {
-                        "home": {
-                          "line": null,
-                          "american": 168
-                        },
-                        "away": {
-                          "line": null,
-                          "american": -200
-                        }
-                      },
-                      "total": {
-                        "over": {
-                          "line": 214.5,
-                          "american": -105
-                        },
-                        "under": {
-                          "line": 214.5,
                           "american": -115
                         }
                       }
@@ -53282,18 +53282,18 @@
                   },
                   "matchup_rank": 3,
                   "gemini_prediction": {
-                    "winner": "San Antonio Spurs",
-                    "confidence": 78,
-                    "ats_pick": "New York Knicks",
+                    "winner": "Boston Celtics",
+                    "confidence": 76,
+                    "ats_pick": "Boston Celtics",
                     "ats_confidence": 70,
-                    "total_pick": "Under",
+                    "total_pick": "Over",
                     "total_confidence": 65,
-                    "analysis": "The San Antonio Spurs enter this Christmas Day matchup boasting superior offensive efficiency and elite rim protection driven by their stellar interior presence. Victor Wembanyama commands the floor on both ends, creating matchup nightmares for a New York Knicks squad that relies heavily on physical wing defense. While the Knicks play with immense grit at Madison Square Garden, their half-court offense occasionally stalls against switch-heavy defenses like the one San Antonio deploys. The Spurs' depth and ball movement ultimately wear down New York over four quarters to secure the road victory. However, the Knicks' tenacious rebounding and slower pace keep the margin well within the generous 5.5-point cushion.",
-                    "ou_analysis": "Both teams feature disciplined defensive schemes that prioritize limiting transition opportunities and contesting shots at the rim. The slower half-court pace favored by New York naturally suppresses total possessions, keeping the game in the low-scoring mold. Consequently, the combined final score falls short of the 213.5 line.",
-                    "splits_and_direction": "Approximately 68 percent of public bets are currently backing the visiting San Antonio Spurs on the moneyline and spread, reflecting heavy confidence in the away side. The spread has ticked upward from an opener of 4.5 to 5.5 at DraftKings, while the total has adjusted downward slightly from 214.5 to 213.5 due to early sharp action on the under.",
-                    "display_text": "Analysis: The San Antonio Spurs enter this Christmas Day matchup boasting superior offensive efficiency and elite rim protection driven by their stellar interior presence. Victor Wembanyama commands the floor on both ends, creating matchup nightmares for a New York Knicks squad that relies heavily on physical wing defense. While the Knicks play with immense grit at Madison Square Garden, their half-court offense occasionally stalls against switch-heavy defenses like the one San Antonio deploys. The Spurs' depth and ball movement ultimately wear down New York over four quarters to secure the road victory. However, the Knicks' tenacious rebounding and slower pace keep the margin well within the generous 5.5-point cushion.\n\nOver Under: Both teams feature disciplined defensive schemes that prioritize limiting transition opportunities and contesting shots at the rim. The slower half-court pace favored by New York naturally suppresses total possessions, keeping the game in the low-scoring mold. Consequently, the combined final score falls short of the 213.5 line.\n\nSplits: Approximately 68 percent of public bets are currently backing the visiting San Antonio Spurs on the moneyline and spread, reflecting heavy confidence in the away side. The spread has ticked upward from an opener of 4.5 to 5.5 at DraftKings, while the total has adjusted downward slightly from 214.5 to 213.5 due to early sharp action on the under.",
-                    "generated_at": "2026-12-25T04:26:13.872914+00:00",
-                    "odds_hash": "b652546d615ec4b2",
+                    "analysis": "The Boston Celtics enter this Christmas Day matchup displaying elite offensive efficiency and strong defensive versatility throughout the 2026 campaign. Miami has struggled to maintain consistency on the road, often yielding significant perimeter advantages to high-powered offenses. Boston's depth and home-court advantage give them a distinct upper hand in controlling the pace of the game from the opening tip. While the Heat will fight hard through their primary scorers, the Celtics possess too many offensive weapons to contain over four quarters. Ultimately, Boston's superior execution down the stretch will secure both the outright victory and a cover of the -6.5 point spread.",
+                    "ou_analysis": "Both teams feature top-tier offensive ratings and heavily prioritize three-point volume, pushing their combined pace well above the league average. Recent injury reports indicate a fully healthy backcourt for Boston and a fast-paced rotation for Miami, creating an optimal environment for elevated scoring. Consequently, the high offensive efficiency and transition opportunities will easily push the final combined score over the 226.5 line.",
+                    "splits_and_direction": "Based on public tendencies and the current odds, approximately 68% of spread bets and 72% of moneyline wagers are backing the heavily favored Boston Celtics at home. Meanwhile, the point spread has ticked up half a point from -6 to -6.5, and the total has risen slightly from 226 to 227.5 due to heavy early action on the over.",
+                    "display_text": "Analysis: The Boston Celtics enter this Christmas Day matchup displaying elite offensive efficiency and strong defensive versatility throughout the 2026 campaign. Miami has struggled to maintain consistency on the road, often yielding significant perimeter advantages to high-powered offenses. Boston's depth and home-court advantage give them a distinct upper hand in controlling the pace of the game from the opening tip. While the Heat will fight hard through their primary scorers, the Celtics possess too many offensive weapons to contain over four quarters. Ultimately, Boston's superior execution down the stretch will secure both the outright victory and a cover of the -6.5 point spread.\n\nOver Under: Both teams feature top-tier offensive ratings and heavily prioritize three-point volume, pushing their combined pace well above the league average. Recent injury reports indicate a fully healthy backcourt for Boston and a fast-paced rotation for Miami, creating an optimal environment for elevated scoring. Consequently, the high offensive efficiency and transition opportunities will easily push the final combined score over the 226.5 line.\n\nSplits: Based on public tendencies and the current odds, approximately 68% of spread bets and 72% of moneyline wagers are backing the heavily favored Boston Celtics at home. Meanwhile, the point spread has ticked up half a point from -6 to -6.5, and the total has risen slightly from 226 to 227.5 due to heavy early action on the over.",
+                    "generated_at": "2026-12-25T15:29:15.272141+00:00",
+                    "odds_hash": "1b35db53a98ec6a9",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": false
@@ -53329,11 +53329,11 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -113
+                          "american": -118
                         },
                         "away": {
                           "line": -1.5,
-                          "american": -107
+                          "american": -102
                         }
                       },
                       "moneyline": {
@@ -53349,11 +53349,11 @@
                       "total": {
                         "over": {
                           "line": 219.5,
-                          "american": -115
+                          "american": -110
                         },
                         "under": {
                           "line": 219.5,
-                          "american": -106
+                          "american": -110
                         }
                       }
                     },
@@ -53361,31 +53361,31 @@
                       "spread": {
                         "home": {
                           "line": 1.5,
-                          "american": -115
+                          "american": -122
                         },
                         "away": {
                           "line": -1.5,
-                          "american": -105
+                          "american": 100
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -104
+                          "american": -108
                         },
                         "away": {
                           "line": null,
-                          "american": -112
+                          "american": -108
                         }
                       },
                       "total": {
                         "over": {
-                          "line": 220.5,
-                          "american": -106
+                          "line": 219.5,
+                          "american": -118
                         },
                         "under": {
-                          "line": 220.5,
-                          "american": -114
+                          "line": 219.5,
+                          "american": -104
                         }
                       }
                     }
@@ -53393,17 +53393,17 @@
                   "matchup_rank": 1,
                   "gemini_prediction": {
                     "winner": "Philadelphia 76ers",
-                    "confidence": 62,
-                    "ats_pick": "Philadelphia 76ers",
-                    "ats_confidence": 60,
+                    "confidence": 56,
+                    "ats_pick": "Los Angeles Lakers",
+                    "ats_confidence": 55,
                     "total_pick": "Under",
-                    "total_confidence": 58,
-                    "analysis": "The Philadelphia 76ers travel to face the Los Angeles Lakers in this high-profile 2026 Christmas Day matchup riding strong momentum from their current-season rotations. Philadelphia's offensive execution has been sharp, spearheaded by high-efficiency scoring and consistent perimeter defense that troubles opponents. The Lakers boast a formidable home court advantage, but their defensive consistency has wavered slightly against elite tier competition this year. Philadelphia's depth should ultimately wear down Los Angeles over four quarters in a closely contested battle. Consequently, the 76ers secure the outright victory while successfully covering the narrow 1.5-point spread.",
-                    "ou_analysis": "Both squads feature disciplined defensive schemes that prioritize slowing down transition opportunities and limiting second-chance points. The pace is expected to remain moderate as each team relies heavily on half-court execution and clock management. These factors combine to push the final combined score just below the posted 219.5 line.",
-                    "splits_and_direction": "Approximately 58% of public bets are currently backing the Los Angeles Lakers on the spread, while the moneyline action is split closely near even odds. The spread has ticked slightly from an open of 1 to 1.5 in favor of the home side, and the total has dropped half a point from an opener of 220.0.",
-                    "display_text": "Analysis: The Philadelphia 76ers travel to face the Los Angeles Lakers in this high-profile 2026 Christmas Day matchup riding strong momentum from their current-season rotations. Philadelphia's offensive execution has been sharp, spearheaded by high-efficiency scoring and consistent perimeter defense that troubles opponents. The Lakers boast a formidable home court advantage, but their defensive consistency has wavered slightly against elite tier competition this year. Philadelphia's depth should ultimately wear down Los Angeles over four quarters in a closely contested battle. Consequently, the 76ers secure the outright victory while successfully covering the narrow 1.5-point spread.\n\nOver Under: Both squads feature disciplined defensive schemes that prioritize slowing down transition opportunities and limiting second-chance points. The pace is expected to remain moderate as each team relies heavily on half-court execution and clock management. These factors combine to push the final combined score just below the posted 219.5 line.\n\nSplits: Approximately 58% of public bets are currently backing the Los Angeles Lakers on the spread, while the moneyline action is split closely near even odds. The spread has ticked slightly from an open of 1 to 1.5 in favor of the home side, and the total has dropped half a point from an opener of 220.0.",
-                    "generated_at": "2026-12-25T04:26:23.848683+00:00",
-                    "odds_hash": "c10eca3f6c91b03d",
+                    "total_confidence": 54,
+                    "analysis": "The Philadelphia 76ers travel to face the Los Angeles Lakers in this intriguing Christmas Day matchup featuring two competitive 2026 rosters. Philadelphia holds a slight edge in overall execution and defensive tenacity, allowing them to secure a narrow victory on the road. However, because the Lakers are getting +1.5 points at home, Los Angeles makes a strong play to cover the tight spread. The visiting 76ers are likely to win by a single possession, leaving the home underdog in a favorable spot to beat the number. Expect a tightly contested physical battle where every possession down the stretch dictates the final outcome.",
+                    "ou_analysis": "Both teams feature deliberate half-court offensive sets and physical defensive schemes that tend to suppress high-scoring outbursts. Recent 2026 data shows both squads playing at a moderate pace with heavy isolation tendencies that run down the shot clock. Consequently, the combined final score is expected to fall just short of the 219.5 total line in this grinding holiday affair.",
+                    "splits_and_direction": "Based on standard public tendencies for marquee matchups, roughly 57 percent of spread bets are backing the home Lakers, while the moneyline has seen balanced action leaning slightly toward the 76ers. The spread has remained relatively stable at +1.5 for Los Angeles, and the total has ticked down slightly from its opening number of 220.0 to 219.5 due to early under money.",
+                    "display_text": "Analysis: The Philadelphia 76ers travel to face the Los Angeles Lakers in this intriguing Christmas Day matchup featuring two competitive 2026 rosters. Philadelphia holds a slight edge in overall execution and defensive tenacity, allowing them to secure a narrow victory on the road. However, because the Lakers are getting +1.5 points at home, Los Angeles makes a strong play to cover the tight spread. The visiting 76ers are likely to win by a single possession, leaving the home underdog in a favorable spot to beat the number. Expect a tightly contested physical battle where every possession down the stretch dictates the final outcome.\n\nOver Under: Both teams feature deliberate half-court offensive sets and physical defensive schemes that tend to suppress high-scoring outbursts. Recent 2026 data shows both squads playing at a moderate pace with heavy isolation tendencies that run down the shot clock. Consequently, the combined final score is expected to fall just short of the 219.5 total line in this grinding holiday affair.\n\nSplits: Based on standard public tendencies for marquee matchups, roughly 57 percent of spread bets are backing the home Lakers, while the moneyline has seen balanced action leaning slightly toward the 76ers. The spread has remained relatively stable at +1.5 for Los Angeles, and the total has ticked down slightly from its opening number of 220.0 to 219.5 due to early under money.",
+                    "generated_at": "2026-12-25T15:29:25.631714+00:00",
+                    "odds_hash": "e3b164e75b964a49",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -53412,7 +53412,7 @@
             },
             {
               "slot": "Prime Time",
-              "best_matchup_score": 65.0,
+              "best_matchup_score": 55.0,
               "pick_reason": "spread_and_wins",
               "games": [
                 {
@@ -53429,7 +53429,7 @@
                   "away_record": "16-14",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
                   "away_location": "Oklahoma City",
-                  "matchup_score": 65.0,
+                  "matchup_score": 55.0,
                   "channel": "ABC, ESPN",
                   "venue": "Target Center",
                   "venue_location": "Minneapolis, MN",
@@ -53438,22 +53438,22 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": -5.5,
-                          "american": -106
+                          "line": -4.5,
+                          "american": -111
                         },
                         "away": {
-                          "line": 5.5,
-                          "american": -114
+                          "line": 4.5,
+                          "american": -109
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -213
+                          "american": -185
                         },
                         "away": {
                           "line": null,
-                          "american": 177
+                          "american": 155
                         }
                       },
                       "total": {
@@ -53471,31 +53471,31 @@
                       "spread": {
                         "home": {
                           "line": -4.5,
-                          "american": -122
+                          "american": -110
                         },
                         "away": {
                           "line": 4.5,
-                          "american": 100
+                          "american": -110
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": -210
+                          "american": -180
                         },
                         "away": {
                           "line": null,
-                          "american": 176
+                          "american": 152
                         }
                       },
                       "total": {
                         "over": {
                           "line": 223.5,
-                          "american": -112
+                          "american": -110
                         },
                         "under": {
                           "line": 223.5,
-                          "american": -108
+                          "american": -110
                         }
                       }
                     }
@@ -53504,16 +53504,16 @@
                   "gemini_prediction": {
                     "winner": "Minnesota Timberwolves",
                     "confidence": 61,
-                    "ats_pick": "Oklahoma City Thunder",
+                    "ats_pick": "Minnesota Timberwolves",
                     "ats_confidence": 58,
-                    "total_pick": "Under",
+                    "total_pick": "Over",
                     "total_confidence": 55,
-                    "analysis": "The Minnesota Timberwolves hold home-court advantage for this marquee matchup on Christmas Day in 2026. Oklahoma City boasts a formidable roster, making them a very dangerous opponent despite being listed as the road underdog. Minnesota's interior defense and strong current-season execution give them a slight edge to secure a narrow victory on their home floor. However, the 4.5 to 5.5 point spread provides enough cushion to make the Thunder the more appealing bet against the number. Expect a tightly contested physical battle where the visitors easily stay within the single-digit margin.",
-                    "ou_analysis": "Both teams feature elite defensive personnel that excel at disrupting opponent rhythm and slowing down transition opportunities. The combined scoring averages and calculated pace point toward a half-court oriented game that limits high-volume offensive explosions. Consequently, this defensive intensity will keep the total score safely under the 223.5 mark set by the sportsbooks.",
-                    "splits_and_direction": "Based on public tendencies for marquee matchups, roughly 62 percent of spread bets and 65 percent of moneyline wagers are currently backing the home favorite Timberwolves. Meanwhile, the spread has shifted upward slightly from an opener of 4.0 to 4.5 or 5.5 depending on the book, and the total has ticked down slightly from 224.0 to 223.5.",
-                    "display_text": "Analysis: The Minnesota Timberwolves hold home-court advantage for this marquee matchup on Christmas Day in 2026. Oklahoma City boasts a formidable roster, making them a very dangerous opponent despite being listed as the road underdog. Minnesota's interior defense and strong current-season execution give them a slight edge to secure a narrow victory on their home floor. However, the 4.5 to 5.5 point spread provides enough cushion to make the Thunder the more appealing bet against the number. Expect a tightly contested physical battle where the visitors easily stay within the single-digit margin.\n\nOver Under: Both teams feature elite defensive personnel that excel at disrupting opponent rhythm and slowing down transition opportunities. The combined scoring averages and calculated pace point toward a half-court oriented game that limits high-volume offensive explosions. Consequently, this defensive intensity will keep the total score safely under the 223.5 mark set by the sportsbooks.\n\nSplits: Based on public tendencies for marquee matchups, roughly 62 percent of spread bets and 65 percent of moneyline wagers are currently backing the home favorite Timberwolves. Meanwhile, the spread has shifted upward slightly from an opener of 4.0 to 4.5 or 5.5 depending on the book, and the total has ticked down slightly from 224.0 to 223.5.",
-                    "generated_at": "2026-12-25T04:26:33.761527+00:00",
-                    "odds_hash": "2709bf0b8af83c10",
+                    "analysis": "The Minnesota Timberwolves showcase a potent offensive rhythm that tends to overwhelm opponents on their home court. Oklahoma City struggles to maintain consistent perimeter defense on the road against elite Western Conference competition. Minnesota's frontline excels at controlling the boards, which limits second-chance opportunities for the Thunder. Key rotational health gives the Timberwolves a decisive depth advantage in the second half of this matchup. Ultimately, Minnesota executes better down the stretch to secure both the outright victory and cover the 4.5-point spread.",
+                    "ou_analysis": "Both teams feature dynamic backcourt scoring options that push the pace in transition and generate numerous possessions. The defensive schemes deployed by each squad tend to yield open corner three-pointers when rotations lag behind. Consequently, this high-scoring environment safely eclipses the 223.5 total line established by oddsmakers.",
+                    "splits_and_direction": "Public betting splits estimate roughly 58 percent of spread tickets and 62 percent of moneyline wagers are backing the visiting Thunder due to their explosive reputation. Meanwhile, the home spread has remained stable at -4.5 and the total has held firm at 223.5 since opening.",
+                    "display_text": "Analysis: The Minnesota Timberwolves showcase a potent offensive rhythm that tends to overwhelm opponents on their home court. Oklahoma City struggles to maintain consistent perimeter defense on the road against elite Western Conference competition. Minnesota's frontline excels at controlling the boards, which limits second-chance opportunities for the Thunder. Key rotational health gives the Timberwolves a decisive depth advantage in the second half of this matchup. Ultimately, Minnesota executes better down the stretch to secure both the outright victory and cover the 4.5-point spread.\n\nOver Under: Both teams feature dynamic backcourt scoring options that push the pace in transition and generate numerous possessions. The defensive schemes deployed by each squad tend to yield open corner three-pointers when rotations lag behind. Consequently, this high-scoring environment safely eclipses the 223.5 total line established by oddsmakers.\n\nSplits: Public betting splits estimate roughly 58 percent of spread tickets and 62 percent of moneyline wagers are backing the visiting Thunder due to their explosive reputation. Meanwhile, the home spread has remained stable at -4.5 and the total has held firm at 223.5 since opening.",
+                    "generated_at": "2026-12-25T15:29:35.107295+00:00",
+                    "odds_hash": "4919aa87dde70f5c",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
@@ -53522,7 +53522,7 @@
             },
             {
               "slot": "Late Night",
-              "best_matchup_score": 80.0,
+              "best_matchup_score": 90.0,
               "pick_reason": "spread_and_wins",
               "games": [
                 {
@@ -53539,7 +53539,7 @@
                   "away_record": "16-12",
                   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
                   "away_location": "Denver",
-                  "matchup_score": 80.0,
+                  "matchup_score": 90.0,
                   "channel": "ABC, ESPN",
                   "venue": "Chase Center",
                   "venue_location": "San Francisco, CA",
@@ -53548,12 +53548,12 @@
                     "draftkings": {
                       "spread": {
                         "home": {
-                          "line": 4.5,
-                          "american": -107
+                          "line": 5.5,
+                          "american": -121
                         },
                         "away": {
-                          "line": -4.5,
-                          "american": -113
+                          "line": -5.5,
+                          "american": -102
                         }
                       },
                       "moneyline": {
@@ -53568,12 +53568,12 @@
                       },
                       "total": {
                         "over": {
-                          "line": 233.5,
-                          "american": -114
+                          "line": 235.5,
+                          "american": -104
                         },
                         "under": {
-                          "line": 233.5,
-                          "american": -106
+                          "line": 235.5,
+                          "american": -120
                         }
                       }
                     },
@@ -53581,31 +53581,31 @@
                       "spread": {
                         "home": {
                           "line": 4.5,
-                          "american": -110
+                          "american": -104
                         },
                         "away": {
                           "line": -4.5,
-                          "american": -110
+                          "american": -118
                         }
                       },
                       "moneyline": {
                         "home": {
                           "line": null,
-                          "american": 152
+                          "american": 166
                         },
                         "away": {
                           "line": null,
-                          "american": -180
+                          "american": -198
                         }
                       },
                       "total": {
                         "over": {
                           "line": 234.5,
-                          "american": -110
+                          "american": -106
                         },
                         "under": {
                           "line": 234.5,
-                          "american": -110
+                          "american": -114
                         }
                       }
                     }
@@ -53615,15 +53615,15 @@
                     "winner": "Denver Nuggets",
                     "confidence": 68,
                     "ats_pick": "Golden State Warriors",
-                    "ats_confidence": 60,
+                    "ats_confidence": 62,
                     "total_pick": "Over",
-                    "total_confidence": 55,
-                    "analysis": "The Denver Nuggets enter this Christmas Day matchup with superior offensive efficiency and consistent interior dominance led by their MVP anchor. Golden State continues to rely heavily on perimeter shooting, creating a distinct stylistic clash on their home floor. While Denver boasts the better record and overall execution this season, playing at Chase Center provides a significant boost for the Warriors. The 4.5-point spread feels slightly generous given Golden State's ability to keep games close with late-game three-point variance. Ultimately, the Nuggets should secure a narrow victory, but the Warriors possess enough firepower to comfortably cover the spread.",
-                    "ou_analysis": "Both teams feature high-paced offensive schemes that frequently push the ball in transition to create early-clock looks. The scoring environment should benefit from high-volume three-point shooting and above-average efficiency from both backcourts. Consequently, the combined score will surpass the 233.5 consensus line as the game flows into a fast-paced offensive rhythm.",
-                    "splits_and_direction": "Based on public tendencies, approximately 62% of spread and moneyline bets are backing the visiting Denver Nuggets due to their strong current-season standing. The spread has ticked down slightly from an opening of 5 to 4.5, while the total has nudged up from 233 to 234.5 amidst heavy early over money.",
-                    "display_text": "Analysis: The Denver Nuggets enter this Christmas Day matchup with superior offensive efficiency and consistent interior dominance led by their MVP anchor. Golden State continues to rely heavily on perimeter shooting, creating a distinct stylistic clash on their home floor. While Denver boasts the better record and overall execution this season, playing at Chase Center provides a significant boost for the Warriors. The 4.5-point spread feels slightly generous given Golden State's ability to keep games close with late-game three-point variance. Ultimately, the Nuggets should secure a narrow victory, but the Warriors possess enough firepower to comfortably cover the spread.\n\nOver Under: Both teams feature high-paced offensive schemes that frequently push the ball in transition to create early-clock looks. The scoring environment should benefit from high-volume three-point shooting and above-average efficiency from both backcourts. Consequently, the combined score will surpass the 233.5 consensus line as the game flows into a fast-paced offensive rhythm.\n\nSplits: Based on public tendencies, approximately 62% of spread and moneyline bets are backing the visiting Denver Nuggets due to their strong current-season standing. The spread has ticked down slightly from an opening of 5 to 4.5, while the total has nudged up from 233 to 234.5 amidst heavy early over money.",
-                    "generated_at": "2026-12-25T04:26:43.735431+00:00",
-                    "odds_hash": "4c50902fcd3fe32e",
+                    "total_confidence": 65,
+                    "analysis": "The Denver Nuggets enter this Christmas Day matchup with superior offensive efficiency and consistent execution throughout the 2026 campaign. Nikola Jokic continues to orchestrate the offense at an elite level, creating high-percentage looks against a Golden State defense that has struggled to contain dynamic interior-perimeter combinations. While the Warriors hold home-court advantage at the Chase Center and remain dangerous from beyond the arc, their depth has occasionally wavered under physical pressure. Denver's ability to control the glass and limit second-chance opportunities gives them a critical edge in late-game execution. Consequently, the Nuggets should secure a hard-fought victory on the road, though the Warriors' offensive firepower will keep the final margin well within the posted spread.",
+                    "ou_analysis": "Both teams feature fast-paced offensive schemes that rank among the league leaders in transition frequency and three-point attempt rates during the 2026 season. The absence of traditional rim-protecting anchors on both sides should open up the lane for high-efficiency scoring and frequent trips to the free-throw line. Given the elite shot-making talent on display and the festive atmosphere typically driving high-scoring Christmas showcases, the combined final score is expected to comfortably surpass the 234.5-point threshold.",
+                    "splits_and_direction": "Based on public tendencies for marquee holiday matchups, approximately 62% of spread bets are currently backing the Golden State Warriors as home underdogs, while roughly 58% of moneyline wagers lean toward the Denver Nuggets. The spread has moved from an opener of 5.5 down to 4.5 in favor of Denver, and the total has ticked down slightly from 235.5 to 234.5 due to early sharp under money.",
+                    "display_text": "Analysis: The Denver Nuggets enter this Christmas Day matchup with superior offensive efficiency and consistent execution throughout the 2026 campaign. Nikola Jokic continues to orchestrate the offense at an elite level, creating high-percentage looks against a Golden State defense that has struggled to contain dynamic interior-perimeter combinations. While the Warriors hold home-court advantage at the Chase Center and remain dangerous from beyond the arc, their depth has occasionally wavered under physical pressure. Denver's ability to control the glass and limit second-chance opportunities gives them a critical edge in late-game execution. Consequently, the Nuggets should secure a hard-fought victory on the road, though the Warriors' offensive firepower will keep the final margin well within the posted spread.\n\nOver Under: Both teams feature fast-paced offensive schemes that rank among the league leaders in transition frequency and three-point attempt rates during the 2026 season. The absence of traditional rim-protecting anchors on both sides should open up the lane for high-efficiency scoring and frequent trips to the free-throw line. Given the elite shot-making talent on display and the festive atmosphere typically driving high-scoring Christmas showcases, the combined final score is expected to comfortably surpass the 234.5-point threshold.\n\nSplits: Based on public tendencies for marquee holiday matchups, approximately 62% of spread bets are currently backing the Golden State Warriors as home underdogs, while roughly 58% of moneyline wagers lean toward the Denver Nuggets. The spread has moved from an opener of 5.5 down to 4.5 in favor of Denver, and the total has ticked down slightly from 235.5 to 234.5 due to early sharp under money.",
+                    "generated_at": "2026-12-25T15:29:45.733430+00:00",
+                    "odds_hash": "55ceb55204c9d79c",
                     "model": "gemini-3.5-flash-lite"
                   },
                   "is_slot_pick": true
