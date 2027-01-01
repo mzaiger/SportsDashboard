@@ -1070,7 +1070,7 @@ async function init() {
       updateStatusPillCounts(filteredWeeks, SCORES);
       const shownWeeks = applyStatusFilterToWeeks(filteredWeeks, statusPills.get(), SCORES);
       document.getElementById('totalGames').textContent = shownWeeks.reduce((n, w) => n + w.total_games, 0);
-      daysEl.innerHTML = shownWeeks.map(renderWeek).join('');
+      patchBoard(daysEl, shownWeeks.map(renderWeek).join(''));
     };
     statusPills = initStatusPills('cfb', 'all', renderBoard);
     renderBoard();
@@ -1078,11 +1078,11 @@ async function init() {
     attachGeminiHandlers(daysEl);
     initFilterBar(renderBoard);
 
-    // Re-render every minute so pick buttons actually lock at kickoff
-    // even if the tab has just been sitting open since before the game
-    // started (see isPickLocked() in picks-store.js for why a periodic
-    // re-check, not just the initial render, is needed here).
-    setInterval(renderBoard, 60000);
+    addRefreshButton(async () => {
+      const latest = await fetchScores('cfb');
+      if (Object.keys(latest).length) SCORES = latest;
+      renderBoard();
+    });
   } catch (err) {
     statusEl.style.display = 'block';
     statusEl.textContent = `Couldn't load data/ncaaf_dashboard.json (${err.message}). Run scripts/build_ncaaf_dashboard.py first.`;

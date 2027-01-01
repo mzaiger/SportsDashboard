@@ -1359,7 +1359,7 @@ function renderLazyDays() {
   lazyRenderedDays = ('IntersectionObserver' in window)
     ? daysForTarget(lazyDayGroups, lazyPickTarget)
     : lazyDayGroups.length;
-  sectionsEl.innerHTML = lazyDayGroups.slice(0, lazyRenderedDays).map(renderUnifiedDay).join('');
+  patchBoard(sectionsEl, lazyDayGroups.slice(0, lazyRenderedDays).map(renderUnifiedDay).join(''));
   updateLazySentinel();
 }
 
@@ -1454,11 +1454,11 @@ async function init() {
     initFilterBar(renderBoard);
     initClearAllPicks(renderBoard);
 
-    // Re-render every minute so pick buttons actually lock at kickoff even
-    // if the tab has just been sitting open since before the game started
-    // (see isPickLocked() in picks-store.js for why a periodic re-check,
-    // not just the initial render, is needed here).
-    setInterval(renderBoard, 60000);
+    addRefreshButton(async () => {
+      const lists = await Promise.all(SPORT_ORDER.map(sp => fetchScores(sp)));
+      SPORT_ORDER.forEach((sp, i) => { if (Object.keys(lists[i]).length) SCORES[sp] = lists[i]; });
+      renderBoard();
+    });
   } catch (err) {
     statusEl.style.display = 'block';
     document.getElementById('pageTitle').textContent = 'My Picks';

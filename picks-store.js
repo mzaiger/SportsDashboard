@@ -959,6 +959,41 @@ function computeMoneyRecordAllTime(datasets, scores, filterState) {
 
 // Click-delegation for every .pick-btn inside containerEl. `onPick` runs
 // after each toggle so the caller can re-render with the new cookie state.
+// Redraws a board without moving the reader: if the layout is unchanged, only
+// the cards that differ are swapped, so the other logos don't reload.
+function patchBoard(el, html) {
+  const next = document.createElement('div');
+  next.innerHTML = html;
+  const shell = root => {
+    const copy = root.cloneNode(true);
+    copy.querySelectorAll('.card').forEach(c => c.replaceWith('|'));
+    return copy.innerHTML;
+  };
+  const oldCards = el.querySelectorAll('.card');
+  const newCards = next.querySelectorAll('.card');
+  if (oldCards.length && oldCards.length === newCards.length && shell(el) === shell(next)) {
+    oldCards.forEach((c, i) => { if (c.outerHTML !== newCards[i].outerHTML) c.replaceWith(newCards[i]); });
+  } else {
+    el.innerHTML = html;
+  }
+}
+
+// Floating, so it's reachable mid-page and the two-line mobile nav is untouched.
+function addRefreshButton(onRefresh) {
+  const btn = document.createElement('button');
+  const label = '\u21BB Refresh';
+  btn.type = 'button';
+  btn.textContent = label;
+  btn.style.cssText = 'position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-panel2);color:inherit;font:inherit;font-size:.85rem;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)';
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    btn.textContent = 'Refreshing\u2026';
+    try { await onRefresh(); }
+    finally { btn.disabled = false; btn.textContent = label; }
+  });
+  document.body.appendChild(btn);
+}
+
 function attachPickHandlers(containerEl, onPick) {
   containerEl.addEventListener('click', (e) => {
     const btn = e.target.closest('.pick-btn');
@@ -1160,6 +1195,7 @@ function rowsViewFits() {
   if (window.innerWidth <= 900) return false;
   const body = document.body;
   const had = body.classList.contains('row-view');
+  const y = window.scrollY;
   if (!had) body.classList.add('row-view');
   let fits = true;
   // "Same line" = every element's vertical span overlaps the first one's, so a
@@ -1183,7 +1219,10 @@ function rowsViewFits() {
       if (!sameLine(labels)) { fits = false; break; }
     }
   }
-  if (!had) body.classList.remove('row-view');
+  if (!had) {
+    body.classList.remove('row-view');
+    if (window.scrollY !== y) window.scrollTo({ top: y, behavior: 'instant' });
+  }
   return fits;
 }
 
