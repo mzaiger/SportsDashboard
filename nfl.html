@@ -1061,7 +1061,7 @@ async function init() {
 
     // nfl_dashboard.json now holds every week ever built; only show the
     // week the build itself resolved as current, plus the next one.
-    const displayWeeks = selectDisplayWeeks(data.weeks, data.current_week);
+    const displayWeeks = selectDisplayWeeks(data.weeks, data.current_week, data.season_type);
 
     const weekLabels = displayWeeks.map(w => formatWeekLabel(w.week, data.season_type));
     document.getElementById('pageTitle').textContent = weekLabels.length

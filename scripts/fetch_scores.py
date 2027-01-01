@@ -217,7 +217,8 @@ def _cfb_dates_and_ids_needing_scores(dashboard, weeks_to_fetch):
         return by_date
     wanted = set(weeks_to_fetch) if weeks_to_fetch is not None else None
     for week in dashboard.get("weeks", []):
-        if wanted is not None and week["week"] not in wanted:
+        if wanted is not None and (week["week"] not in wanted
+                or week.get("season_type") not in (None, dashboard.get("season_type"))):
             continue
         for day in week.get("days", []):
             date_str = (day.get("date") or "").replace("-", "")

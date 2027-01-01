@@ -1048,7 +1048,7 @@ async function init() {
 
     // dashboard.json now holds every week ever built; only show the week
     // the build itself resolved as current, plus the next one.
-    const displayWeeks = selectDisplayWeeks(data.weeks, data.current_week);
+    const displayWeeks = selectDisplayWeeks(data.weeks, data.current_week, data.season_type);
 
     const weekNums = displayWeeks.map(w => w.week);
     document.getElementById('pageTitle').textContent = weekNums.length

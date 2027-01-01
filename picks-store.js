@@ -80,14 +80,15 @@ function formatWeekLabel(weekNum, seasonType) {
 // `weeks` array by week number (not by array position -- a week can be
 // briefly missing if a build hasn't run yet for it). Picks.html does NOT
 // use this -- it shows every week that's ever had a pick made against it.
-function selectDisplayWeeks(weeks, currentWeek) {
+function selectDisplayWeeks(weeks, currentWeek, seasonType) {
   if (!weeks || !weeks.length) return [];
   if (currentWeek === undefined || currentWeek === null) {
     // Older cached JSON with no current_week field yet -- fall back to
     // the two most recently stored weeks rather than showing nothing.
     return weeks.slice(-2);
   }
-  return weeks.filter(w => w.week === currentWeek || w.week === currentWeek + 1);
+  return weeks.filter(w => (w.week === currentWeek || w.week === currentWeek + 1)
+    && (w.season_type === undefined || w.season_type === seasonType));
 }
 
 /*

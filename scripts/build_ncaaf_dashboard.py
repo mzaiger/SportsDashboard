@@ -46,7 +46,7 @@ from common import (
     load_started_game_ids,
     log,
     match_odds_for_game,
-    merge_weeks,
+    merge_weeks, same_season_type,
     normalize_minmax,
     time_slot_for,
 )
@@ -694,7 +694,7 @@ def resolve_current(existing_data, forced_season_type=None, effective_today=None
     else:
         espn_week, season_type = get_espn_current_state(as_of_date=effective_today)
 
-    floor_week = earliest_unelapsed_stored_week(existing_data)
+    floor_week = earliest_unelapsed_stored_week(same_season_type(existing_data, season_type))
     if floor_week is not None and espn_week < floor_week - 1:
         fallback_week = floor_week - 1
         # Never let this fallback pull current BACK behind what an earlier
@@ -723,7 +723,7 @@ def resolve_current(existing_data, forced_season_type=None, effective_today=None
             f"keeping {stored_current_week} instead of regressing.")
         return stored_current_week, season_type
 
-    highest_week, highest_last_kickoff = highest_stored_week_info(existing_data)
+    highest_week, highest_last_kickoff = highest_stored_week_info(same_season_type(existing_data, season_type))
     now = datetime.now(timezone.utc)
     if (highest_week is not None and highest_last_kickoff is not None
             and highest_last_kickoff < now and espn_week <= highest_week
@@ -1002,6 +1002,9 @@ def build(year, week_start, season_type, sharp_key, channels, gemini_key=None, n
         weeks.append(build_week(year, week_start + offset, season_type, sharp_key, channels,
                                  gemini_key, rankings_cache=rankings_cache, previous_odds_by_id=previous_odds_by_id,
                                  previous_entries_by_id=previous_entries_by_id, started_game_ids=started_game_ids))
+
+    for w in weeks:
+        w["season_type"] = season_type
 
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),

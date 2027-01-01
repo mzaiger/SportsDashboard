@@ -53,7 +53,7 @@ from common import (
     load_started_game_ids,
     log,
     match_odds_for_game,
-    merge_weeks,
+    merge_weeks, same_season_type,
     nfl_leagues_for_build,
     normalize_minmax,
     time_slot_for,
@@ -438,7 +438,7 @@ def resolve_current(existing_data, forced_season_type=None, effective_today=None
     if season_type == 1 and forced_season_type is None:
         stored_season_type = (existing_data or {}).get("season_type")
         final_preseason_week = next(
-            (w for w in (existing_data or {}).get("weeks", []) if w.get("week") == PRESEASON_WEEKS),
+            (w for w in same_season_type(existing_data, 1)["weeks"] if w.get("week") == PRESEASON_WEEKS),
             None,
         )
         final_week_kickoffs = [
@@ -470,7 +470,7 @@ def resolve_current(existing_data, forced_season_type=None, effective_today=None
                 log(f"  NOTE: couldn't check regular season week 1 availability ({exc}) -- "
                     f"keeping season_type 1 for now.")
 
-    floor_week = earliest_unelapsed_stored_week(existing_data)
+    floor_week = earliest_unelapsed_stored_week(same_season_type(existing_data, season_type))
     if floor_week is not None and espn_week < floor_week - 1:
         fallback_week = floor_week - 1
         # Never let this fallback pull current BACK behind what an earlier
@@ -499,7 +499,7 @@ def resolve_current(existing_data, forced_season_type=None, effective_today=None
             f"keeping {stored_current_week} instead of regressing.")
         return stored_current_week, season_type
 
-    highest_week, highest_last_kickoff = highest_stored_week_info(existing_data)
+    highest_week, highest_last_kickoff = highest_stored_week_info(same_season_type(existing_data, season_type))
     now = datetime.now(timezone.utc)
     if (highest_week is not None and highest_last_kickoff is not None
             and highest_last_kickoff < now and espn_week <= highest_week
@@ -895,6 +895,9 @@ def build(year, week_start, season_type, sharp_key, gemini_key=None, num_weeks=2
                                  previous_odds_by_id=previous_odds_by_id,
                                  previous_entries_by_id=previous_entries_by_id,
                                  started_game_ids=started_game_ids))
+
+    for w in weeks:
+        w["season_type"] = season_type
 
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),

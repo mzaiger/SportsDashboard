@@ -406,7 +406,7 @@ function flattenSportGames(sport, data) {
   (data.weeks || []).forEach(period => {
     const periodLabel = sport === 'mlb'
       ? (period.day_label || period.date || '')
-      : `Week ${period.week}`;
+      : `${({1: 'Preseason ', 3: 'Postseason '})[period.season_type] || ''}Week ${period.week}`;
     (period.days || []).forEach(day => {
       (day.time_slots || []).forEach(slot => {
         (slot.games || []).forEach(g => {
@@ -497,7 +497,7 @@ function buildPickRows(sport, data, scores) {
   (data.weeks || []).forEach(period => {
     const periodLabel = sport === 'mlb'
       ? (period.day_label || period.date || '')
-      : `Week ${period.week}`;
+      : `${({1: 'Preseason ', 3: 'Postseason '})[period.season_type] || ''}Week ${period.week}`;
     (period.days || []).forEach(day => {
       (day.time_slots || []).forEach(slot => {
         (slot.games || []).forEach(g => {

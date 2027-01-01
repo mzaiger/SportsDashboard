@@ -1203,11 +1203,19 @@ def merge_weeks(existing_data, new_weeks):
     of this build's output is fully replaced by the fresh version (newer
     odds/rankings/predictions win). Returns weeks sorted by week number.
     """
-    new_week_nums = {w["week"] for w in new_weeks}
-    old_weeks = [w for w in (existing_data or {}).get("weeks", []) if w.get("week") not in new_week_nums]
-    merged = old_weeks + list(new_weeks)
-    merged.sort(key=lambda w: w["week"])
-    return merged
+    # NCAAF/NFL week numbers restart each season type (pre/regular/post), so both
+    # must match. Date-keyed boards have no season_type and behave as before.
+    def key(w):
+        return (w.get("season_type") or 0, w["week"])
+    new_keys = {key(w) for w in new_weeks}
+    old_weeks = [w for w in (existing_data or {}).get("weeks", []) if key(w) not in new_keys]
+    return sorted(old_weeks + list(new_weeks), key=key)
+
+
+def same_season_type(existing_data, season_type):
+    """existing_data limited to one season type, for week-number comparisons."""
+    weeks = (existing_data or {}).get("weeks", [])
+    return {**(existing_data or {}), "weeks": [w for w in weeks if w.get("season_type", season_type) == season_type]}
 
 
 # ---------------------------------------------------------------------------
